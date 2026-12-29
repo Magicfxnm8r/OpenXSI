@@ -1,0 +1,699 @@
+[
+  {
+    "path": "Display/Attributes/Animation Cues",
+    "kind": "OVERLAY",
+    "prop": "show_motion_paths",
+    "note": "Toggle the active Blender viewport overlay; native display semantics may differ",
+    "stage": 103
+  },
+  {
+    "path": "Display/Attributes/Centers",
+    "kind": "OVERLAY",
+    "prop": "show_object_origins_all",
+    "note": "Toggle the active Blender viewport overlay; native display semantics may differ",
+    "stage": 104
+  },
+  {
+    "path": "Display/Attributes/Normals",
+    "kind": "OVERLAY",
+    "prop": "show_vertex_normals",
+    "note": "Toggle the active Blender viewport overlay; native display semantics may differ",
+    "stage": 105
+  },
+  {
+    "path": "Display/Attributes/Polygon Normals",
+    "kind": "OVERLAY",
+    "prop": "show_face_normals",
+    "note": "Toggle the active Blender viewport overlay; native display semantics may differ",
+    "stage": 106
+  },
+  {
+    "path": "Display/Attributes/Relations",
+    "kind": "OVERLAY",
+    "prop": "show_relationship_lines",
+    "note": "Toggle the active Blender viewport overlay; native display semantics may differ",
+    "stage": 107
+  },
+  {
+    "path": "Display/Attributes/PolyMesh Boundaries and Hard Edges",
+    "kind": "OVERLAY",
+    "prop": "show_edge_sharp",
+    "note": "Toggle the active Blender viewport overlay; native display semantics may differ",
+    "stage": 108
+  },
+  {
+    "path": "Display/Attributes/PolyMesh Hulls",
+    "kind": "OVERLAY",
+    "prop": "show_wireframes",
+    "note": "Toggle the active Blender viewport overlay; native display semantics may differ",
+    "stage": 109
+  },
+  {
+    "path": "Display/Attributes/Weight Maps",
+    "kind": "OVERLAY",
+    "prop": "show_weight",
+    "note": "Toggle the active Blender viewport overlay; native display semantics may differ",
+    "stage": 110
+  },
+  {
+    "path": "Display/Attributes/Name",
+    "kind": "OBJECT_BOOL",
+    "prop": "show_name",
+    "stage": 111,
+    "note": "Toggle the named Blender visibility property on selected objects"
+  },
+  {
+    "path": "Display/Attributes/XRay Surfaces",
+    "kind": "SHADING",
+    "prop": "show_xray",
+    "stage": 112,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Display/Ghost/Unghost Selection",
+    "kind": "OBJECT_BOOL",
+    "prop": "show_in_front",
+    "note": "Blender In Front visibility; not Softimage ghost material rendering",
+    "stage": 113
+  },
+  {
+    "path": "Display/Unghost All Objects",
+    "kind": "UNGHOST",
+    "stage": 114,
+    "note": "Clear Blender In Front on editable scene objects; does not remove XSI ghost materials"
+  },
+  {
+    "path": "Display/Hide/Unhide Selection",
+    "kind": "HIDE_TOGGLE",
+    "stage": 115,
+    "note": "Toggle Blender viewport hide on current selection; hidden objects are deselected, so use Undo or Outliner to reveal them"
+  },
+  {
+    "path": "Display/Display Options (All Cameras)",
+    "kind": "INSPECT",
+    "section": "DISPLAY",
+    "note": "Blender settings dialog for the current viewport only; does not edit all XSI camera properties",
+    "stage": 116
+  },
+  {
+    "path": "Display/Visibility Options (All Cameras)",
+    "kind": "INSPECT",
+    "section": "VISIBILITY",
+    "note": "Blender settings dialog for the current viewport only; does not edit all XSI camera properties",
+    "stage": 117
+  },
+  {
+    "path": "Display/Frame Rate (All Cameras)",
+    "kind": "INSPECT",
+    "section": "PERFORMANCE",
+    "note": "Blender settings dialog for the current viewport only; does not edit all XSI camera properties",
+    "stage": 118
+  },
+  {
+    "path": "Edit/Create Group",
+    "kind": "GROUP_NEW",
+    "stage": 119,
+    "note": "Named Blender collection; native selection-group display, filtering and membership rules differ"
+  },
+  {
+    "path": "Edit/Add to Group",
+    "kind": "GROUP_ADD",
+    "stage": 120,
+    "note": "Add selection to a chosen Open XSI collection; retains other collection membership"
+  },
+  {
+    "path": "Edit/Remove Group",
+    "kind": "GROUP_DELETE",
+    "stage": 121,
+    "note": "Delete an Open XSI collection while retaining objects and child collections"
+  },
+  {
+    "path": "Edit/Remove from Group",
+    "kind": "GROUP_REMOVE",
+    "stage": 122,
+    "note": "Remove collection membership while preserving scene objects"
+  },
+  {
+    "path": "Edit/Create Transform Group",
+    "kind": "PARENT_NEW",
+    "stage": 123,
+    "note": "Parent selection under a Blender Empty at bounding-box center; XSI model/hierarchy rules and hidden-null display differ"
+  },
+  {
+    "path": "Edit/Remove Transform Group",
+    "kind": "PARENT_REMOVE",
+    "stage": 124,
+    "note": "Remove selected transform-group Empty or selected children's group, preserving child world transforms"
+  },
+  {
+    "path": "Edit/Create Cluster",
+    "kind": "CLUSTER_NEW",
+    "stage": 125,
+    "note": "Point, edge and polygon membership stored as component attributes. Create uses selected components on each edited mesh; editing targets a chosen cluster on the active mesh. Native procedural cluster history is not implemented."
+  },
+  {
+    "path": "Edit/Add to Cluster",
+    "kind": "CLUSTER_ADD",
+    "stage": 126,
+    "note": "Point, edge and polygon membership stored as component attributes. Create uses selected components on each edited mesh; editing targets a chosen cluster on the active mesh. Native procedural cluster history is not implemented."
+  },
+  {
+    "path": "Edit/Remove Cluster",
+    "kind": "CLUSTER_DELETE",
+    "stage": 127,
+    "note": "Point, edge and polygon membership stored as component attributes. Create uses selected components on each edited mesh; editing targets a chosen cluster on the active mesh. Native procedural cluster history is not implemented."
+  },
+  {
+    "path": "Edit/Remove from Cluster",
+    "kind": "CLUSTER_REMOVE",
+    "stage": 128,
+    "note": "Point, edge and polygon membership stored as component attributes. Create uses selected components on each edited mesh; editing targets a chosen cluster on the active mesh. Native procedural cluster history is not implemented."
+  },
+  {
+    "path": "Edit/Info Scene...",
+    "kind": "INSPECT",
+    "section": "INFO_SCENE",
+    "stage": 129,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Edit/Info Selection...",
+    "kind": "INSPECT",
+    "section": "INFO_SELECTION",
+    "stage": 130,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Edit/Info Geometry...",
+    "kind": "INSPECT",
+    "section": "INFO_GEOMETRY",
+    "stage": 131,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Edit/Model/Make Referenced Model Local",
+    "kind": "LOCAL",
+    "stage": 132,
+    "note": "Make selected linked Blender objects, data and materials local; does not read XSI reference models"
+  },
+  {
+    "path": "Edit/Operator/Freeze Operator Stack",
+    "kind": "FREEZE",
+    "stage": 133,
+    "note": "Convert selected Blender mesh objects to evaluated mesh data; destructive and not XSI construction-region freezing"
+  },
+  {
+    "path": "Model/Get/Primitive/Curve/Arc",
+    "kind": "CURVE_NEW",
+    "shape": "ARC",
+    "stage": 134,
+    "note": "Create an editable Blender curve primitive; construction and parameterization differ from XSI"
+  },
+  {
+    "path": "Model/Get/Primitive/Curve/Spiral",
+    "kind": "CURVE_NEW",
+    "shape": "SPIRAL",
+    "stage": 135,
+    "note": "Create an editable Blender curve primitive; construction and parameterization differ from XSI"
+  },
+  {
+    "path": "Model/Get/Primitive/Curve/Square",
+    "kind": "CURVE_NEW",
+    "shape": "SQUARE",
+    "stage": 136,
+    "note": "Create an editable Blender curve primitive; construction and parameterization differ from XSI"
+  },
+  {
+    "path": "Model/Create/Curve/Draw Cubic by CVs",
+    "kind": "CURVE_NEW",
+    "shape": "NURBS",
+    "note": "Creates an editable Blender starter curve; native interactive drawing and knot semantics differ",
+    "stage": 137
+  },
+  {
+    "path": "Model/Create/Curve/Draw Cubic by Bezier-Knot Points",
+    "kind": "CURVE_NEW",
+    "shape": "BEZIER",
+    "note": "Creates an editable Blender starter curve; native interactive drawing and knot semantics differ",
+    "stage": 138
+  },
+  {
+    "path": "Model/Create/Curve/Draw Cubic by Knot Points",
+    "kind": "CURVE_NEW",
+    "shape": "NURBS_ENDPOINT",
+    "note": "Creates an editable Blender starter curve; native interactive drawing and knot semantics differ",
+    "stage": 139
+  },
+  {
+    "path": "Model/Create/Curve/Draw Linear",
+    "kind": "CURVE_NEW",
+    "shape": "LINE",
+    "note": "Creates an editable Blender starter curve; native interactive drawing and knot semantics differ",
+    "stage": 140
+  },
+  {
+    "path": "Model/Modify/Curve/Add-Point Tool by Bezier-Knot Points",
+    "kind": "CURVE_EXTRUDE",
+    "note": "Blender selected control-point extrusion, not native XSI add-point interaction",
+    "stage": 141
+  },
+  {
+    "path": "Model/Modify/Curve/Add-Point Tool by Knot Points",
+    "kind": "CURVE_EXTRUDE",
+    "note": "Blender selected control-point extrusion, not native XSI add-point interaction",
+    "stage": 142
+  },
+  {
+    "path": "Model/Modify/Curve/Align Bezier Handles Back to Forward",
+    "kind": "HANDLES",
+    "direction": "BACK_TO_FORWARD",
+    "stage": 143,
+    "note": "Align opposite selected Bezier handles, retaining their lengths; native knot handling is unverified"
+  },
+  {
+    "path": "Model/Modify/Curve/Align Bezier Handles Forward to Back",
+    "kind": "HANDLES",
+    "direction": "FORWARD_TO_BACK",
+    "stage": 144,
+    "note": "Align opposite selected Bezier handles, retaining their lengths; native knot handling is unverified"
+  },
+  {
+    "path": "Model/Modify/Curve/Clean",
+    "kind": "CURVE_CLEAN",
+    "stage": 145,
+    "note": "Reduce selected Bezier control points using Blender decimation at 0.5; not native curve cleanup tolerances"
+  },
+  {
+    "path": "Model/Modify/Curve/Raise Degree",
+    "kind": "CURVE_DEGREE",
+    "note": "Raise Blender NURBS order by one, maximum six; shape preservation is not guaranteed",
+    "stage": 146
+  },
+  {
+    "path": "Model/Modify/Curve/Stitch",
+    "kind": "CURVE_STITCH",
+    "note": "Blender Make Segment between selected spline endpoints; not native tolerance stitching",
+    "stage": 147
+  },
+  {
+    "path": "Model/Create/Curve/Extract from Subcurves",
+    "kind": "CURVE_SEPARATE",
+    "note": "Separate selected Blender control points into a new curve object",
+    "stage": 148
+  },
+  {
+    "path": "Model/Create/Curve/Extract from Edges",
+    "kind": "CURVE_EDGES",
+    "stage": 149,
+    "note": "Copy each selected mesh edge into a separate linear spline; source mesh retained, connected spline reconstruction is not implemented"
+  },
+  {
+    "path": "Model/Modify/Deform/Quick Stretch",
+    "kind": "MODIFIER",
+    "modifier": "SIMPLE_DEFORM",
+    "note": "Editable Blender modifier; parameters, axes and evaluation differ from XSI",
+    "stage": 150
+  },
+  {
+    "path": "Model/Modify/Deform/Bulge",
+    "kind": "MODIFIER",
+    "modifier": "CAST",
+    "note": "Editable Blender modifier; parameters, axes and evaluation differ from XSI",
+    "stage": 151
+  },
+  {
+    "path": "Model/Modify/Deform/Wave",
+    "kind": "MODIFIER",
+    "modifier": "WAVE",
+    "note": "Editable Blender modifier; parameters, axes and evaluation differ from XSI",
+    "stage": 152
+  },
+  {
+    "path": "Model/Modify/Deform/by Curve",
+    "kind": "MODIFIER",
+    "modifier": "CURVE",
+    "note": "Editable Blender modifier; parameters, axes and evaluation differ from XSI",
+    "stage": 153
+  },
+  {
+    "path": "Model/Modify/Deform/by Lattice",
+    "kind": "MODIFIER",
+    "modifier": "LATTICE",
+    "note": "Editable Blender modifier; parameters, axes and evaluation differ from XSI",
+    "stage": 154
+  },
+  {
+    "path": "Model/Modify/Deform/Shrink Wrap",
+    "kind": "MODIFIER",
+    "modifier": "SHRINKWRAP",
+    "note": "Editable Blender modifier; parameters, axes and evaluation differ from XSI",
+    "stage": 155
+  },
+  {
+    "path": "Model/Get/Primitive/Camera/Orthographic",
+    "kind": "CAMERA",
+    "lens": 50,
+    "projection": "ORTHO",
+    "stage": 156,
+    "note": "Create a Blender camera with specified projection/lens; native XSI camera presets and framing differ"
+  },
+  {
+    "path": "Model/Get/Primitive/Camera/Telephoto",
+    "kind": "CAMERA",
+    "lens": 100,
+    "projection": "PERSP",
+    "stage": 157,
+    "note": "Create a Blender camera with specified projection/lens; native XSI camera presets and framing differ"
+  },
+  {
+    "path": "Model/Get/Primitive/Camera/Wide Angle",
+    "kind": "CAMERA",
+    "lens": 24,
+    "projection": "PERSP",
+    "stage": 158,
+    "note": "Create a Blender camera with specified projection/lens; native XSI camera presets and framing differ"
+  },
+  {
+    "path": "Model/Get/Primitive/Camera/More...",
+    "kind": "INSPECT",
+    "section": "CAMERA",
+    "stage": 159,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Model/Get/Primitive/Light/Neon",
+    "kind": "LIGHT",
+    "note": "Blender rectangular area light, not the native Softimage light primitive",
+    "stage": 160
+  },
+  {
+    "path": "Model/Get/Primitive/Light/More...",
+    "kind": "INSPECT",
+    "section": "LIGHT",
+    "stage": 161,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Property/Display",
+    "kind": "INSPECT",
+    "section": "OBJECT_DISPLAY",
+    "stage": 162,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Property/Transform Setup",
+    "kind": "INSPECT",
+    "section": "TRANSFORM",
+    "stage": 163,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Property/CustomColor",
+    "kind": "INSPECT",
+    "section": "COLOR",
+    "stage": 164,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Property/Geometry Approximation",
+    "kind": "MODIFIER",
+    "modifier": "SUBSURF",
+    "note": "Blender subdivision modifier; not the complete XSI Geometry Approximation property",
+    "stage": 165
+  },
+  {
+    "path": "Property/Color At Vertices Map",
+    "kind": "COLOR_ATTRIBUTE",
+    "note": "Creates a Blender corner color attribute; XSI map projection semantics are not reproduced",
+    "stage": 166
+  },
+  {
+    "path": "Property/Weight Map",
+    "kind": "WEIGHT_MAP",
+    "note": "Blender vertex group weights, not an XSI weight-map property",
+    "stage": 167
+  },
+  {
+    "path": "Property/Annotation",
+    "kind": "ANNOTATION",
+    "note": "Text object used as a scene label; not the native Annotation property/editor",
+    "stage": 168
+  },
+  {
+    "path": "Model/Modify/Component/Set User Normals/Average",
+    "kind": "NORMALS",
+    "action": "AVERAGE",
+    "note": "Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack",
+    "stage": 169
+  },
+  {
+    "path": "Model/Modify/Component/Set User Normals/Vertex",
+    "kind": "NORMALS",
+    "action": "VERTEX",
+    "note": "Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack",
+    "stage": 170
+  },
+  {
+    "path": "Model/Modify/Component/Set User Normals/Polygon",
+    "kind": "NORMALS",
+    "action": "POLYGON",
+    "note": "Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack",
+    "stage": 171
+  },
+  {
+    "path": "Model/Modify/Component/Set User Normals/Invert",
+    "kind": "NORMALS",
+    "action": "INVERT",
+    "note": "Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack",
+    "stage": 172
+  },
+  {
+    "path": "Model/Modify/Component/Set User Normals/Normalize",
+    "kind": "NORMALS",
+    "action": "NORMALIZE",
+    "note": "Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack",
+    "stage": 173
+  },
+  {
+    "path": "Model/Modify/Component/Set User Normals/Reset",
+    "kind": "NORMALS",
+    "action": "RESET",
+    "note": "Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack",
+    "stage": 174
+  },
+  {
+    "path": "Model/Modify/Component/Set User Normals/Set Value...",
+    "kind": "NORMALS",
+    "action": "SET",
+    "note": "Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack",
+    "stage": 175
+  },
+  {
+    "path": "Model/Modify/Component/Proportional",
+    "kind": "PROPORTIONAL",
+    "stage": 176,
+    "note": "Toggle Blender proportional editing; native falloff and interaction differ"
+  },
+  {
+    "path": "Model/Modify/Component/Proportional Setup...",
+    "kind": "INSPECT",
+    "section": "PROPORTIONAL",
+    "stage": 177,
+    "note": "Blender workflow equivalent; exact Softimage behavior remains unverified"
+  },
+  {
+    "path": "Model/Modify/Component/View Plane Proportional Transform Tool",
+    "kind": "VIEW_PROPORTIONAL",
+    "note": "Blender move tool with View orientation and proportional editing",
+    "stage": 178
+  },
+  {
+    "path": "Model/Modify/Component/Mark Hard Edge/Vertex",
+    "kind": "SHARP",
+    "note": "Mark selected Blender edges sharp; native hard-vertex behavior is not implemented",
+    "stage": 179
+  },
+  {
+    "path": "Model/Modify/Component/Set Edge/Vertex Crease Value",
+    "kind": "CREASE",
+    "stage": 180,
+    "note": "Set Blender crease_edge and crease_vert attributes on selected mesh components, range zero to one"
+  },
+  {
+    "path": "View/Animation/Weight Editor",
+    "kind": "INSPECT",
+    "section": "WEIGHTS",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 181
+  },
+  {
+    "path": "View/Animation/Shape Manager",
+    "kind": "INSPECT",
+    "section": "SHAPES",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 182
+  },
+  {
+    "path": "View/Animation/Keying Panel",
+    "kind": "INSPECT",
+    "section": "KEYING",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 183
+  },
+  {
+    "path": "View/Animation/Keyable Parameters Editor",
+    "kind": "INSPECT",
+    "section": "KEYABLE",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 184
+  },
+  {
+    "path": "View/General/Mini Transform Panel",
+    "kind": "INSPECT",
+    "section": "TRANSFORM",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 185
+  },
+  {
+    "path": "View/General/Scene Search",
+    "kind": "INSPECT",
+    "section": "SEARCH",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 186
+  },
+  {
+    "path": "View/General/Scene Layer Manager",
+    "kind": "INSPECT",
+    "section": "COLLECTIONS",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 187
+  },
+  {
+    "path": "View/General/External Files Manager",
+    "kind": "INSPECT",
+    "section": "FILES",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 188
+  },
+  {
+    "path": "View/Rendering/Texturing/Material Manager",
+    "kind": "INSPECT",
+    "section": "MATERIALS",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 189
+  },
+  {
+    "path": "View/Rendering/Texturing/Material Panel",
+    "kind": "INSPECT",
+    "section": "MATERIAL",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 190
+  },
+  {
+    "path": "View/Rendering/Texturing/Render Manager",
+    "kind": "INSPECT",
+    "section": "RENDER",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 191
+  },
+  {
+    "path": "View/Animation/Cache Manager",
+    "kind": "INSPECT",
+    "section": "CACHE",
+    "note": "Bounded Blender inspector; not a full reconstruction of the named XSI editor",
+    "stage": 192
+  },
+  {
+    "path": "Render/Pass/Edit/New Pass/Diffuse",
+    "kind": "PASS",
+    "properties": [
+      "use_pass_diffuse_direct",
+      "use_pass_diffuse_indirect",
+      "use_pass_diffuse_color"
+    ],
+    "note": "New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass",
+    "stage": 193
+  },
+  {
+    "path": "Render/Pass/Edit/New Pass/Reflection",
+    "kind": "PASS",
+    "properties": [
+      "use_pass_glossy_direct",
+      "use_pass_glossy_indirect",
+      "use_pass_glossy_color"
+    ],
+    "note": "New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass",
+    "stage": 194
+  },
+  {
+    "path": "Render/Pass/Edit/New Pass/Refraction",
+    "kind": "PASS",
+    "properties": [
+      "use_pass_transmission_direct",
+      "use_pass_transmission_indirect",
+      "use_pass_transmission_color"
+    ],
+    "note": "New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass",
+    "stage": 195
+  },
+  {
+    "path": "Render/Pass/Edit/New Pass/Shadow",
+    "kind": "PASS",
+    "properties": [
+      "use_pass_shadow"
+    ],
+    "note": "New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass",
+    "stage": 196
+  },
+  {
+    "path": "Render/Pass/Edit/New Pass/Ambient",
+    "kind": "PASS",
+    "properties": [
+      "use_pass_ambient_occlusion"
+    ],
+    "note": "New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass",
+    "stage": 197
+  },
+  {
+    "path": "Render/Pass/Edit/New Pass/Glow",
+    "kind": "PASS",
+    "properties": [
+      "use_pass_emit"
+    ],
+    "note": "New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass",
+    "stage": 198
+  },
+  {
+    "path": "Render/Pass/Edit/New Pass/Highlight",
+    "kind": "PASS",
+    "properties": [
+      "use_pass_glossy_direct"
+    ],
+    "note": "New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass",
+    "stage": 199
+  },
+  {
+    "path": "Render/Pass/Edit/New Pass/Ambient/Diffuse",
+    "kind": "PASS",
+    "properties": [
+      "use_pass_diffuse_color"
+    ],
+    "note": "New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass",
+    "stage": 200
+  },
+  {
+    "path": "Render/Pass/Edit/New Pass/Volumic",
+    "kind": "PASS",
+    "properties": [
+      "use_volumes"
+    ],
+    "note": "New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass",
+    "stage": 201
+  },
+  {
+    "path": "Display/Reset (All 3D Views)",
+    "kind": "RESET_VIEWS",
+    "note": "Restore saved Open XSI viewport and camera homes in all modeling views; exact native home definitions remain unverified",
+    "stage": 202
+  }
+]

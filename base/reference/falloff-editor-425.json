@@ -1,0 +1,18 @@
+{
+  "user_reference": "C:\\Users\\Steve\\AppData\\Local\\Temp\\codex-clipboard-56dfa60c-8979-4b12-9a3b-47b1172f1f8a.png",
+  "user_reference_sha256": "798bc44b5b3ffb61eeb168d07dd990d7f37720c676a057a4b5fd17c87d1c6f81",
+  "native_version": "Softimage 2015 SP2",
+  "guide": "D:/My Documents/Softimage_Docs/softimage_2015_offline_help_enu/userguide/files/property6064.htm",
+  "spdl": "C:/Program Files/Autodesk/Softimage 2015 SP2/Application/spdl/C3DMoveComponentProportionalOp.spdl",
+  "documented": [
+    "Distance Limit and Falloff Bias are Persistable, Animatable",
+    "Falloff Profile is a persistent curve",
+    "Bias changes influence without changing profile shape"
+  ],
+  "replacement_implementation": [
+    "Monotonic-time cubic Bezier knots, clamped amplitudes",
+    "Schlick bias with neutral .5; exact native formula unverified"
+  ],
+  "native_runtime_replay": false,
+  "fully_native_equivalent": false
+}

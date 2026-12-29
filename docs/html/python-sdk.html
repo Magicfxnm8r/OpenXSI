@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python Scripting &amp; Command History — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Reference &amp; Scripting &rsaquo; <strong>Python Scripting &amp; Command History</strong></span>
+    <a href="../index.html#python-sdk" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Python Scripting &amp; Command History</h1>
+  <p>OpenXSI runs on Blender 5.3's Python 3.11+ runtime while supporting Softimage-style command recall in the bottom Command Line.</p>
+<h2>Command Line &amp; History</h2>
+<ul>
+  <li>The bottom command line logs recent actions. Scroll the mouse wheel over the command line or click the history arrow to pick any prior command and press <kbd>Enter</kbd> to re-run it.</li>
+  <li>Common Softimage commands (such as <code>CreatePrim "Sphere", "MeshSurface"</code>, <code>GetPrim "Null"</code>, <code>SaveKey</code>, <code>Translate</code>, <code>Rotate</code>, <code>Scale</code>, <code>DeleteObj</code>) are accepted directly alongside native <code>bpy.ops.*</code> Python expressions.</li>
+</ul>
+<h2>Useful OpenXSI Python Entry Points</h2>
+<pre><code>import bpy
+# Toggle in-viewport Render Region (Q)
+bpy.ops.openxsi.render_region_toggle()
+# Open dedicated Softimage editors
+bpy.ops.openxsi.texture_editor()
+bpy.ops.openxsi.animation_mixer()
+bpy.ops.openxsi.shape_manager()
+bpy.ops.openxsi.construction_history()
+# Switch active Render Pass (applies visibility, world &amp; partition materials)
+import pass_manager
+pass_manager.activate(bpy.context, 'Default_Pass')
+# Open a specific OpenXSI offline docs page
+import openxsi_docs
+openxsi_docs.open_help('material-manager')</code></pre>
+  <div class="pager"><a href="menu-reference.html">&larr; Complete 13-Root Menu Reference</a><span></span></div>
+</body>
+</html>

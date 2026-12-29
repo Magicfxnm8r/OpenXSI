@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redshift Environment Shader — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Lighting, Rendering &amp; Passes &rsaquo; <strong>Redshift Environment Shader</strong></span>
+    <a href="../index.html#redshift-environment" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Redshift Environment Shader</h1>
+  <p>Inspect the active pass's Environment via <code>Render &gt; Render &gt; Pass Options... &gt; Pass Shaders</code> and double-clicking <strong><code>Redshift_Environment</code></strong>.</p>
+<h2>Cycles World Alignment</h2>
+<ul>
+  <li><strong>Softimage Y-Up Spherical Alignment</strong>: Automatically aligns Softimage spherical environment maps to Blender's Z-up world coordinates (unmirrored) with live Rotation X/Y/Z controls.</li>
+  <li><strong>Ray-Type Intensity Multipliers</strong>: Separate live strength sliders for <strong>Background / Refraction</strong>, <strong>Reflections</strong>, and <strong>GI (Diffuse)</strong> rays, driven by a Cycles <code>ShaderNodeLightPath</code> network.</li>
+  <li><strong>Texture &amp; Clip Editing</strong>: Click <code>Edit</code> next to <code>Map</code> to open the Environment's Image Clip PPG (Color Profile, Exposure, Gamma).</li>
+</ul>
+  <div class="pager"><a href="render-passes.html">&larr; Render Passes &amp; Partition Overrides</a><a href="redshift-lights.html">Redshift &amp; Softimage Lights &rarr;</a></div>
+</body>
+</html>

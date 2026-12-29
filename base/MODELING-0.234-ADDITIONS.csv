@@ -1,0 +1,128 @@
+﻿Menu path,Implementation,Comparison note
+Material/Ambient Occlusion,MATERIAL,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/More...,SHADER_EDITOR,Open Blender Shader Editor; not the XSI shader browser.
+Material/Toon Host,MATERIAL,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint,MATERIAL,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint Ambient,MATERIAL,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint Highlight,MATERIAL,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint Rimlight,MATERIAL,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint Rounded,MATERIAL,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint and Host,MATERIAL,Blender node material; illumination and compositing differ from the native mental ray shader.
+Model/Create/Curve/Blend,CURVE,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Curve/Extract Segment,CURVE,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Curve/Fit on Curve,CURVE,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Curve/Merge,CURVE,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Curve/Sketch,CURVE,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Model/New Empty Referenced Model,EMPTY,Create an unloaded Blender collection-instance placeholder with a .blend source path.
+Model/Create/Model/New Model,MODEL,Create a Blender collection containing selected objects; not an XSI model namespace.
+Model/Create/Model/New Referenced Model,LINK,Link a collection from a Blender .blend file; not XSI .emdl referencing.
+Model/Create/Poly. Mesh/Boolean/Difference,BOOLEAN,"Editable Blender Boolean modifier on the active mesh; operands retained, native generator history differs"
+Model/Create/Poly. Mesh/Boolean/Intersection,BOOLEAN,"Editable Blender Boolean modifier on the active mesh; operands retained, native generator history differs"
+Model/Create/Poly. Mesh/Boolean/Union,BOOLEAN,"Editable Blender Boolean modifier on the active mesh; operands retained, native generator history differs"
+Model/Create/Poly. Mesh/Extrusion - 2 Profiles,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Extrusion Along Axis,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Extrusion Along Curve,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Loft,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Merge,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Revolution Around Axis,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Skeleton/2D Chain,SKELETON,"Create a straight editable Blender bone chain. Native planar drawing, spine/tail rigs, effectors and XSI solvers are not reconstructed."
+Model/Create/Skeleton/3D Chain,SKELETON,"Create a straight editable Blender bone chain. Native planar drawing, spine/tail rigs, effectors and XSI solvers are not reconstructed."
+Model/Create/Skeleton/Add Bone to Chain,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Align Root to First Bone,SKELETON,Align root-bone roll toward its first child in Blender; independent XSI chain-root transforms differ.
+Model/Create/Skeleton/Align Root to First Bone When Drawing,SKELETON,Toggle aligned root-null creation for new OpenXSI chains; Blender interactive Extrude drawing does not use this setting.
+Model/Create/Skeleton/Apply Skeleton Pose,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Break Chain at Bone,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Chain Preferred Axis,SKELETON,Reset selected Blender edit-bone rolls to zero; this is not the native IK preferred-axis setting.
+Model/Create/Skeleton/Chain Up-Vector,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Create Chain from Curve,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Create Control Splines,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Create Spine,SKELETON,"Create a straight editable Blender bone chain. Native planar drawing, spine/tail rigs, effectors and XSI solvers are not reconstructed."
+Model/Create/Skeleton/Create Tail,SKELETON,"Create a straight editable Blender bone chain. Native planar drawing, spine/tail rigs, effectors and XSI solvers are not reconstructed."
+Model/Create/Skeleton/Draw Bones,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Duplicate Symmetry,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Inspect Chain Properties...,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Key All Bone Rotations,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Move Joint/Branch,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Remove Neutral Pose,SKELETON,Restore original rest coordinates saved by OpenXSI Set Neutral Pose; does not decode an XSI neutral pose.
+Model/Create/Skeleton/Reset Bone to Preferred Rotation,SKELETON,Zero selected Blender pose-bone rotations; native preferred rotations are not imported.
+Model/Create/Skeleton/SI|3D Skeleton Drawing,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Set Maximum Rotation Limit,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Set Minimum Rotation Limit,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Set Neutral Pose,SKELETON,"Write a Blender rest pose for selected bones, retaining the original rest coordinates for restoration; not XSI neutral transforms."
+Model/Create/Skeleton/Store Skeleton Pose,SKELETON,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Surf. Mesh/Assemble,SURFACE_ASSEMBLE,Join Blender surface objects as separate editable NURBS patches; no edge welding or continuity solving.
+Model/Create/Surf. Mesh/Extrusion - 2 Profiles,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Surf. Mesh/Extrusion Along Axis,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Surf. Mesh/Extrusion Along Curve,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Surf. Mesh/Loft,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Surf. Mesh/Merge,SURFACE_ASSEMBLE,Join Blender surface patches into one editable surface object; native boundary merging is not reproduced.
+Model/Create/Surf. Mesh/Revolution Around Axis,CONSTRUCTION,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Text/Planar Mesh,TEXT_MESH,Create Blender font text and convert to polygon mesh; native text tessellation differs.
+Model/Create/Text/Solid Mesh,TEXT_MESH,Create Blender font text and convert to polygon mesh; native text tessellation differs.
+Model/Get/Primitive/Annotation,ANNOTATION,Editable Blender text object at the cursor; not the native XSI annotation property.
+Model/Get/Primitive/Camera/Stereo,STEREO,Create a Blender camera configured for stereo multiview; native stereo rig controls differ.
+Model/Get/Primitive/Light/Associate Light,LIGHT_LINK,Set a Blender light-link receiver collection from selected geometry; differs from XSI light association.
+Model/Get/Primitive/Light/Light Box,LIGHT_BOX,Create six inward-facing Blender area lights around the cursor; not the native light-box rig.
+Model/Get/Primitive/Model/Biped - Box,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Body - Man,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Body - Woman,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Character - Man,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Face - Man,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Face - Woman,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Bull,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Car,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Fish,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Horse,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Lizard,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Male,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - T_rex,NATIVE_ASSET,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Surface/Cone,SURFACE_PRIMITIVE,"Editable Blender NURBS surface patches; axes, topology and seams differ from native XSI primitives."
+Model/Get/Primitive/Surface/Cube,SURFACE_PRIMITIVE,"Editable Blender NURBS surface patches; axes, topology and seams differ from native XSI primitives."
+Model/Get/Primitive/Surface/Disc,SURFACE_PRIMITIVE,"Editable Blender NURBS surface patches; axes, topology and seams differ from native XSI primitives."
+Model/Modify/Component/Attach/Detach Volume Deform,VOLUME,"Blender lattice deformation of the active object, not an XSI component-volume operator."
+Model/Modify/Component/Inspect Volume Deform...,VOLUME,"Blender lattice deformation of the active object, not an XSI component-volume operator."
+Model/Modify/Component/Relative Mode,RELATIVE,Toggle zero-based translation offsets in the OpenXSI component-position fields. Native rotate/scale relative modes are not reproduced.
+Model/Modify/Component/Set User Normals/Auto,NORMALS,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Set User Normals/Copy,NORMALS,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Set User Normals/Paste,NORMALS,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Set User Normals/Settings...,NORMALS,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Set User Normals/User,NORMALS,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Tweak User Normals Tool,NORMALS,Use Blender custom-normal rotation on selected edit-mesh normals.
+Model/Modify/Component/View Plane Pivot Transform Tool,VIEW_PIVOT,Activate Blender move with View orientation and 3D Cursor pivot; native pivot interaction differs.
+Model/Modify/Component/Volume Deform Setup...,VOLUME,"Blender lattice deformation of the active object, not an XSI component-volume operator."
+Model/Modify/Curve/Reparameterize,CURVE,Blender NURBS/spline edit; no native XSI knot-vector equivalence is claimed.
+Model/Modify/Curve/Set Knots Multiplicity,CURVE,Blender NURBS/spline edit; no native XSI knot-vector equivalence is claimed.
+Model/Modify/Curve/Shift U,CURVE,Blender NURBS/spline edit; no native XSI knot-vector equivalence is claimed.
+Model/Modify/Deform/Cluster Center,HOOK,Create a Blender Hook and control null for selected vertices; not an XSI cluster-center property.
+Model/Modify/Deform/Fold,DEFORM,Blender Simple Deform bend; not the XSI fold operator.
+Model/Modify/Deform/Shape Jitter,JITTER,Seeded displacement of selected Blender mesh vertices; not the native ICE compound.
+Model/Modify/Deform/by Cage,DEFORM,Blender deform modifier with selected target; Mesh/Surface Deform are bound in the current rest pose.
+Model/Modify/Deform/by Spine,DEFORM,Blender deform modifier with selected target; Mesh/Surface Deform are bound in the current rest pose.
+Model/Modify/Deform/by Surface,DEFORM,Blender deform modifier with selected target; Mesh/Surface Deform are bound in the current rest pose.
+Model/Modify/Deform/by Volume,VOLUME,Create/toggle a Blender lattice deformer for the active object; native volume-deform evaluation differs.
+Model/Modify/Model/Add Empty Delta,DELTA_NEW,Store an instance transform snapshot as an OpenXSI JSON record; not an XSI model delta.
+Model/Modify/Model/Convert To Reference...,EXPORT,Write selected objects to a new .blend collection library and instance it. Refuses to overwrite existing files.
+Model/Modify/Model/Export Delta,DELTA_EXPORT,Export an OpenXSI instance-transform JSON snapshot to a new JSON file; not native XSI delta data.
+Model/Modify/Model/Import Delta,DELTA_IMPORT,Apply an OpenXSI instance-transform JSON snapshot; does not read XSI .delta files.
+Model/Modify/Model/Make Referenced Model Local,LOCAL,Append a local copy of the selected instance collection from its Blender source library.
+Model/Modify/Model/Set Resolution/First Resolution,RESTORE,Restore the offloaded Blender collection instance; native multiple-resolution semantics differ.
+Model/Modify/Model/Set Resolution/OffLoaded,OFFLOAD,Unload the selected Blender collection instance while retaining its source library path.
+Model/Modify/Model/Set Resolution/Second Resolution,RESOLUTION_2,Choose and instance a Blender collection as resolution two; not an XSI external model resolution.
+Model/Modify/Model/Set Resolution/Third Resolution,RESOLUTION_3,Choose and instance a Blender collection as resolution three; not an XSI external model resolution.
+Model/Modify/Model/Update Referenced Model,RELOAD,Reload the selected instance collection's Blender library; affects all users of that library.
+Model/Modify/Surf. Mesh/Insert Knot Curve,SURFACE_EDIT,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Open/Close,SURFACE_EDIT,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Remove Knot,SURFACE_EDIT,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Reparameterize,SURFACE_EDIT,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Shift UV,SURFACE_EDIT,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Swap UV,SURFACE_EDIT,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Property/Binormal,PROPERTY,Explicit Blender data operation; native XSI property schema and operator history are not reproduced.
+Property/Delete Override,PROPERTY,Restore the display properties stored by OpenXSI Override; not native XSI override removal.
+Property/GATOR,PROPERTY,"Add a Blender Data Transfer modifier for custom normals only; UVs, weights, shapes and XSI GATOR matching are not transferred."
+Property/Override,PROPERTY,"Store and temporarily override Blender object color, display type and render visibility; not an XSI parameter override set."
+Property/Point Oven Morph Property,CACHE_IMPORT,Read an MDD vertex cache through Blender Mesh Cache; point count and order must match. This does not load the Point Oven plug-in.
+Property/Polygon Cluster Visibility,PROPERTY,Hide selected edit-mesh faces in Blender; native polygon-cluster visibility properties differ.
+Property/Symmetry Map,PROPERTY,Explicit Blender data operation; native XSI property schema and operator history are not reproduced.
+Property/Tangent,PROPERTY,Explicit Blender data operation; native XSI property schema and operator history are not reproduced.
+Property/TextProp,PROPERTY,Explicit Blender data operation; native XSI property schema and operator history are not reproduced.
+Property/Ultimapper,PROPERTY,Open Blender bake settings. Does not launch a bake or reconstruct XSI Ultimapper.

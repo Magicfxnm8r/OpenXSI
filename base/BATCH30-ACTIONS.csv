@@ -1,0 +1,31 @@
+﻿Item,XSI menu path,Implementation kind,Difference from Softimage
+1,Display/Attributes/Attachments (Annotation and Synoptic),OVERLAY,Toggle Blender annotations; Synoptic attachments are not implemented.
+2,Display/Attributes/Invisible Components,OVERLAY,Toggle Blender retopology overlay for occluded edit geometry; not XSI hidden-component display.
+3,Display/Attributes/NURBS Hulls,OVERLAY,Toggle Blender viewport wire overlay; does not independently filter NURBS hulls.
+4,Display/Attributes/Sampled Points,OVERLAY,Toggle Blender edit-mode element indices; not XSI sampled-point markers.
+5,Display/Attributes/Cones,LIGHT_BOOL,Toggle selected Blender spot light cones; not the complete XSI cone attribute filter.
+6,Display/Attributes/Distance to Output Camera,CAMERA_BOOL,Toggle selected Blender camera distance limits; not distance labels on all scene objects.
+7,Display/Attributes/Subdivision Surfaces,SUBDIV_DISPLAY,Toggle viewport evaluation of selected objects' subdivision modifiers; differs from XSI surface display attributes.
+8,Display/Objects/Control Objects,SPACE_BOOL,Toggle Blender Empty viewport filter; XSI control objects have additional types.
+9,Display/Objects/Implicit Geometry,SPACE_BOOL,Toggle Blender metaball viewport filter; not XSI implicit geometry.
+10,Display/Objects/Instances,OBJECT_FILTER,Hide/reveal collection-instance objects in the current view layer.
+11,Display/Objects/Transform Groups,OBJECT_FILTER,Hide/reveal OpenXSI transform-group nulls in the current view layer.
+12,Edit/Copy,CLIPBOARD,Blender object clipboard; component and XSI scene clipboard formats are not supported.
+13,Edit/Cut,CLIPBOARD,Blender object clipboard; component and XSI scene clipboard formats are not supported.
+14,Edit/Paste,CLIPBOARD,Blender object clipboard; component and XSI scene clipboard formats are not supported.
+15,Edit/Model/New Model,MODEL,Create a Blender collection containing selected objects; not an XSI model namespace.
+16,Edit/Duplicate/Instantiate/Duplicate Multiple,DUPLICATE,Create offset Blender object copies; linked data for Clone/Instance. XSI operator propagation is not implemented.
+17,Edit/Duplicate/Instantiate/Clone Multiple,DUPLICATE,Create offset Blender object copies; linked data for Clone/Instance. XSI operator propagation is not implemented.
+18,Edit/Duplicate/Instantiate/Instance Multiple,DUPLICATE,Create offset Blender object copies; linked data for Clone/Instance. XSI operator propagation is not implemented.
+19,Edit/Duplicate/Instantiate/Duplicate Symmetry,SYMMETRY,Duplicate selected objects and reflect world transforms about the global X plane; not XSI symmetry operators.
+20,Render/Get/Shader/Surface (=)/Edit,INSPECT,Inspect active Blender material surface parameters; not the XSI shader PPG.
+21,Render/Get/Shader/Surface (=)/Disconnect,DISCONNECT,"Disconnect active Blender material Surface output links, retaining shader nodes; shared materials affect every user."
+22,Property/Attribute Display,INSPECT,Inspect active Blender viewport overlays; not XSI attribute display properties.
+23,Property/Render Map,INSPECT,Edit Blender bake settings; does not run a bake or reproduce XSI render maps.
+24,Property/Static KineState,INSPECT,Inspect delta transforms and transform locks; not XSI Static KineState evaluation.
+25,Render/Render/Regions/Display/Alpha,CHANNEL,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+26,Render/Render/Regions/Display/Alpha-Blended RGB,CHANNEL,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+27,Render/Render/Regions/Display/Blue,CHANNEL,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+28,Render/Render/Regions/Display/Green,CHANNEL,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+29,Render/Render/Regions/Display/RGB Only,CHANNEL,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+30,Render/Render/Regions/Display/Red,CHANNEL,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.

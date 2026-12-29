@@ -1,0 +1,17 @@
+{
+  "blender": "5.2.0 LTS",
+  "checks": [
+    "Parametric sphere: 58 vertices",
+    "Object transform",
+    "Component selection",
+    "Component translation",
+    "Geometry Nodes offset evaluated",
+    "Authored geometry preserved",
+    "Animation midpoint evaluates",
+    "Save/reopen preserves animation and modifier",
+    "Save/reopen preserves evaluated geometry"
+  ],
+  "passed": 9,
+  "manual_visual_review": false,
+  "softimage_parity": "Not established by these Blender workflow checks"
+}

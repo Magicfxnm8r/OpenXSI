@@ -1,0 +1,510 @@
+{
+  "version": "13.2.163.0",
+  "scope": "Preset observations and incomplete override diagnostics only; not 22 successful operation comparisons",
+  "presets": {
+    "Attractor": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Attractor",
+      "type": "attractor",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "mute",
+          "value": false
+        },
+        {
+          "name": "ampl",
+          "value": -3.0
+        },
+        {
+          "name": "local",
+          "value": true
+        },
+        {
+          "name": "range",
+          "value": 5.0
+        },
+        {
+          "name": "decay",
+          "value": 1.0
+        }
+      ]
+    },
+    "Bone": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Bone",
+      "type": "bone",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "length",
+          "value": 1.0
+        },
+        {
+          "name": "lock_scl_display_radius",
+          "value": false
+        },
+        {
+          "name": "radius",
+          "value": 1.0
+        },
+        {
+          "name": "primary_icon",
+          "value": 1
+        },
+        {
+          "name": "shadow_icon",
+          "value": 0
+        },
+        {
+          "name": "shadow_offsetX",
+          "value": 0.0
+        },
+        {
+          "name": "shadow_offsetY",
+          "value": 0.0
+        },
+        {
+          "name": "shadow_offsetZ",
+          "value": 0.0
+        },
+        {
+          "name": "shadow_scaleX",
+          "value": 1.0
+        },
+        {
+          "name": "shadow_scaleZ",
+          "value": 1.0
+        },
+        {
+          "name": "axisx",
+          "value": 0.0
+        },
+        {
+          "name": "axisy",
+          "value": 0.0
+        },
+        {
+          "name": "axisz",
+          "value": 0.0
+        },
+        {
+          "name": "size",
+          "value": 1.0
+        },
+        {
+          "name": "shadow_colour_custom",
+          "value": false
+        },
+        {
+          "name": "R",
+          "value": 0.0
+        },
+        {
+          "name": "G",
+          "value": 0.0
+        },
+        {
+          "name": "B",
+          "value": 0.0
+        },
+        {
+          "name": "usedisplaymode",
+          "value": false
+        },
+        {
+          "name": "shadow_usedisplaymode",
+          "value": false
+        }
+      ]
+    },
+    "Eddy": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Eddy",
+      "type": "eddy",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "mute",
+          "value": false
+        },
+        {
+          "name": "flow_viscosity",
+          "value": 0.2
+        },
+        {
+          "name": "tangential_component",
+          "value": 4.0
+        },
+        {
+          "name": "radial_component",
+          "value": -2.0
+        },
+        {
+          "name": "axial_component",
+          "value": 0.0
+        },
+        {
+          "name": "radius",
+          "value": 2.0
+        },
+        {
+          "name": "range",
+          "value": 5.0
+        },
+        {
+          "name": "radial_decay",
+          "value": 0.0
+        },
+        {
+          "name": "axial_decay",
+          "value": 0.0
+        },
+        {
+          "name": "use_size",
+          "value": true
+        }
+      ]
+    },
+    "Gravity": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Gravity",
+      "type": "gravity",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "mute",
+          "value": false
+        },
+        {
+          "name": "ampl",
+          "value": 98.1
+        }
+      ]
+    },
+    "Vortex": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Vortex",
+      "type": "vortex",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "mute",
+          "value": false
+        },
+        {
+          "name": "ampl",
+          "value": 3.0
+        },
+        {
+          "name": "local",
+          "value": true
+        },
+        {
+          "name": "range",
+          "value": 5.0
+        },
+        {
+          "name": "decay",
+          "value": 1.0
+        },
+        {
+          "name": "radial",
+          "value": -2.0
+        }
+      ]
+    },
+    "Drag": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Drag",
+      "type": "drag",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "mute",
+          "value": false
+        },
+        {
+          "name": "ampl",
+          "value": 1.0
+        },
+        {
+          "name": "assume_area",
+          "value": true
+        },
+        {
+          "name": "area_radius",
+          "value": 0.10000000149011612
+        },
+        {
+          "name": "flow_type",
+          "value": 0
+        }
+      ]
+    },
+    "Fan": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Fan",
+      "type": "fan",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "mute",
+          "value": false
+        },
+        {
+          "name": "velocity",
+          "value": 10.0
+        },
+        {
+          "name": "flow_viscosity",
+          "value": 0.2
+        },
+        {
+          "name": "radius",
+          "value": 2.0
+        },
+        {
+          "name": "range",
+          "value": 5.0
+        },
+        {
+          "name": "radial_decay",
+          "value": 1.0
+        },
+        {
+          "name": "axial_decay",
+          "value": 1.0
+        },
+        {
+          "name": "use_size",
+          "value": true
+        }
+      ]
+    },
+    "Wind": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Wind",
+      "type": "wind",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "mute",
+          "value": false
+        },
+        {
+          "name": "velocity",
+          "value": 4.0
+        },
+        {
+          "name": "flow_viscosity",
+          "value": 0.2
+        },
+        {
+          "name": "use_size",
+          "value": true
+        }
+      ]
+    },
+    "Turbulence": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Turbulence",
+      "type": "turbulence",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "mute",
+          "value": false
+        },
+        {
+          "name": "ampl",
+          "value": 50.0
+        },
+        {
+          "name": "attenuation",
+          "value": 0.0
+        },
+        {
+          "name": "isofreq",
+          "value": true
+        },
+        {
+          "name": "freqx",
+          "value": 1.0
+        },
+        {
+          "name": "freqy",
+          "value": 1.0
+        },
+        {
+          "name": "freqz",
+          "value": 1.0
+        },
+        {
+          "name": "freqtime",
+          "value": 2.0
+        },
+        {
+          "name": "complexity",
+          "value": 1
+        },
+        {
+          "name": "noisetype",
+          "value": 0
+        },
+        {
+          "name": "seed",
+          "value": 12345
+        }
+      ]
+    },
+    "Wave": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "Wave",
+      "type": "wave",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "type",
+          "value": 0
+        },
+        {
+          "name": "vel",
+          "value": 10.0
+        },
+        {
+          "name": "acc",
+          "value": 0.0
+        },
+        {
+          "name": "vert_start",
+          "value": 10000.0
+        },
+        {
+          "name": "vert_end",
+          "value": 10000.0
+        },
+        {
+          "name": "period",
+          "value": true
+        },
+        {
+          "name": "time_period",
+          "value": false
+        },
+        {
+          "name": "dir",
+          "value": 0
+        }
+      ]
+    },
+    "Volume Deform": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "SphereVolume",
+      "type": "volume_deform",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "radius",
+          "value": 4.0
+        },
+        {
+          "name": "savegeom",
+          "value": true
+        }
+      ]
+    },
+    "Toric": {
+      "scope": "GetPrim preset only, not simulation/deformation execution",
+      "preset": "ToricForce",
+      "type": "Toric_Force",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "mute",
+          "value": false
+        },
+        {
+          "name": "flow_viscosity",
+          "value": 0.2
+        },
+        {
+          "name": "tangential_component",
+          "value": 4.0
+        },
+        {
+          "name": "radial_component",
+          "value": -3.0
+        },
+        {
+          "name": "axial_component",
+          "value": 2.0
+        },
+        {
+          "name": "main_radius",
+          "value": 3.0
+        },
+        {
+          "name": "section_radius",
+          "value": 1.0
+        },
+        {
+          "name": "extent",
+          "value": 360.0
+        },
+        {
+          "name": "decay",
+          "value": 0.0
+        },
+        {
+          "name": "use_size",
+          "value": true
+        }
+      ]
+    }
+  },
+  "override_batch_attempts": {
+    "Materials": {
+      "command": "StoreMaterialProperties",
+      "passed": false,
+      "error": "(-2147418113, 'Catastrophic failure', None, None)"
+    },
+    "Geometry Approximation": {
+      "command": "StoreGeomApproxProperties",
+      "passed": false,
+      "error": "(-2147418113, 'Catastrophic failure', None, None)"
+    },
+    "Visibility": {
+      "command": "StoreVisibilityProperties",
+      "passed": false,
+      "error": "(-2147418113, 'Catastrophic failure', None, None)"
+    }
+  },
+  "override_direct_api_attempts": {
+    "Materials": {
+      "override_type": "#Override",
+      "error": "'NoneType' object has no attribute 'FullName'",
+      "passed": false,
+      "override_name": "Root.Override"
+    },
+    "Geometry Approximation": {
+      "override_type": "#Override",
+      "error": "'NoneType' object has no attribute 'FullName'",
+      "passed": false,
+      "override_name": "Root.Override"
+    },
+    "Visibility": {
+      "override_type": "#Override",
+      "passed": true,
+      "parameters": [
+        {
+          "name": "Name",
+          "value": "Override"
+        }
+      ],
+      "source_property": "Child.visibility",
+      "override_name": "Root.Override"
+    }
+  },
+  "override_behavior_verified": false
+}

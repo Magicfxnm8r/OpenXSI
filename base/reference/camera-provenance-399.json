@@ -1,0 +1,8 @@
+{
+  "version": "13.2.163.0",
+  "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DCamera.spdl",
+  "sha256": "fe18029be4465af762ed2b088fe029d6fcc5f300437cc256e867554b279b556b",
+  "evidence": "fovtype Horizontal=1 in installed SPDL; fresh native default positions, field of view, focal, clipping; actual root and interest motion fixture",
+  "coordinate_map": "(x,y,z) native -> (x,-z,y) Blender",
+  "visual": "User expanded Explorer screenshot; original vector icons, no native bitmap assets copied"
+}

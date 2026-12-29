@@ -1,0 +1,9 @@
+{
+  "material": "Sources.Materials.DefaultLib.ManagerMaterial", 
+  "version": "13.2.163.0", 
+  "users": [
+    "cube1", 
+    "sphere1"
+  ], 
+  "passed": true
+}

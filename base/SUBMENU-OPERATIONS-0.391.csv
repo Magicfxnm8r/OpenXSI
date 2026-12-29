@@ -1,0 +1,71 @@
+﻿Menu path,Status,Evidence/limit
+Model/Create/Curve/Extract from Surface,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Attractor,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Drag,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Eddy,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Fan,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Gravity,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Toric,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Turbulence,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Volume Deform,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Vortex,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Wave,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Control Object/Wind,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Arc,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Bone,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Circle,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Cone,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Cube,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Cylinder,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Disc,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Grid,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Sphere,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Spiral,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Square,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Implicit/Torus,Disabled - operation not implemented,Missing implementation
+Model/Get/Primitive/Point Cloud/Cone,Bounded counterpart,Real Blender Point Cloud; default positions checked against fresh native samples; editable implicit/ICE history unavailable
+Model/Get/Primitive/Point Cloud/Cube,Bounded counterpart,Real Blender Point Cloud; default positions checked against fresh native samples; editable implicit/ICE history unavailable
+Model/Get/Primitive/Point Cloud/Cylinder,Bounded counterpart,Real Blender Point Cloud; default positions checked against fresh native samples; editable implicit/ICE history unavailable
+Model/Get/Primitive/Point Cloud/Disc,Bounded counterpart,Real Blender Point Cloud; default positions checked against fresh native samples; editable implicit/ICE history unavailable
+Model/Get/Primitive/Point Cloud/Empty,Bounded counterpart,Real Blender Point Cloud; default positions checked against fresh native samples; editable implicit/ICE history unavailable
+Model/Get/Primitive/Point Cloud/Grid,Bounded counterpart,Real Blender Point Cloud; default positions checked against fresh native samples; editable implicit/ICE history unavailable
+Model/Get/Primitive/Point Cloud/Sphere,Bounded counterpart,Real Blender Point Cloud; default positions checked against fresh native samples; editable implicit/ICE history unavailable
+Model/Get/Primitive/Point Cloud/Torus,Bounded counterpart,Real Blender Point Cloud; default positions checked against fresh native samples; editable implicit/ICE history unavailable
+Property/Map Paint Tools/Brush Properties...,Disabled - operation not implemented,Missing implementation
+Property/Map Paint Tools/Paint Push Tool,Bounded counterpart,Checked Blender paint-mode entry and map/context guards; native brush/map semantics differ
+Property/Map Paint Tools/Paint Tool,Bounded counterpart,Checked Blender paint-mode entry and map/context guards; native brush/map semantics differ
+Property/Map Paint Tools/Paint Vertex Color Tool,Bounded counterpart,Checked Blender paint-mode entry and map/context guards; native brush/map semantics differ
+Property/Store in Override/Geometry Approximation,Disabled - operation not implemented,Missing implementation
+Property/Store in Override/Materials,Disabled - operation not implemented,Missing implementation
+Property/Store in Override/Selected Properties,Disabled - operation not implemented,Missing implementation
+Property/Store in Override/Visibility,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/Camera,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/Cubic,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/Cylindrical,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/Spatial,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/Spherical,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/Texture Map,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/UV,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/XY,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/XZ,Disabled - operation not implemented,Missing implementation
+Property/Texture Map/YZ,Disabled - operation not implemented,Missing implementation
+Property/Texture Projection/Camera Projection,Disabled - operation not implemented,Missing implementation
+Property/Texture Projection/Connect to Projection,Disabled - operation not implemented,Missing implementation
+Property/Texture Projection/Connect to Support,Disabled - operation not implemented,Missing implementation
+Property/Texture Projection/Constrain Support to Bounding Box,Disabled - operation not implemented,Missing implementation
+Property/Texture Projection/Contour Stretch UVs,Disabled - operation not implemented,Missing implementation
+Property/Texture Projection/Create New Projection...,Disabled - operation not implemented,Missing implementation
+Property/Texture Projection/Cubic,Bounded counterpart,32 native coordinate cases with face-wide periodic U equivalence; 79 behavior checks and 57 desktop checks. Static new UV/UVW layers only; native support/history/editor and exact unwrapped tile offsets remain incomplete
+Property/Texture Projection/Cylindrical,Bounded counterpart,32 native coordinate cases with face-wide periodic U equivalence; 79 behavior checks and 57 desktop checks. Static new UV/UVW layers only; native support/history/editor and exact unwrapped tile offsets remain incomplete
+Property/Texture Projection/Planar XY,Bounded counterpart,32 native coordinate cases with face-wide periodic U equivalence; 79 behavior checks and 57 desktop checks. Static new UV/UVW layers only; native support/history/editor and exact unwrapped tile offsets remain incomplete
+Property/Texture Projection/Planar XZ,Bounded counterpart,32 native coordinate cases with face-wide periodic U equivalence; 79 behavior checks and 57 desktop checks. Static new UV/UVW layers only; native support/history/editor and exact unwrapped tile offsets remain incomplete
+Property/Texture Projection/Planar YZ,Bounded counterpart,32 native coordinate cases with face-wide periodic U equivalence; 79 behavior checks and 57 desktop checks. Static new UV/UVW layers only; native support/history/editor and exact unwrapped tile offsets remain incomplete
+Property/Texture Projection/Spatial,Bounded counterpart,32 native coordinate cases with face-wide periodic U equivalence; 79 behavior checks and 57 desktop checks. Static new UV/UVW layers only; native support/history/editor and exact unwrapped tile offsets remain incomplete
+Property/Texture Projection/Spherical,Bounded counterpart,32 native coordinate cases with face-wide periodic U equivalence; 79 behavior checks and 57 desktop checks. Static new UV/UVW layers only; native support/history/editor and exact unwrapped tile offsets remain incomplete
+Property/Texture Projection/UV,Bounded counterpart,32 native coordinate cases with face-wide periodic U equivalence; 79 behavior checks and 57 desktop checks. Static new UV/UVW layers only; native support/history/editor and exact unwrapped tile offsets remain incomplete
+Property/Texture Projection/Unique UVs (polymesh),Disabled - operation not implemented,Missing implementation
+Property/User Data Map/Edit User Data Value,Disabled - operation not implemented,Missing implementation
+Property/User Data Map/New Template,Disabled - operation not implemented,Missing implementation
+Property/User Data Map/New Template Parameter,Disabled - operation not implemented,Missing implementation
+Property/User Data Map/New Templated Data Map,Disabled - operation not implemented,Missing implementation
+Property/User Data Map/Set User Data Value,Disabled - operation not implemented,Missing implementation

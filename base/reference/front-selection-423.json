@@ -1,0 +1,5 @@
+{
+  "evidence": "User reports/preferential request for rear-face rejection in wireframe. Native guide describes Include Backfacing Polygons for Raycast; it does not establish that every native rectangle selector has this default. No fresh Softimage runtime picking comparison.",
+  "guide": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\userprefs533.htm",
+  "guide_sha256": "5f8c0d7aa795336aa84a4dd2276d860de3043253c74e1d5d0e869f27db711ffe"
+}

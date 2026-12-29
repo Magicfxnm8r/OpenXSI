@@ -1,0 +1,27 @@
+{
+  "version": "0.443",
+  "passed": true,
+  "improvements": 30,
+  "fresh_suites": {
+    "axis-safety-443": 44,
+    "axis-desktop-443": 21,
+    "axis-native-442": 46,
+    "axis-behavior-442": 77,
+    "axis-persistence-442": 13,
+    "axis-revolution-desktop-442": 10,
+    "primitive-desktop-439": 529,
+    "camera-440": 70,
+    "light-441": 80,
+    "null-439": 33,
+    "operator-preservation-438": 8,
+    "curve-surface-preservation-437": 50
+  },
+  "total_checks": 981,
+  "previous_working_files_unchanged": 1819,
+  "native_fixture_replays": 46,
+  "fresh_native_comparisons": 0,
+  "manual_native_ui_review": false,
+  "screenshot_inspected": "validation/axis-extrusion-443.png",
+  "menu_conversion_complete": false,
+  "native_parity_certified": false
+}

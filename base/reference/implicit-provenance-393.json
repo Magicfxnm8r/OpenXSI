@@ -1,0 +1,73 @@
+{
+  "native_version": "13.2.163.0",
+  "files": [
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\ImplicitPrimitives.html",
+      "sha256": "d893ea52179b0aad43ce64b5a71eb28a9185886161183b6b3fa00e6f52bbb652"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\GetPrim.html",
+      "sha256": "1647fe1a9b3597b7bf16d21f6fd3ec3d023d8a4d3bed1c939d988044adf28559"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\NurbsCurve.Get2.html",
+      "sha256": "5819513afb941ff7d4b2bb2685eaf65bcb8cb63bb633bc2dcf505c4ca20581fa"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\NurbsCurve.EvaluatePosition.html",
+      "sha256": "bbf0db54290fe7560e55cde82493bcc682c4c72841e8d6c6032c0470d50c150b"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\DSScripts\\Primitives.vbs",
+      "sha256": "4131cd155e2247c27a44b5fc2f289e691d19bf4922b2b22866d70c226f111408"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DArc.spdl",
+      "sha256": "cd6148e73d11585d11e889038bcfec4b15d3523a57c6b54e6b8b035ecbf9de13"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DCircle.spdl",
+      "sha256": "da53a0187f6fe0ea9c52cb9ec7930daf9135f7d206ff1f47099afab738046023"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DCone.spdl",
+      "sha256": "6f5e990a51a6a3f858b890d6b9d2d106521b6040bdc612cc32216d22b5421b83"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DCube.spdl",
+      "sha256": "4303258c1e882489d9eb405225eeac7cbf130df1d8e499644c2edb49388e7ce0"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DCylinder.spdl",
+      "sha256": "ddfc6f82d8620809ea94fb7f2d96472da34e7474aa5cdc5a32ba4c12b4044be3"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DDisc.spdl",
+      "sha256": "6a8b14565747d677b194069a424ffef334870a5e9f226ed694d79bc1de706c37"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DGrid.spdl",
+      "sha256": "e40a6979a357b7d0a53206c269674a0f3004e1b45e212a8de98a19c46cc849c6"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DSphere.spdl",
+      "sha256": "ac2fdc0a6969084481bfd44f6e5249394a63eba94abfd1694f004e8b99322bd9"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DSpiral.spdl",
+      "sha256": "9eacf167b55703784b72f244ccff7d1b4cad1ada4cb8061aa9ac6552bd8484ef"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DSquare.spdl",
+      "sha256": "b801543ba8fd8fd2429d236ab1f589ffd14782df51a3130a5c88faef85d73aa6"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DTorus.spdl",
+      "sha256": "05aca7ed1516638026d94b6bcecfb0aa07206f60babc683a6bed155a5a6c076b"
+    }
+  ],
+  "source_declarations": "Implicit presets are non-rendering shapes; GetPrim selects and auto-inspects; native factory parameter ranges and labels are declared in SPDL",
+  "observations": "Fresh GetPrim parameter captures for 12 shapes; successful factory conversion geometry captures for 11 shapes",
+  "implementation_choices": "Blender Curve POLY paths; 257 native NURBS samples per curve or polygon-conversion edges; static world-origin snapshots, no path evaluation, hide_render=True",
+  "unverified": "Native viewport glyphs; implicit parameter editor/history; bone display/constraints; native analytic geometry/conversion/path semantics"
+}

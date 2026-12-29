@@ -1,0 +1,85 @@
+{
+  "native_version": "13.2.163.0",
+  "files": [
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\Create2DMap.html",
+      "sha256": "4261c5dc7d4a2ace40d5a09f39fca198b76c7a5b5f22bc34f2f727690e26391a"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\Create2DMapWithProjection.html",
+      "sha256": "ecb2cd4be2fd4574d94959d9804f86eb77fc164290ce30d2e5c7ea98814889ad"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\CreateProjection.html",
+      "sha256": "d5d721d208867b949dac1155d889d470765d8e84f81514359d75e388514e5437"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\GenerateUniqueUVs.html",
+      "sha256": "24a9d9451a6eb646d3f5cd1efc22b870c28368560c0763da6eca609eeb90f26b"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\ConnectToProjection.html",
+      "sha256": "19f01ee352406c4161d0ec4c0fc4708c04e816ca60061527adc19b140166797c"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\ConnectToSupport.html",
+      "sha256": "33b5ee0e2ee019a67c6b53efc6bce176be50635bb050e70e4530eb667e90f381"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\GenerateUVSetByContourStretching.html",
+      "sha256": "07b8102213bb3f4c2ee98c5ec07785bf5d8f563349cccd49ca89b5a589343601"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\SIStoreProp.html",
+      "sha256": "46ae10f518ff41572cf2f2f95dfef6e61b1383f3d775ef6ebce3163b05290cc0"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\StoreVisibilityProperties.html",
+      "sha256": "c2dc086d4353cecce0bcb73b157fe46a7cb1a15da4abc6b9ed0991f5e6816024"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\StoreMaterialProperties.html",
+      "sha256": "60489dda095244e0d440955ecefc68485f63d0a0e92edc03b69efb27b6fa4a7d"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\StoreGeomApproxProperties.html",
+      "sha256": "0e1f9ec8ef10906aa30da566f940e493587bfd9e26e0fa423a7b052af74f02a2"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\weightmaps_TextureMaps.htm",
+      "sha256": "6efbde62b1272a7dcb18c126357259b6058ccca057843e01173b67f809b7e413"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\property7505.htm",
+      "sha256": "f6c79b838f78f6393114610d2d07b2ffa8976fc0ffff37d4b9d5ec409bfa00e0"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\curves_CreatingCurvesfromOtherObjects.htm",
+      "sha256": "711aca7c8bd3bc667fe28fa9b386de9498cda250ab17e430ab311c922201ca28"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\properties_OverridingProperties.htm",
+      "sha256": "7e38fe57ed93d1982c1a47df01fde842d1cff9f33478b1bbdce9bfe2d8a07ac6"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DTextureProp.spdl",
+      "sha256": "c273b929be3aa910c901f10bed91de8c0c66b9f800afc08f1b75f5f23aa50090"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DGAPBrushProp.spdl",
+      "sha256": "c02683631ffa4b5a48fcd8e977855a3a6a7bd232f85e5caf3551391f17216d7c"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\DSScripts\\uixsiscripts.vbs",
+      "sha256": "13c6a20b70b0bd0d0fbcf29721b246bb2942b47eecfcd0ac81bf335f39238376"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\DSScripts\\Primitives.vbs",
+      "sha256": "4131cd155e2247c27a44b5fc2f289e691d19bf4922b2b22866d70c226f111408"
+    }
+  ],
+  "observed": "Eight Create2DMapWithProjection runtime properties/bindings; one perspective camera homogeneous UVW fixture; one GenerateUniqueUVs cube; twelve control/bone preset parameter sets",
+  "documented": "Texture maps associate a clip and UV property and can drive a Map Lookup shader. Repeat/Alternate/Remap labels and native command inputs. Surface curve extraction has an isoline/trim selection session; override storage includes local hierarchy properties",
+  "implementation": "Reusable Blender still-image ShaderNodeTree, explicit shader consumers, static per-mesh UV creation, shader-side camera UVW division; independent per-face unique UV charts",
+  "unverified": "Native image sampling and remap evaluation, native unique packing, native clip/PPG appearance, live support history, native mappable hair/ICE parameters, force simulation and override evaluation"
+}

@@ -1,0 +1,65 @@
+{
+  "native_reference": "Installed Softimage 2015 documentation and Steve supplied Project Manager screenshot",
+  "documents": [
+    {
+      "file": "projectmanager503.htm",
+      "sha256": "1f9348a4bfffc17d3dd6a0e7f874ab4ea7911ae75da794f659f582d99e88e0ff"
+    },
+    {
+      "file": "projectmanager504.htm",
+      "sha256": "3723fe4455bd94b8bf2ad71e85032c23679cf65117d8c8fad932b215b3d63c27"
+    },
+    {
+      "file": "projects_MaintainingProjectLists.htm",
+      "sha256": "b21efe3c528294988be9a2df979841274f59d0e506c41eab44908293f9fd196d"
+    },
+    {
+      "file": "projects_OpeninganExistingProject.htm",
+      "sha256": "57d378ea583f65b319ca78656b042764ea72cf502a105b84b8d498b35793562e"
+    },
+    {
+      "file": "projects_TheProjectStructure.htm",
+      "sha256": "bd55e958bb5d859db3720693453a59231801ec8b8d045678d5e565a74934786a"
+    }
+  ],
+  "native_project_lists": {
+    "C:\\Users\\Steve\\Autodesk\\Softimage_2015_SP2\\Data\\default.xsiprojects": "0b74fa9ceea6376922d1646ea394b68b9d01cc0197f85e2432aa669877f5b1c6",
+    "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Data\\factory.xsiprojects": "5e0d7c7bf3d96f411d728ea8a575d4de8f320b495c8baf9bcaa97086d0bfb892"
+  },
+  "fresh_native_runtime_comparison": false,
+  "native_source_hashes_at_packaging": {
+    "C:\\Users\\Steve\\Autodesk\\Softimage_2015_SP2\\Data\\default.xsiprojects": "39637a4ada967771c5d10f0c185133a66c5a6f189ad159b97d0a4fb51515bfbd",
+    "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Data\\factory.xsiprojects": "5e0d7c7bf3d96f411d728ea8a575d4de8f320b495c8baf9bcaa97086d0bfb892"
+  },
+  "native_source_differences_between_reads": {
+    "C:\\Users\\Steve\\Autodesk\\Softimage_2015_SP2\\Data\\default.xsiprojects": {
+      "probe": "0b74fa9ceea6376922d1646ea394b68b9d01cc0197f85e2432aa669877f5b1c6",
+      "packaging": "39637a4ada967771c5d10f0c185133a66c5a6f189ad159b97d0a4fb51515bfbd"
+    }
+  },
+  "native_source_difference_cause": "unverified; no OpenXSI project-manager code writes native lists",
+  "observed_existing_project_folders": [
+    "Actions",
+    "Audio",
+    "Backup",
+    "Cache",
+    "Composites",
+    "dotXSI",
+    "Expressions",
+    "FCurves",
+    "MatLib",
+    "Models",
+    "Pictures",
+    "Queries",
+    "Render_Archives",
+    "Render_Pictures",
+    "Scenes",
+    "Scripts",
+    "Simulation",
+    "Synoptic",
+    "system",
+    "Thumbnails"
+  ],
+  "project_folder_observation": "Existing AI-300 filesystem listing; not a fresh native CreateProject fixture",
+  "native_scene_unchanged_sha256": "22e51cced2cc5f7dbc7175f8b642dde09a86ce9064f84f0e5157f2f1d1a7bce4"
+}

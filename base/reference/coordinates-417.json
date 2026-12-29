@@ -1,0 +1,14 @@
+{
+  "request": "Steve requests Softimage coordinates: Y vertical, Z depth from front view",
+  "date": "2026-11-02",
+  "conversion": {
+    "xsi_to_blender": "(x, -z, y)",
+    "blender_to_xsi": "(x, z, -y)"
+  },
+  "evidence": "User report and existing native-geometry bridge convention; no fresh live Softimage transform/PPG replay",
+  "retained_native_reference": {
+    "file": "native-primitives-389.json",
+    "sha256": "fa26d40e336c9d1a9dd320f56dccd2e217a14acad5b0d2627151671668f493ae"
+  },
+  "native_parity_certified": false
+}

@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\lights_CreatingLights.htm",
+      "sha256": "0b031367c2cf5b40903d066faf86c7108629f9d7af7d31a722202b6ce9da8346"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\lights_UsingSelectiveLights.htm",
+      "sha256": "9bb9e097c1f814ab8194bc6706a40cf255a88ff2ac6054f9db46d88184a571fd"
+    }
+  ],
+  "native_evidence": "User-provided Explorer screenshot and requested startup hides; installed official guide selective-light description. No fresh native SDK orbit or shader fixture.",
+  "replacement_evidence": "Actual Blender desktop trajectories, hidden-flag checks, Explorer and shader captures, real receiver collection and node persistence tests."
+}

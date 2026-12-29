@@ -1,0 +1,26 @@
+{
+  "version": "0.444",
+  "passed": true,
+  "fresh_suites": {
+    "sphere-native-444": 762,
+    "sphere-persistence-444": 18,
+    "sphere-desktop-444": 22,
+    "sphere-single-editor-444": 7,
+    "sphere-parity-results": 32,
+    "clusters-414": 31,
+    "coordinates-417": 25,
+    "axis-safety-443": 44,
+    "projection-behavior-391-results": 79,
+    "workflow-test-results": 9
+  },
+  "total_checks": 1029,
+  "fresh_native_cases": 94,
+  "native_threshold_queries": 75,
+  "native_version": "13.2.163.0",
+  "previous_source_files_unchanged": 1844,
+  "full_native_parity_complete": false,
+  "full_native_certified_routes": 0,
+  "unavailable_routes": 559,
+  "native_visual_gate": "Blocked: Computer Use helper initialization timed out after recovery",
+  "replacement_screenshot_inspected": "OpenXSI-0.444-Sphere-Controls.png"
+}

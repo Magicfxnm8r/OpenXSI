@@ -1,0 +1,670 @@
+[
+  {
+    "path": "ANIMATE-GUIDE.md",
+    "sha256": "53f73f73595b769c4f34f894e0f8f569e83efc8d314e3df665ae3d4f457acb57"
+  },
+  {
+    "path": "ANIMATE-MENU-COVERAGE.csv",
+    "sha256": "db149979f173b1f06e6f666788a42276c7ea5c7ea8b662db97171349794109b7"
+  },
+  {
+    "path": "ANIMATE-MENU-GAPS.md",
+    "sha256": "1c6726afab07a277925d140c5ec423ab9b21fba28f819b8d525182eed1cc2caf"
+  },
+  {
+    "path": "animate_tools.py",
+    "sha256": "aaaeab96d6edab216f3b5cda94830f7105ae894caaa86b325ef98d1ecfb421c3"
+  },
+  {
+    "path": "ANIMATION-EDITOR-STATUS.md",
+    "sha256": "6559bac1722277cb07b81ae307f879363347d97a6ccc475e3ad0d123810c1488"
+  },
+  {
+    "path": "animation_editor.py",
+    "sha256": "0554742f05e70ccfa40e2372150ca546a3ae0c70e81e7fb539357fafc4e09300"
+  },
+  {
+    "path": "audit_current.py",
+    "sha256": "de9977944b0b5c9f38ba621e9fad265b97732aa6eeaa3c8f150a1ff197954475"
+  },
+  {
+    "path": "audit_menus.py",
+    "sha256": "527ce481a7878ef4c85a801d0e50b80cb910ced2558df96aa42908d3806aff76"
+  },
+  {
+    "path": "BASELINE-PRESERVATION.json",
+    "sha256": "2150ab70c219930ec669f2e5536f6ad075916fd8c48b4531a04a6381499953b5"
+  },
+  {
+    "path": "BATCH-0.73-0.77.md",
+    "sha256": "f4ff7191b3cf053bc1364fe0408b1763f8a44bc45eef8628d786849d8a2a232e"
+  },
+  {
+    "path": "BATCH-0.78-0.102.md",
+    "sha256": "8f94c1f28d3a6bc68aecf49236963ad9a3cdc0d7a6b24466c7f4a99375c384e9"
+  },
+  {
+    "path": "BATCH30-ACTIONS.csv",
+    "sha256": "f9fdb01e6515f07c42cf0eb8d3f1ba19772107a41b5beba03d430195e7c0e22c"
+  },
+  {
+    "path": "BATCH30-RELEASE-NOTES.md",
+    "sha256": "c56d9bf51a203cf65e7d8cae7ac58c071e9d638e0acc0dd274942f1757656faf"
+  },
+  {
+    "path": "batch30-test-results.json",
+    "sha256": "2cde6345ebafa2cd0b7f19ef141dca43cd237d5f5c85f271990901016287cca4"
+  },
+  {
+    "path": "blender_trial.py",
+    "sha256": "b8df3117e8ce880b6f04cb527dfa15a83ca7ce8699ab37d6879a88c36d85a0ac"
+  },
+  {
+    "path": "bootstrap.py",
+    "sha256": "7c64ccc81fba16e6932b18baf0bc5ae8230dc7a93b0636ddfe23b1652e8119fd"
+  },
+  {
+    "path": "BOTTOM-INTERFACE.md",
+    "sha256": "0cdd60ec276ba6cf665a00b8e014e75943ee658726cb409c02218f3eac345bbc"
+  },
+  {
+    "path": "bottom_strip.py",
+    "sha256": "b55d7489d51e3e64370dac50c53bd58ff9fe3125059c99e52cef0425878f049e"
+  },
+  {
+    "path": "CAMERA-MENU.md",
+    "sha256": "53a0086e291c4e60c8417cede0c596f18d328c05e8dd5d1c2ae400eb29b6e035"
+  },
+  {
+    "path": "CAPABILITIES.md",
+    "sha256": "c4f2ba5dfeb68a77c4ccd1cf864f4b1bf7e191d6f6ab974ed022d057256c7df5"
+  },
+  {
+    "path": "CHANGES.md",
+    "sha256": "b0ee29043780ef482ca9e87fd142d882ae9339c3618cf30813b67dd9db071ba6"
+  },
+  {
+    "path": "CLEAN-VIEWPORTS.md",
+    "sha256": "9d2142d85792b845b1fa08f8624c0145213117346c5b9fd1d5147d45e740c6ae"
+  },
+  {
+    "path": "demo_rotoscope.py",
+    "sha256": "ec946b6adc6ebb53bf123506388d209d9364ffa5a62894977a3cf3452cdf999f"
+  },
+  {
+    "path": "desktop_check.py",
+    "sha256": "1b729b3d5d2c593a4e53e1d8bced1ca088d1157e2d43ecb96bbe032412c1c623"
+  },
+  {
+    "path": "EARLIER-FEATURES.md",
+    "sha256": "e85d875a90d1c45ea55a157692ac32de842daedca849f3f8adcff63ed186471c"
+  },
+  {
+    "path": "fcurve_constraints.py",
+    "sha256": "d279e3d3ed2177b8bec6290805dea2c7167cf6e59b1916a648ca563044dc26df"
+  },
+  {
+    "path": "fcurve_editor.py",
+    "sha256": "7a601209b5f7584d2b5f5b79df7dfbc89c0f61a9dd705a3af8463b5309d90944"
+  },
+  {
+    "path": "fcurve_tools.py",
+    "sha256": "3ce7be1cfbf7e0111fc64f53ee41afbde34669dec4cfa522bfbe8fabca9a3d0f"
+  },
+  {
+    "path": "interface_batch30.py",
+    "sha256": "728dd49f478c55b913a6f069f319cfd126befc9851b6ef6fc1e37d7166cf3ecf"
+  },
+  {
+    "path": "Launch-Open-XSI-Blender.cmd",
+    "sha256": "f3f748aaba7ac730d3042aa282ab7b52843b7845878b18e1d7bdf5425571a4db"
+  },
+  {
+    "path": "Launch-OpenXSI.cmd",
+    "sha256": "f3f748aaba7ac730d3042aa282ab7b52843b7845878b18e1d7bdf5425571a4db"
+  },
+  {
+    "path": "layout_state.py",
+    "sha256": "ca71d99b243e115f25496c34d7235c0624e4e9f62ec6ea3abbd4b614f6a69883"
+  },
+  {
+    "path": "LEFT-ARRANGEMENTS.md",
+    "sha256": "9e3f868da58a77a1d5664f630ace609eb9b1f7023d873b71be9b4b8cfba067ac"
+  },
+  {
+    "path": "left_layouts.py",
+    "sha256": "8ca7824d41b02f0c6dc22c86a767d172d5b88f869fe5fad9133d4e9b33f98864"
+  },
+  {
+    "path": "left_menu.py",
+    "sha256": "f67d243422750e4225b2da4eb6936de878f3891031c52c9b6d847449cfaa0a6e"
+  },
+  {
+    "path": "localization-fixture.blend",
+    "sha256": "cc56bddd0726bc9b60849e92249618396ff44b78a8f14899b13b79068db16ea0"
+  },
+  {
+    "path": "manual_review25.py",
+    "sha256": "0a98a346bacbe618af34a9ba4cbcb454f611971e8150196efc7764a5f3285307"
+  },
+  {
+    "path": "MENU-100-COMPARISON.md",
+    "sha256": "9314108f471ae5640e77542bbf724d5b3cc1d4ee5612a46da05a4a9a30231a8a"
+  },
+  {
+    "path": "MENU-COVERAGE.csv",
+    "sha256": "1becba325e338f396b2d253fc0c6dd4a14f56000da63a842a4113c3c3317d68f"
+  },
+  {
+    "path": "menu-equivalents-results.json",
+    "sha256": "c249a698293a0544ee144127dbc9a4b55e725c407ee06dc6e7cfcbfd2f21168a"
+  },
+  {
+    "path": "menu-equivalents.json",
+    "sha256": "2bfb49df66aabe44be05fb2b9d2df7b83bc09e13d9002ceacad0d4a010bd1809"
+  },
+  {
+    "path": "MENU-NOTES.md",
+    "sha256": "140e5af98bf9afa459f9925af7497ae7f3e1a6c8c872d78a35d8ea14f07b4de0"
+  },
+  {
+    "path": "menu-reference-catalog.json",
+    "sha256": "8803de1bebe2d032ef066f37d36ef4e2f185e9c5d661bae2218bdc79344f067a"
+  },
+  {
+    "path": "menu-test-results.json",
+    "sha256": "07c3e2d61b4722136dbeda1c66133b13c5513bfadf6849796a02d13fe9fe5eb6"
+  },
+  {
+    "path": "menu_equivalents.py",
+    "sha256": "9ea04fa0cab498ce1e675a3177b1a2838ea8591be125dd319c57472fe8f7ba3e"
+  },
+  {
+    "path": "menu_system.py",
+    "sha256": "0cafd5f048568f41a39ee64fbc42c08e5ced7036673fafaf675100fc29f63eaa"
+  },
+  {
+    "path": "menu_update_checks.py",
+    "sha256": "2fc20a0d5e201b25cd9dbff38477d65ef42e21d15f54a820caf957840455d199"
+  },
+  {
+    "path": "modeling_tools.py",
+    "sha256": "213e595353917db636bc5de69fd2a240943cf5d57732cac7fed7faca3ee62980"
+  },
+  {
+    "path": "navigation_widget.py",
+    "sha256": "fcb5c294d5c812b83994939989518253802d9c50ac54079627e92f91021c3ae2"
+  },
+  {
+    "path": "openxsi_blender.py",
+    "sha256": "13395cdf58abed1a9e1711aa213befcee35e35d87959f7948b22fa9d7f87950b"
+  },
+  {
+    "path": "orbit_cursor.py",
+    "sha256": "2e7288856d0500135ee3fd84e6dd2be13e723c63d24a607b4195e7389b49bd16"
+  },
+  {
+    "path": "playback_ui.py",
+    "sha256": "28928b2e935272303050e3a5c4087b97c0f6a666e4c5bf99bf9ca0e33b46e9b5"
+  },
+  {
+    "path": "POLYGON-MESH-TOOLS.md",
+    "sha256": "be31bc32e0ab578817fbc8ccb1b22bac1b5d52cef56fd117995516ac4954c374"
+  },
+  {
+    "path": "polygon_tools.py",
+    "sha256": "4b4b16b1c9b7409111b113ce99f2231b0b492d9250b325d7ecea8613322b5737"
+  },
+  {
+    "path": "proportional_preview.py",
+    "sha256": "242598dd2d74b61f49ea24e0702934a078bc413c3ed86a24a0f4d0a0d9dfc927"
+  },
+  {
+    "path": "quit_guard.py",
+    "sha256": "e92df4bfaeae6441bda951354ab729f55dca8c78bb49ba824f7d530fa4861fda"
+  },
+  {
+    "path": "README-INHERITED-0.232.md",
+    "sha256": "f28823708563180f0f4ad6f84c9d1b6b4d9d4ce0c2f7275b4427d21c676273de"
+  },
+  {
+    "path": "README.md",
+    "sha256": "fa1ddf0d071f6d511ef3194d3189eb2981c82f8dcd056088a2cc8031ac9fe6dd"
+  },
+  {
+    "path": "REFERENCE-CHECK.md",
+    "sha256": "26ebe3c8d4489f9d545e57002a8a3154f93adb4a944060898340a2f5a2c10738"
+  },
+  {
+    "path": "RENDER-ICE-SIMULATE-GUIDE.md",
+    "sha256": "5c85e2c82376958f40df47f143492d78c86b8b8dff01cd4cded86ba4372ab097"
+  },
+  {
+    "path": "RIGHT-PANEL.md",
+    "sha256": "c69cb41778fd7dec0a3aaa43b892a88b1a8f52e442d250ca45cc1e816274fd00"
+  },
+  {
+    "path": "right_panel.py",
+    "sha256": "170ef0cd3d136c1eac20930e0a62d1c83ab201e200a66d2c4e8cb4f5dc2f89c8"
+  },
+  {
+    "path": "rotoscope.py",
+    "sha256": "12bbe50394e23ca2b65ee182d2fad05c6466f5da1a26d01437642010ce4b60f9"
+  },
+  {
+    "path": "run_validation.py",
+    "sha256": "cb5048a1591f4c966979de40980e9df00d9d91aa73810949bbd9685260da0a0b"
+  },
+  {
+    "path": "SAMPLE-MENU.md",
+    "sha256": "676b8b76604dd9752842985f6f5fc4c0d81d988f8a653a730b14bdc87028c9e8"
+  },
+  {
+    "path": "SCENE-EXPLORER.md",
+    "sha256": "bdd063ae26b8f781737edff0808b7965f9818cfa195c628e29cf9a2b97292ffa"
+  },
+  {
+    "path": "scene_explorer.py",
+    "sha256": "c0a8ae71f85e81debf72f637eb1f68ced6641e852ee6d2a524beaeed04a32e11"
+  },
+  {
+    "path": "SELECTION-STATES.md",
+    "sha256": "76eb625db1298775cd69a84017757a0d47606cdda992c5fb587ca24490ababba"
+  },
+  {
+    "path": "SOFTIMAGE-MENU-GAPS.md",
+    "sha256": "4d38a58c07cf6594465d0981c912d17260d0d1ebd414e31f63fda4cfa2f3192d"
+  },
+  {
+    "path": "space_select.py",
+    "sha256": "0d866dace520342612ab4fc18efd15c928ba61f2530e136f93d603696f204fed"
+  },
+  {
+    "path": "SPHERE-PARAMETERS.md",
+    "sha256": "9e54c4fb0ec6bc7595297ba88d3eeddd014070c746d95074182961a4ce5369db"
+  },
+  {
+    "path": "sphere_parameters.py",
+    "sha256": "0344dcc78c5c321c82952894696888c1643729925fe80b70b74f7b200fb8156d"
+  },
+  {
+    "path": "sphere_window.py",
+    "sha256": "d2dab7de8ba20e541dd42a5ae06705b25c2da72538b966ebb31ccf70a2b8f01f"
+  },
+  {
+    "path": "START-HERE.md",
+    "sha256": "b8f936dd7c3d183930d85e376eb9da59a9514dde6b9900ef43e65ae5b00eada6"
+  },
+  {
+    "path": "test-results.json",
+    "sha256": "41818e0123375931b771cd48c8049c4b1627784f83dbbf5d7971828a3bb65d97"
+  },
+  {
+    "path": "test_animate.py",
+    "sha256": "7401d89213e01972c975ed1b9a1c1f1cf3b8fc9035ac717c664de1ddce3515f3"
+  },
+  {
+    "path": "test_blender.py",
+    "sha256": "83a79e1414be80c6efdf7c012b9fd9525fe27f400f733befe9249ad527dc0b69"
+  },
+  {
+    "path": "test_bottom_strip.py",
+    "sha256": "f6c5514fb598cd8318eb62552bb3224aaef5f01b2713585399e04c20536aadbc"
+  },
+  {
+    "path": "test_camera_controls.py",
+    "sha256": "4437f55a81bb4114a2fc5910c3d0b9f2ae942a54a08cd77d531d240cfb9c3c6b"
+  },
+  {
+    "path": "test_camera_layout.py",
+    "sha256": "0d44ae9e7cc8d8bd07e6b36353f0fb704ea0d3b79e6c043c8c82e66445d3befe"
+  },
+  {
+    "path": "test_camera_menu.py",
+    "sha256": "a9fe166ae77032654e77eec3012f386d1a87521cb7bba61c74c4d36df81b8a09"
+  },
+  {
+    "path": "test_camera_view.py",
+    "sha256": "81bbea7e481d2ad48c3ec2c389abf536f3fbe36f3071db3b6c073fc59336f0d2"
+  },
+  {
+    "path": "test_clean_viewports.py",
+    "sha256": "d487a52921621cfe7c9dc4f237ca22282fce66834d311345931ba763d7d5f8a8"
+  },
+  {
+    "path": "test_clean_viewports_window.py",
+    "sha256": "eca553e62b86b9c8735cedef934f72ed0f87279a5dd5bd8186cc0ef6cf8b4dac"
+  },
+  {
+    "path": "test_component_coordinates.py",
+    "sha256": "261f21de3a7f615383d56a9458f931c7fdc3f00ec47b9cfefab1083c0c31f844"
+  },
+  {
+    "path": "test_component_modes.py",
+    "sha256": "48c7ed59de447d18c159a696151b23f9fbdfd3f7c0b35c8728e028d03f004f56"
+  },
+  {
+    "path": "test_cursor_gpu.py",
+    "sha256": "cfc4331882491c1afd99b9d90599aa887d6be64830d48dfbd82dcc8867d1e620"
+  },
+  {
+    "path": "test_interface_batch30.py",
+    "sha256": "8c6c8be9253a45ef99c38202bd7de828a1e86969df74fc682997b27698efa427"
+  },
+  {
+    "path": "test_layout.py",
+    "sha256": "f5684090c62d5f9871dc76e0cb805437b16de758017d307d76840a63adc70a6e"
+  },
+  {
+    "path": "test_left_layouts.py",
+    "sha256": "b5baeeef1465ed8ffd5e304b85a8d869429964e25f5bf8880b9a130a1601fe18"
+  },
+  {
+    "path": "test_memory_mouse.py",
+    "sha256": "929d52d2beb3b753eb6b54e8d147a96d6d5c12d6c2614252cb0e19eb74d96143"
+  },
+  {
+    "path": "test_menu_batch.py",
+    "sha256": "1dbda5bff5f5c3756347f07f6d92e7bae53ddb0cdccf2755b1d016d943f4dc56"
+  },
+  {
+    "path": "test_menu_equivalents.py",
+    "sha256": "392a19080850f49b730c8aaa742bba97f5539be6a1dcebf3c7ea9c45560ff1bb"
+  },
+  {
+    "path": "test_menu_options.py",
+    "sha256": "371e1be0180b379def34b1418a0942ad7f3583bec1e3f4cc79e520dbb3ca4a5a"
+  },
+  {
+    "path": "test_modeling_tools.py",
+    "sha256": "a483bcf2c0d39be1f2fa9cbaac47799067d741d5e7cbd119de55a30b71eea403"
+  },
+  {
+    "path": "test_navigation_widget.py",
+    "sha256": "d5ebd270084ea1c456702708c77675b24edbf3a9368a259e63eb1cd4ec5c0256"
+  },
+  {
+    "path": "test_pending_selection_window.py",
+    "sha256": "3aabd18fccc48b7b2e918bb432915b961600532169fe88070dd5ac7a50765d81"
+  },
+  {
+    "path": "test_polygon_primitives.py",
+    "sha256": "d33b45b957d7f50dd798a042d01c898054338a8924655262874c73ea55a03110"
+  },
+  {
+    "path": "test_polygon_tools.py",
+    "sha256": "b454f64e66401fc54ac9b72949ae4063147142a8dbe30cd5f72dbc4455c8af31"
+  },
+  {
+    "path": "test_polygon_tools_window.py",
+    "sha256": "4a6bdf9b157701e90893df2ff7ec920482754cdb627e434b42f9c5695dcef77d"
+  },
+  {
+    "path": "test_proportional.py",
+    "sha256": "513506b117a3a90353336bfbfbbf1949747bb6673d26950722fed309943bdf1a"
+  },
+  {
+    "path": "test_prop_preview.py",
+    "sha256": "470de8c4162b9ee91d63e5d05a65bdc068b6a4200433a2135ab318d37da60e94"
+  },
+  {
+    "path": "test_right_compact.py",
+    "sha256": "7e1c4afb4cf4c98399b19d053e9c0a76f0bd2c0bdb29b130fdb5bc596ebd6c5e"
+  },
+  {
+    "path": "test_right_host_window.py",
+    "sha256": "95846a3c7a9cabc72db07bd45bd144c78f2dbd31619039f818c1599e6f0857e1"
+  },
+  {
+    "path": "test_right_panel.py",
+    "sha256": "82d840664425cb547232bdc1462de252b74e2d2757bbb8411c9223d54bd1fdf3"
+  },
+  {
+    "path": "test_rotoscope.py",
+    "sha256": "7076a211ffa492f71276249bfc62798620c05775aa178d7140a6b9d34fa4c67f"
+  },
+  {
+    "path": "test_rotoscope_gpu.py",
+    "sha256": "dc690e63ab6a98c89f2c80862cda5ae53e08c56bb0f471db10a9cccbc8beb3a8"
+  },
+  {
+    "path": "test_selection_intent.py",
+    "sha256": "6eee82affcdbb4b1381f7b8b83f3f37bd28dde8494ef0a779a8ecb2b50b03409"
+  },
+  {
+    "path": "test_selection_panel.py",
+    "sha256": "0fe5902ccf99e01fe97ee104d01b230f9417eed1c0350830e388918444d53a6c"
+  },
+  {
+    "path": "test_sidebar_bindings.py",
+    "sha256": "c79b040dde11d6741d2790f6df877b0373273745567ec118d3494ab76a49f392"
+  },
+  {
+    "path": "test_trial.py",
+    "sha256": "48002478709aae86ba4004a6bca1ecf973e34acf96e9516c05ef8e8cd24c1e32"
+  },
+  {
+    "path": "test_usage_ready.py",
+    "sha256": "40c30f7fb511aec640ee2b7c89fa973dfbc2f76746f3bed512425b9db80306d4"
+  },
+  {
+    "path": "test_viewport_contents.py",
+    "sha256": "e34dffe3946bd3da12c9a78c3bd62e126c366e80a419b17062da1a0dcbbda14c"
+  },
+  {
+    "path": "test_workflows.py",
+    "sha256": "35d084554afd8e7d3444a62491ce67035ef20790acf4731ed690588ea820d1c4"
+  },
+  {
+    "path": "test_workflow_desktop.py",
+    "sha256": "a612abe0d9bdfcf099818b01807225e8fef5297fd8b3efb10b6768bd7492e6e4"
+  },
+  {
+    "path": "test_workflow_states.py",
+    "sha256": "1850e4573b7037d8849c1bbc035970a66089efbe3018f6b5081e68401d4d5ae0"
+  },
+  {
+    "path": "TRANSFORM-AXES.md",
+    "sha256": "84b62118efdf97d1af6523447382b1be15cd526ecb9f0c173a348ddd406fd786"
+  },
+  {
+    "path": "transform_panel.py",
+    "sha256": "d0fe96e769b6d321cc252a70575c16ed8069d15e4371d292fb26b97d13f46361"
+  },
+  {
+    "path": "USAGE.md",
+    "sha256": "b56daf70d66b843d2ae8e4362c9bebbae373f1455c4fc0a01e2c7a5568e85000"
+  },
+  {
+    "path": "Validate-Workflow-States.ps1",
+    "sha256": "51f15fc470dc257a6dcb19454cabd919c65c13a90ade99609c2353c11a20299f"
+  },
+  {
+    "path": "verify_workflow_colors.py",
+    "sha256": "c2210e0cb635e32843a4597f4d3a4869a42cc81c9e6775c6b0f2593902a8f38f"
+  },
+  {
+    "path": "VIEWPORT-HEADERS.md",
+    "sha256": "4cf82795248b8ff42a93fbc12dae8a7e996b0c40143edffe11fb05804a61a150"
+  },
+  {
+    "path": "VIEWPORT-TRANSFORM-HANDLES.md",
+    "sha256": "fb6e3dd9848891f1cd05b2e8d1327142eb63030795519c7ac1bf485797625edd"
+  },
+  {
+    "path": "viewport_menu.py",
+    "sha256": "596bfeed6dc6bbaae9750c68cce123e609696aede4308a940ca9971b2eb5315b"
+  },
+  {
+    "path": "window_chrome.py",
+    "sha256": "e622f93c1bf36b356cf0a49077501134c421cc0d08cc14282b0f6ba67108ed37"
+  },
+  {
+    "path": "workflow-desktop-results.json",
+    "sha256": "4b971163fc2c862ac5c91d3a4aa88d7acf9f3320aa92c9720ec993c828b34df2"
+  },
+  {
+    "path": "WORKFLOW-MENU-COVERAGE.csv",
+    "sha256": "9f5cda4b3e0ed71ffffe8cf2421f4302a909ffd516a2ee321b4bbe681c291163"
+  },
+  {
+    "path": "WORKFLOW-MENU-GAPS.md",
+    "sha256": "04dcc2f2e04453fcea836bed02320f4dc8728a83514d1dda9a4944ccc9c47195"
+  },
+  {
+    "path": "workflow-state-results.json",
+    "sha256": "920c51202a893655b69f75a0b1f9b35310700b68c778f9b6187db5f3b7fdc804"
+  },
+  {
+    "path": "WORKFLOW-STATES-0.233.md",
+    "sha256": "a241304634fbe28a22e3b574f383b64c42657d5364db3dc10ce8e67d9d70629c"
+  },
+  {
+    "path": "workflow-trial.blend",
+    "sha256": "0d7daacc08644a5f0f06f0a26557d7c955dc23efc02e9f0869dd312c7701dc42"
+  },
+  {
+    "path": "workflow-trial.blend1",
+    "sha256": "96f574e6a09251a584894f07dc2db9284157752fd1eb22126b384665ea30357c"
+  },
+  {
+    "path": "workflow_tools.py",
+    "sha256": "e1c94428f1ed0cb14b3c408ed98538d03d2fbe895333411251556635f389fcb4"
+  },
+  {
+    "path": "xsi_layout.py",
+    "sha256": "c0985ff32382bdeb912e50ef85842059c1ed2f880e4f29ed79a30ff1de9198eb"
+  },
+  {
+    "path": "reference\\baseline-0.232-preservation.json",
+    "sha256": "0331abcb7cae9e263966131bd95326d37bdc0d2cbb77a1fb42b77901c80b0ad6"
+  },
+  {
+    "path": "reference\\screenshot-provenance.json",
+    "sha256": "f823dbeb85a6eff45b46b4afdcb8f99285652a63fae8ff936fbde5a0f1c84065"
+  },
+  {
+    "path": "reference\\Softimage-2015-SP2-Animate.png",
+    "sha256": "7acff766eaedb557d4ad7e0add1625196e95ecc8a4c8904e5cc8176b1a8a8b5f"
+  },
+  {
+    "path": "reference\\Softimage-2015-SP2-Hair.png",
+    "sha256": "f8a62a6fe2139bd3a5ad6f47a0e06564e5167a6066592dda94105090ccbf207e"
+  },
+  {
+    "path": "reference\\Softimage-2015-SP2-ICE.png",
+    "sha256": "85aa1c86cca6a9ff3feba3cd17a26b48a8f4e2d907c098b025212edb13c918cd"
+  },
+  {
+    "path": "reference\\Softimage-2015-SP2-Model.png",
+    "sha256": "20156205b1e541d7e8c74e23564767ee46ac1179b960d8d5220e57dfccaf415d"
+  },
+  {
+    "path": "reference\\Softimage-2015-SP2-Render.png",
+    "sha256": "b2400cd27cb031c409ae1692129ef9974bf3fac2c3f4a742b208cc509f158b31"
+  },
+  {
+    "path": "reference\\Softimage-2015-SP2-Simulate.png",
+    "sha256": "f9156355f73abea0e70c804ed7c737b2a36273a95a4b734f09f24b2d4366b0bf"
+  },
+  {
+    "path": "reference\\workflow-states.json",
+    "sha256": "912e4cc449979cdcfe18006d61298949aff67766be982e8b23bb84c801f29366"
+  },
+  {
+    "path": "test-artifacts\\workflow-render.png",
+    "sha256": "5d451f5e0d3e451caf7ae786c20582458749ef559859d38c2738ad80bf543c77"
+  },
+  {
+    "path": "themes\\blender_manifest.toml",
+    "sha256": "8b3f61a285b26a9538ed7641d78df41acec7137f9b7ee3ef55497ead2e634039"
+  },
+  {
+    "path": "themes\\GPL-3.0-or-later.txt",
+    "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
+  },
+  {
+    "path": "themes\\NOTICE.md",
+    "sha256": "ea31ee73c52d1cd757e3ee695e322db9721edee20d76657d8359dd37c12a9223"
+  },
+  {
+    "path": "themes\\Softimage_XSI_B520.xml",
+    "sha256": "c1135c0831235c2f68fc5227b1ba7713e399f3c8f21d0ed52225a1264ee5a665"
+  },
+  {
+    "path": "validation\\animate.log",
+    "sha256": "8da26dbc1633d2540da504109a512fdad7e974466a6b92c5d21c3283e6a4d3d0"
+  },
+  {
+    "path": "validation\\blender.log",
+    "sha256": "1eeab1de4d85f1f9cee5ad891d55514ebacb104e414e8e3e35c8840bf0876e97"
+  },
+  {
+    "path": "validation\\coverage.log",
+    "sha256": "a26ecb37c83a55526abac4545490566264874d927b7ccf267df38249593bfb33"
+  },
+  {
+    "path": "validation\\interface_batch30.log",
+    "sha256": "fb2407a77d971d74d0a2c140e1a968a2fc579517051f7ffe26f278b53891329c"
+  },
+  {
+    "path": "validation\\menu_batch.log",
+    "sha256": "d2d91d9025b14dd306c6a7373c6a2469eee388fa706fca487bfc9ae70689eb52"
+  },
+  {
+    "path": "validation\\menu_equivalents.log",
+    "sha256": "30ce21678da3bc4773929e42490477e11c8d4e92cd79caf9a56fbbdfcd589582"
+  },
+  {
+    "path": "validation\\summary.json",
+    "sha256": "be252cab627e65e3956f542c74983f1984ae4ff4dd7e4c9d97d97acfe35e7997"
+  },
+  {
+    "path": "validation\\trial.log",
+    "sha256": "14b4597d289d1bfddd5233543eaceb131c51f142c509c4d0559f5b5bdc2c8bdb"
+  },
+  {
+    "path": "validation\\workflow-color-checks.json",
+    "sha256": "448d769ccfdae5e2109c35152045684c65cfa820aa6914dbb0260f0575e0e6fa"
+  },
+  {
+    "path": "validation\\workflow-desktop.log",
+    "sha256": "f86220adab9c02b10c138845242d8cc98a9b884ffadf28c4a5475597a0ad582d"
+  },
+  {
+    "path": "validation\\workflow-states.log",
+    "sha256": "23a1d8fa26da4e6ed4e88d24502638069842881cb71cc3782b4c9e566be6c0d4"
+  },
+  {
+    "path": "validation\\workflows.log",
+    "sha256": "7f81634213cc31b41d0fec34da41f4f042705e73a413aa5a9fa4c8338b5e3082"
+  },
+  {
+    "path": "validation\\workflow_states.log",
+    "sha256": "23a1d8fa26da4e6ed4e88d24502638069842881cb71cc3782b4c9e566be6c0d4"
+  },
+  {
+    "path": "validation\\workflow-states\\Animate.png",
+    "sha256": "37fd76ca499b04eb4c8be06d8e70d05187f16cb3392ca58ade45cc0e48f482e3"
+  },
+  {
+    "path": "validation\\workflow-states\\Hair.png",
+    "sha256": "2195dea2efeffb61aa70e44d2c61b7552b55089f1140f61b8a62e7a13aa23097"
+  },
+  {
+    "path": "validation\\workflow-states\\ICE.png",
+    "sha256": "d168c6522e3504c7f816416c3442bfd4f0201e3539c135754d92f779b4653883"
+  },
+  {
+    "path": "validation\\workflow-states\\Model.png",
+    "sha256": "b6300fca93400d329bec993d94fa2004639a5016dfba14c310a807c883ff3508"
+  },
+  {
+    "path": "validation\\workflow-states\\Render.png",
+    "sha256": "92bba736c86deef61c36d19ae254dc50f0c81889a9375d2eb718a29ba8ce4600"
+  },
+  {
+    "path": "validation\\workflow-states\\Simulate.png",
+    "sha256": "4a9f803f072cb22e93d79bc0efb58194a2099984776c6c9e6d72e8b1b9721169"
+  }
+]

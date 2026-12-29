@@ -1,0 +1,186 @@
+﻿Path,Classification,Status,Limit
+Animate/Actions/Apply/Action,Original catalog,Mapped counterpart,Assign an existing Blender object action
+Animate/Actions/Apply/Paste Action...,Original catalog,Disabled,
+Animate/Actions/Apply/Reconnect Animation Mixer,Original catalog,Disabled,
+Animate/Actions/Store/Animated Parameters - Fcurves,Original catalog,Mapped counterpart,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Animated Parameters - Fcurves & Expressions,Original catalog,Disabled,
+Animate/Actions/Store/Character Key Set - Animation or Current Values,Original catalog,Disabled,
+Animate/Actions/Store/Character Key Set - Current Values,Original catalog,Disabled,
+Animate/Actions/Store/Character Key Set - Fcurves,Original catalog,Disabled,
+Animate/Actions/Store/Keyable Parameters - All Sources,Original catalog,Disabled,
+Animate/Actions/Store/Keyable Parameters - Animation or Current Values,Original catalog,Mapped counterpart,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Keyable Parameters - Current Values,Original catalog,Mapped counterpart,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Keyable Parameters - Fcurves,Original catalog,Mapped counterpart,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Local Transformations - Animation or Current Values,Original catalog,Mapped counterpart,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Marked Parameters - All Sources,Original catalog,Disabled,
+Animate/Actions/Store/Marked Parameters - Animation or Current Values,Original catalog,Mapped counterpart,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Marked Parameters - Current Values,Original catalog,Mapped counterpart,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Marked Parameters - Fcurves,Original catalog,Mapped counterpart,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Transformations - All Sources,Original catalog,Disabled,
+Animate/Actions/Store/Transformations - Current Values,Original catalog,Mapped counterpart,Copy current SRT into a separate saved Blender action
+Animate/Actions/Store/Transformations - Fcurves,Original catalog,Mapped counterpart,"Copy the active Blender action, including its channels"
+Animate/Actions/Templates/Create Connection Template,Original catalog,Mapped counterpart,Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.
+Animate/Actions/Templates/Create Empty Cnx Template,Original catalog,Mapped counterpart,Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.
+Animate/Actions/Templates/Create Empty Value Template,Original catalog,Mapped counterpart,Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.
+Animate/Actions/Templates/Create Value Template,Original catalog,Mapped counterpart,Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.
+Animate/Create/Character/Biped - Define Step Marks,Original catalog,Disabled,
+Animate/Create/Character/Biped - Deform Motion,Original catalog,Disabled,
+Animate/Create/Character/Biped Dog Leg Guide,Original catalog,Disabled,
+Animate/Create/Character/Biped Guide,Original catalog,Disabled,
+Animate/Create/Character/Biped Tags/Center of Gravity,Original catalog,Disabled,
+Animate/Create/Character/Biped Tags/Left Foot,Original catalog,Disabled,
+Animate/Create/Character/Biped Tags/Right Foot,Original catalog,Disabled,
+Animate/Create/Character/Constraints Outside Model Boundaries/Activate,Original catalog,Disabled,
+Animate/Create/Character/Constraints Outside Model Boundaries/Deactivate,Original catalog,Disabled,
+Animate/Create/Character/Constraints Outside Model Boundaries/Remove,Original catalog,Disabled,
+Animate/Create/Character/Constraints Outside Model Boundaries/Select,Original catalog,Disabled,
+Animate/Create/Character/Hierarchy from Guide,Original catalog,Disabled,
+Animate/Create/Character/Quadruped Guide,Original catalog,Disabled,
+Animate/Create/Character/Rig from Biped Dog Leg Guide,Original catalog,Disabled,
+Animate/Create/Character/Rig from Biped Guide,Original catalog,Disabled,
+Animate/Create/Character/Rig from Quadruped Guide,Original catalog,Disabled,
+Animate/Create/Curve/Blend,Original catalog,Disabled,
+Animate/Create/Curve/Draw Cubic by Bezier-Knot Points,Original catalog,Mapped counterpart,Create editable Blender spline; not XSI click drawing
+Animate/Create/Curve/Draw Cubic by CVs,Original catalog,Mapped counterpart,Create editable Blender spline; not XSI click drawing
+Animate/Create/Curve/Draw Cubic by Knot Points,Original catalog,Disabled,
+Animate/Create/Curve/Draw Linear,Original catalog,Mapped counterpart,Create editable Blender spline; not XSI click drawing
+Animate/Create/Curve/Extract Segment,Original catalog,Disabled,
+Animate/Create/Curve/Extract from Edges,Original catalog,Disabled,
+Animate/Create/Curve/Extract from Subcurves,Original catalog,Disabled,
+Animate/Create/Curve/Extract from Surface,Original catalog,Disabled,
+Animate/Create/Curve/Fillet Intersection,Original catalog,Disabled,
+Animate/Create/Curve/Fit on Curve,Original catalog,Disabled,
+Animate/Create/Curve/Intersect Surfaces,Original catalog,Disabled,
+Animate/Create/Curve/Merge,Original catalog,Disabled,
+Animate/Create/Curve/Sketch,Original catalog,Disabled,
+Animate/Create/Parameter/Custom Property Wizard,Original catalog,Disabled,
+Animate/Create/Parameter/Edit Custom Parameter Sets...,Original catalog,Mapped counterpart,Edit numeric properties in recorded object groups in a focused dialog.
+Animate/Create/Parameter/Edit Expression...,Original catalog,Mapped counterpart,Edit an existing OpenXSI affine driver; other drivers are protected.
+Animate/Create/Parameter/Edit Parameter Definition...,Original catalog,Mapped counterpart,Active-object numeric custom property
+Animate/Create/Parameter/New Custom Parameter,Original catalog,Mapped counterpart,Active-object numeric custom property
+Animate/Create/Parameter/New Custom Parameter Set,Original catalog,Mapped counterpart,Scene-local numeric property group on the active object; no scripted property layout.
+Animate/Create/Parameter/New DisplayInfo from Marked Parameters,Original catalog,Disabled,
+Animate/Create/Parameter/New Proxy Parameter,Original catalog,Mapped counterpart,Record an object-ID/property reference and expose the real parameter in the set editor; no cloned animation channel.
+Animate/Create/Parameter/Randomize Marked Parameters/10% Relative,Original catalog,Mapped counterpart,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Randomize Marked Parameters/100% Absolute,Original catalog,Mapped counterpart,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Randomize Marked Parameters/25% Relative,Original catalog,Mapped counterpart,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Randomize Marked Parameters/50% Relative,Original catalog,Mapped counterpart,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Randomize Marked Parameters/75% Absolute,Original catalog,Mapped counterpart,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Remove Custom Parameter,Original catalog,Mapped counterpart,Active-object numeric custom property
+Animate/Create/Parameter/Remove Proxy Parameter,Original catalog,Mapped counterpart,Remove a recorded proxy reference without changing the real parameter.
+Animate/Create/Parameter/Sample/Bracket Parameter Values...,Original catalog,Mapped counterpart,Sample the active object numeric parameter at integer frames and report min/max; no UI slider bracketing override.
+Animate/Create/Parameter/Set Expression...,Original catalog,Mapped counterpart,"One-input affine Blender driver (scale × source + offset), not arbitrary Softimage expression syntax."
+Animate/Create/Path/Convert Position Fcurves to Path,Original catalog,Mapped counterpart,Sample evaluated world translation into a static POLY path; animation is retained.
+Animate/Create/Path/Path Retime,Original catalog,Mapped counterpart,"Scale and offset existing active-slot Follow Path Offset Factor key times, including handles."
+Animate/Create/Path/Save Key on Path,Original catalog,Mapped counterpart,Key current Follow Path Offset Factor at the current frame.
+Animate/Create/Path/Save Locked Key on Path,Original catalog,Mapped counterpart,Key Follow Path Offset Factor with constant interpolation; native velocity-lock semantics differ.
+Animate/Create/Path/Set Path,Original catalog,Mapped counterpart,Blender Follow Path constraint; animate Offset Factor
+Animate/Create/Path/Set Trajectory,Original catalog,Mapped counterpart,Add a fixed-position Follow Path constraint without tangent orientation; animate Offset Factor.
+Animate/Create/Skeleton/2D Chain,Original catalog,Mapped counterpart,Straight connected Blender bone chain
+Animate/Create/Skeleton/3D Chain,Original catalog,Mapped counterpart,Straight connected Blender bone chain
+Animate/Create/Skeleton/Add Bone to Chain,Original catalog,Mapped counterpart,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/Align Root to First Bone,Original catalog,Disabled,
+Animate/Create/Skeleton/Align Root to First Bone When Drawing,Original catalog,Disabled,
+Animate/Create/Skeleton/Apply Skeleton Pose,Original catalog,Mapped counterpart,Restore a named stored pose after checking bone names and matrices.
+Animate/Create/Skeleton/Break Chain at Bone,Original catalog,Mapped counterpart,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/Chain Preferred Axis,Original catalog,Disabled,
+Animate/Create/Skeleton/Chain Up-Vector,Original catalog,Disabled,
+Animate/Create/Skeleton/Create Chain from Curve,Original catalog,Mapped counterpart,Sample an open 3D curve into a connected rest-bone chain; no native IK solver/effector.
+Animate/Create/Skeleton/Create Control Splines,Original catalog,Mapped counterpart,Create static world-space rest-bone line splines; not a driven control rig.
+Animate/Create/Skeleton/Create Spine,Original catalog,Disabled,
+Animate/Create/Skeleton/Create Tail,Original catalog,Disabled,
+Animate/Create/Skeleton/Draw Bones,Original catalog,Disabled,
+Animate/Create/Skeleton/Duplicate Symmetry,Original catalog,Mapped counterpart,Duplicate armature and data reflected across world X=0; no live symmetry constraint or bone name remapping.
+Animate/Create/Skeleton/Inspect Chain Properties...,Original catalog,Mapped counterpart,"Report rest length, parent/connected state and pose-bone limit constraints."
+Animate/Create/Skeleton/Key All Bone Rotations,Original catalog,Mapped counterpart,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/Move Joint/Branch,Original catalog,Mapped counterpart,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/Remove Neutral Pose,Original catalog,Mapped counterpart,Remove the owned neutral helper and restore the previous parent while preserving world transform.
+Animate/Create/Skeleton/Reset Bone to Preferred Rotation,Original catalog,Mapped counterpart,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/SI|3D Skeleton Drawing,Original catalog,Disabled,
+Animate/Create/Skeleton/Set Maximum Rotation Limit,Original catalog,Mapped counterpart,Set selected pose-bone local Euler maximum on a chosen axis using Blender Limit Rotation.
+Animate/Create/Skeleton/Set Minimum Rotation Limit,Original catalog,Mapped counterpart,Set selected pose-bone local Euler minimum on a chosen axis using Blender Limit Rotation.
+Animate/Create/Skeleton/Set Neutral Pose,Original catalog,Mapped counterpart,Object-level neutral helper parent preserving world transform; not per-bone native neutral layers. Requires unanimated/unconstrained object.
+Animate/Create/Skeleton/Store Skeleton Pose,Original catalog,Mapped counterpart,Store named local bone basis matrices in the armature; no mixer action source.
+Animate/Deform/Deform/Bend,Original catalog,Mapped counterpart,Blender Simple Deform modifier
+Animate/Deform/Deform/Bulge,Original catalog,Disabled,
+Animate/Deform/Deform/Cluster Center,Original catalog,Disabled,
+Animate/Deform/Deform/Fold,Original catalog,Disabled,
+Animate/Deform/Deform/Footprints (ice),Original catalog,Disabled,
+Animate/Deform/Deform/Push,Original catalog,Mapped counterpart,Blender Shrink/Fatten selected mesh components
+Animate/Deform/Deform/Quick Stretch,Original catalog,Disabled,
+Animate/Deform/Deform/Randomize,Original catalog,Mapped counterpart,Blender selected-component transform
+Animate/Deform/Deform/Relax,Original catalog,Mapped counterpart,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/Shape Jitter,Original catalog,Disabled,
+Animate/Deform/Deform/Shear,Original catalog,Mapped counterpart,Blender selected-component transform
+Animate/Deform/Deform/Shrink Wrap,Original catalog,Mapped counterpart,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/Smooth,Original catalog,Mapped counterpart,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/Taper,Original catalog,Mapped counterpart,Blender Simple Deform modifier
+Animate/Deform/Deform/Twist,Original catalog,Mapped counterpart,Blender Simple Deform modifier
+Animate/Deform/Deform/Wave,Original catalog,Mapped counterpart,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/by Cage,Original catalog,Mapped counterpart,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/by Curve,Original catalog,Mapped counterpart,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/by Lattice,Original catalog,Mapped counterpart,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/by Spine,Original catalog,Disabled,
+Animate/Deform/Deform/by Surface,Original catalog,Disabled,
+Animate/Deform/Deform/by Volume,Original catalog,Disabled,
+Animate/Deform/Envelope/Assign to No Deformer,Original catalog,Mapped counterpart,Remove selected-vertex memberships from unlocked groups; locked groups are preserved.
+Animate/Deform/Envelope/Associate Bounding Volume/Exclusive,Original catalog,Disabled,
+Animate/Deform/Envelope/Associate Bounding Volume/Inclusive,Original catalog,Disabled,
+Animate/Deform/Envelope/Associate Bounding Volume/Limit,Original catalog,Disabled,
+Animate/Deform/Envelope/Clear Weight Locks,Original catalog,Mapped counterpart,Blender armature parenting / vertex groups
+Animate/Deform/Envelope/Create Bounding Volume/Box,Original catalog,Mapped counterpart,Create a wireframe evaluated-world-bounds helper; it is not associated with an envelope automatically.
+Animate/Deform/Envelope/Create Bounding Volume/Sphere,Original catalog,Mapped counterpart,Create a wireframe evaluated-world-bounds helper; it is not associated with an envelope automatically.
+Animate/Deform/Envelope/Create Symmetry Mapping Template,Original catalog,Disabled,
+Animate/Deform/Envelope/Edit Weights...,Original catalog,Mapped counterpart,Assign an explicit group weight to selected vertices on the active original mesh in Object mode.
+Animate/Deform/Envelope/Lock Weights,Original catalog,Mapped counterpart,Blender armature parenting / vertex groups
+Animate/Deform/Envelope/Mirror Weights,Original catalog,Disabled,
+Animate/Deform/Envelope/Reassign Locally,Original catalog,Disabled,
+Animate/Deform/Envelope/Remove Deformers,Original catalog,Disabled,
+Animate/Deform/Envelope/Remove Envelope,Original catalog,Mapped counterpart,Blender armature parenting / vertex groups
+Animate/Deform/Envelope/Reset Actor,Original catalog,Disabled,
+Animate/Deform/Envelope/Select Deformer from Envelope,Original catalog,Mapped counterpart,Select in-view armatures referenced by the active mesh armature modifiers.
+Animate/Deform/Envelope/Set Envelope,Original catalog,Mapped counterpart,Blender armature parenting / vertex groups
+Animate/Deform/Envelope/Set Reference Poses,Original catalog,Disabled,
+Animate/Deform/Envelope/Smooth Envelope Weights,Original catalog,Mapped counterpart,"Average unlocked vertex-group weights over mesh-edge neighbors, with strength and iterations; no native envelope operator."
+Animate/Deform/Envelope/Unlock Weights,Original catalog,Mapped counterpart,Blender armature parenting / vertex groups
+Animate/Deform/Shape/Apply Shape Key,Original catalog,Mapped counterpart,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Convert Shape Reference Mode...,Original catalog,Disabled,
+Animate/Deform/Shape/Deform Keys/Apply Deform Key,Original catalog,Disabled,
+Animate/Deform/Shape/Deform Keys/Link Deform with Orientation...,Original catalog,Disabled,
+Animate/Deform/Shape/Deform Keys/Link Deform with...,Original catalog,Disabled,
+Animate/Deform/Shape/Deform Keys/Save Deform Key,Original catalog,Disabled,
+Animate/Deform/Shape/Modulate Shape Key with Weight Map,Original catalog,Mapped counterpart,Assign an existing vertex group as the active relative shape key mask; topology unchanged.
+Animate/Deform/Shape/Preferences...,Original catalog,Disabled,
+Animate/Deform/Shape/Replace Shape Key,Original catalog,Mapped counterpart,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Select Shape Key,Original catalog,Mapped counterpart,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Shape Manager...,Original catalog,Mapped counterpart,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Store Shape Key,Original catalog,Mapped counterpart,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Store and Apply Shape Key,Original catalog,Mapped counterpart,Blender relative shape keys; no mixer clips
+Animate/Tools/Devices/Disable All Devices,Original catalog,Disabled,
+Animate/Tools/Devices/Enable All Devices,Original catalog,Disabled,
+Animate/Tools/Devices/Manage Device Drivers,Original catalog,Disabled,
+Animate/Tools/Devices/Start Capture,Original catalog,Disabled,
+Animate/Tools/Devices/Stop Capture,Original catalog,Disabled,
+Animate/Tools/Import/Export/Export Action,Original catalog,Disabled,
+Animate/Tools/Import/Export/Export Mixer,Original catalog,Disabled,
+Animate/Tools/Import/Export/Import Action,Original catalog,Disabled,
+Animate/Tools/Import/Export/Import Mixer (replace),Original catalog,Disabled,
+Animate/Tools/Import/Export/Import Referenced Action,Original catalog,Disabled,
+Animate/Tools/MOTOR/Load Motion,Original catalog,Disabled,
+Animate/Tools/MOTOR/Mocap to Rig,Original catalog,Disabled,
+Animate/Tools/MOTOR/Rig to Rig,Original catalog,Disabled,
+Animate/Tools/MOTOR/Save Motion,Original catalog,Disabled,
+Animate/Tools/MOTOR/Tag Rig,Original catalog,Disabled,
+Animate/Tools/Plot/All Transformations,Original catalog,Mapped counterpart,Bake selected object transforms to a new action; retain constraints
+Animate/Tools/Plot/Cache Manager...,Original catalog,Disabled,
+Animate/Tools/Plot/Constrained Transforms,Original catalog,Mapped counterpart,Bake selected object transforms to a new action; retain constraints
+Animate/Tools/Plot/Curve,Original catalog,Mapped counterpart,"Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation."
+Animate/Tools/Plot/Keyable Parameters,Original catalog,Mapped counterpart,"Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation."
+Animate/Tools/Plot/Marked Parameters,Original catalog,Mapped counterpart,"Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation."
+Animate/Tools/Plot/Positions,Original catalog,Mapped counterpart,Bake selected object transforms to a new action; retain constraints
+Animate/Tools/Plot/Rotations,Original catalog,Mapped counterpart,Bake selected object transforms to a new action; retain constraints
+Animate/Tools/Plot/Shape,Original catalog,Mapped counterpart,"Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation."
+Animate/Tools/Plot/Shearing and SRT,Original catalog,Disabled,
+Animate/Create/Skeleton/Blender Modes/Edit Bones,Blender supplemental,Mapped counterpart,Blender armature mode
+Animate/Create/Skeleton/Blender Modes/Object Mode,Blender supplemental,Mapped counterpart,Blender armature mode
+Animate/Create/Skeleton/Blender Modes/Pose Mode,Blender supplemental,Mapped counterpart,Blender armature mode

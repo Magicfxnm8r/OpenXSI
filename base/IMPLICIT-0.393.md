@@ -1,0 +1,25 @@
+# Implicit creation helpers — 0.393
+
+Eleven entries from the prior 46 disabled operations now create non-rendering wire helpers: Arc, Circle, Cone, Cube, Cylinder, Disc, Grid, Sphere, Spiral, Square and Torus, under Model > Get > Primitive > Implicit. Thirty-five operations in that queue remain disabled. These eleven entries support creation only. Their full native operation, property editors and viewport appearance remain unfinished; enabling them is not a native-parity certification.
+
+## What is created
+
+Each entry creates a separate Blender Curve object at the world origin, selects it and makes it active. The 3D cursor is intentionally ignored to follow native origin placement. Earlier objects are retained. Helpers have no bevel/extrusion, no path-animation behavior, and hide_render enabled. They can be selected, transformed, renamed and saved. Repeated commands create separate uniquely named objects. Global Undo/Redo removes/restores the helper.
+
+Arc, Circle, Spiral and Square are 257-point polygonal samples of the freshly converted native NURBS curves. Cone, Cube, Cylinder, Disc, Grid, Sphere and Torus use line splines for every edge of the native default polygon conversion. Coordinates are rotated from native Y-up into Blender Z-up. These are sampled creation snapshots, not analytic native implicit objects. Polygon conversion edges can differ substantially in density and structure from native viewport glyphs. Curves are sampled approximations between native samples; exact continuous curves are not claimed.
+
+The factory parameters are preserved in the reference evidence. They are not exposed as editable properties that pretend to drive geometry. Native GetPrim automatically inspects the primitive, while this release creates the helper without opening a substitute parameter dialog. The native implicit property editors, live parameter regeneration/animation/history, native conversion operations, shader/constraint/ICE semantics and path behavior remain unfinished. Manual Blender curve edits are ordinary authored edits and are not overwritten by this module. Bone stays disabled: its additional primary/shadow display parameters and bone-specific behavior are not reconstructed. No renderable surface primitive or armature is silently substituted for it.
+
+## Evidence
+
+Softimage 2015 SP2 13.2.163.0 supplied fresh GetPrim parameter captures for all twelve listed implicit presets, including Bone. A separate successful probe converted eleven shapes with the same SIConvert commands used by the installed primitive scripts. Four were converted to NURBS curves and evaluated across their knot ranges; seven were converted to polygon meshes and their point/edge arrays captured. Both dedicated workers closed after atomic export. Native implicit primitives themselves report no ordinary point geometry; converted data is an implementation reference, not a capture of their viewport drawing. Source declarations, observations and the chosen Blender representation are separated in reference/implicit-provenance-393.json. The reference contains fixture data and probe scripts, with source hashes; no Autodesk executable or SPDL source is redistributed.
+
+71 data checks pass. All eleven actual operator outputs replay the recorded converted coordinates within 0.00001 after axis rotation. Tests cover active selection, world-origin placement, non-rendering settings, source geometry/UV/shape/weight/material preservation, malformed-reference rejection without leaked datablocks, Edit-mode rejection, Bone staying disabled, and save/reopen persistence. 67 self-closing desktop checks pass using actual menu keyboard events, dispatch and Undo/Redo for every shape. Eleven inherited suites pass: menu_batch, modeling_completion, modeling_behavior, polygon_primitives, sphere_parity, workflow_states, submenus, primitive_behavior, projection_native, projection_behavior and userdata.
+
+The rendered Blender menu and helper overview were inspected. No fresh native side-by-side menu/glyph/PPG capture or manual interactive native review was performed. Native labels/order retain the earlier compiled-template provenance. The default-conversion replay establishes coordinate import, not visual equivalence or native implicit behavior. There are no fully native-certified routes.
+
+## Remaining work
+
+The 35 disabled operations are Extract from Surface (1), Control Object (11), Implicit Bone (1), Brush Properties (1), Store in Override (4), Texture Map (10), and Texture Projection (7). OPERATIONS-REMAINING-0.393.md lists every exact path. The eleven creation-only implicit entries added here also need their native editors, analytic semantics and visual comparisons before completion.
+
+Native Modeling/shared-property coverage is 397 leaves: 341 bounded mapped counterparts and 56 disabled. Six Boolean aliases and 55 supplemental tools remain separate. Mapping counts are not completion counts. No recovered compiled-template submenu content gap has returned. Earlier 0.392 files are hash-verified unchanged. Blender 5.2 is the runtime; the 5.3 planning note and deferred Product Help preference remain intact.

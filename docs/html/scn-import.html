@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Importing Softimage .scn Scenes — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Getting Started &rsaquo; <strong>Importing Softimage .scn Scenes</strong></span>
+    <a href="../index.html#scn-import" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Importing Softimage .scn Scenes</h1>
+  <p><span class="badge bridge">Softimage Bridge Mode</span> If Softimage 2015 SP2 is installed on your machine, choose <code>File &gt; Open...</code> or <code>File &gt; Import Softimage Scene (.scn)</code> to convert native <code>.scn</code> files directly into self-contained OpenXSI <code>.blend</code> scenes.</p>
+<h2>What the Importer Translates Automatically</h2>
+<ul>
+  <li><strong>Clean Base Materials &amp; Pass Overrides</strong>: Exports every object from a non-overridden pass so objects receive their true local materials (for example <code>chrome</code> instead of a matte pass holdout), while recording every pass's partition material and visibility overrides for live pass switching.</li>
+  <li><strong>Redshift &amp; Softimage Shaders</strong>: Translates <code>Redshift_Material</code>, <code>Redshift_StandardMaterial</code>, legacy <code>Redshift_Architectural</code>, <code>Redshift_BumpMap</code> (Height, Object-Space &amp; Tangent-Space Normal), <code>Redshift_DisplacementMap</code>, <code>Matte Shadow Catcher</code>, Softimage <code>Constant</code> / <code>Phong</code> / <code>Lambert</code>, <code>sib_attribute_color</code>, <code>sib_color_2mix</code>, and <code>sib_color_correction</code> into editable Cycles node graphs.</li>
+  <li><strong>Image Clips &amp; Softimage <code>.pic</code></strong>: Restores every Scene Image Clip with exact names, native <code>.pic</code> decoding (RGB/RGBA RLE and uncompressed), color profile (<code>sRGB</code>/<code>Linear</code>), exposure, and gamma metadata.</li>
+  <li><strong>Cameras, Rotoscopes &amp; Lights</strong>: Restores camera rigs, interest constraints, animated focal lengths/transforms, camera rotoscopes (converting PSD/HDR cleanly without double-gamma), and Softimage/Redshift light intensities, colors, shadows, and constant attenuation.</li>
+  <li><strong>Render Passes &amp; Matte Shadow Catcher</strong>: Imports every Softimage Render Pass as a managed OpenXSI Pass with its own camera, resolution, frame range, environment shader, partition visibility, partition material overrides, and Redshift Matte Shadow Catcher compositing.</li>
+</ul>
+<div class="callout tip">
+  <div class="callout-title">No Softimage License?</div>
+  You can still exchange assets with Softimage/Maya/Houdini pipelines via <code>File &gt; Import</code> (FBX, Alembic <code>.abc</code>, OBJ, USD, glTF) and create scenes natively in OpenXSI using standard <code>.blend</code> files.
+</div>
+  <div class="pager"><a href="project-manager.html">&larr; Project Manager &amp; Folder Structure</a><a href="interface-overview.html">Interface Overview &rarr;</a></div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "native_version": "13.2.163.0",
+  "sources": [
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\surface_shaders_TheMaterialManager.htm",
+      "sha256": "52512d4b98be63c87cfe548ba30030a882f820d7027fa76586ed84b5d3b81280"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\SICreateMaterial.html",
+      "sha256": "fe27bc4bd7358504ba85498faeb1c140df8be6f4ceba1d2e01e21dbb22dee411"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\SIAssignMaterial.html",
+      "sha256": "e0b9d54468f3ca3a124b882f96f515e00b551578a9e043b9163b365acefe4109"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\SelectObjectsUsingMaterial.html",
+      "sha256": "67e282abe2c71968ea92ba68ef7c207b4929c085df57cde52209812088496a9a"
+    }
+  ],
+  "visual_source": "User screenshot f20189c2-4ca8-41df-aa82-c42b327d415a; compared with running replacement capture",
+  "behavior_evidence": "Fresh native Phong assigned to sphere and cube; SelectObjectsUsingMaterial returns both. Blender data test checks two object users. This does not certify complete manager or shader parity."
+}

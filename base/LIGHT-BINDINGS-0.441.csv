@@ -1,0 +1,69 @@
+﻿tab,group,parameter,label,working_binding,scope,declaration
+General,,Type,Light Type,True,Conditional host binding; not native render parity,C3DLightPoint layout + captured runtime declaration
+General,,LightCone,Cone Angle,True,Conditional host binding; not native render parity,C3DLightPoint layout + captured runtime declaration
+General,,LightExponent,Exponent,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+General,Light Contribution,AmbientContribution,Ambient,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+General,Light Contribution,DiffuseContribution,Diffuse,True,Conditional host binding; not native render parity,C3DLightPoint layout + captured runtime declaration
+General,Light Contribution,SpecularContribution,Specular,True,Conditional host binding; not native render parity,C3DLightPoint layout + captured runtime declaration
+General,Ambient,AmbientColorRed,R,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+General,Ambient,AmbientColorGreen,G,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+General,Ambient,AmbientColorBlue,B,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+General,Clipping Planes,Near,Near Plane,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+General,Clipping Planes,Far,Far Plane,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+General,,SelectiveInclusive,Selective Light,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+General,,autokey,AutoKey,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Shadow Map,ShadowMap,Enable,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Shadow Map,ShadowMapRes,Resolution,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Shadow Map,ShadowMapSoft,Softness,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Shadow Map,ShadowMapBias,Render Bias,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Shadow Map,ShadowMapSamp,Render Samples,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Shadow Map,ViewportShadowMapBias,Viewport Bias,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Shadow Map,ViewportShadowMapSamp,Viewport Samples,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Volumic Shadow Maps,ShadowMapDetail,Enable,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Volumic Shadow Maps,ShadowMapDetailSamples,Samples,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Volumic Shadow Maps,ShadowMapDetailAccuracy,Accuracy,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shadow Map,Volumic Shadow Maps,ShadowMapDetailType,Type,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,,LightArea,Area Light,True,Conditional host binding; not native render parity,C3DLightPoint layout + captured runtime declaration
+Area,,LightAreaVisible,Visible in Render,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,,LightAreaGeom,Geometry,True,Conditional host binding; not native render parity,C3DLightPoint layout + captured runtime declaration
+Area,Samples,LightAreaSampU,U,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,Samples,LightAreaSampV,V,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,Low Samples,LightAreaLowSampLevel,Level,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,Low Samples,LightAreaLowSampU,U,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,Low Samples,LightAreaLowSampV,V,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,Scaling,LightAreaXformSX,X,True,Conditional host binding; not native render parity,C3DLightPoint layout + captured runtime declaration
+Area,Scaling,LightAreaXformSY,Y,True,Conditional host binding; not native render parity,C3DLightPoint layout + captured runtime declaration
+Area,Scaling,LightAreaXformSZ,Z,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,Rotation,LightAreaXformRX,X,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,Rotation,LightAreaXformRY,Y,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Area,Rotation,LightAreaXformRZ,Z,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Photon,,Caustics,Caustics,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Photon,,GlobalIllum,Global Illumination,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Photon,Energy,LightEnergyR,R,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Photon,Energy,LightEnergyG,G,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Photon,Energy,LightEnergyB,B,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Photon,Energy,LightEnergyIntens,Intensity,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Photon,Number of Emitted Photons,CausticPhotonNum,Caustics,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Photon,Number of Emitted Photons,GlobalPhotonsNum,Global Illumination,False,Unavailable/read-only,C3DLightPoint layout + captured runtime declaration
+Shader General,Colors,colorR,R,True,Conditional host binding; not native render parity,soft_light layout/runtime defaults; counterpart finite ranges
+Shader General,Colors,colorG,G,True,Conditional host binding; not native render parity,soft_light layout/runtime defaults; counterpart finite ranges
+Shader General,Colors,colorB,B,True,Conditional host binding; not native render parity,soft_light layout/runtime defaults; counterpart finite ranges
+Shader General,Colors,intensity,Intensity,True,Conditional host binding; not native render parity,soft_light layout/runtime defaults; counterpart finite ranges
+Shader General,Spread,spread,Spread,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader General,Shadows,shadow,On/Off,True,Conditional host binding; not native render parity,soft_light layout/runtime defaults; counterpart finite ranges
+Shader General,Shadows,factor,Factor,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader General,Raytraced Soft Shadows,rayshadow_softness,Softness,True,Conditional host binding; not native render parity,soft_light layout/runtime defaults; counterpart finite ranges
+Shader General,Raytraced Soft Shadows,rayshadow_samples,Samples,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader General,Modes,flat,Flat,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Distance Attenuation,atten,Enable,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Distance Attenuation,mode,Mode,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Distance Attenuation,start,Start,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Distance Attenuation,stop,End,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Shape Attenuation,shape_enable,Enable,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Shape Attenuation,shape_roundness,Roundness,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Shape Attenuation,shape_w,Shape X,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Shape Attenuation,shape_h,Shape Y,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Shape Attenuation,shape_wedge,Edge Falloff X,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Attenuation,Shape Attenuation,shape_hedge,Edge Falloff Y,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Photon,,use_color,Use Color,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges
+Shader Photon,,energy_factor,Energy Factor,False,Unavailable/read-only,soft_light layout/runtime defaults; counterpart finite ranges

@@ -1,0 +1,29 @@
+{
+  "evidence": "Transcribed from Steve's six supplied Softimage 2015 SP2 screenshots. Shortcuts stated by Steve; section and title colors measured from flat interior screenshot pixels.",
+  "modes": {
+    "Model": {
+      "shortcut": "1", "selector_rgb": [160,140,168], "section_rgb": [160,139,163], "view_rgb": [160,139,163],
+      "rows": ["@Get","Primitive","Material","Property","@Create","Curve","Surf. Mesh","Poly. Mesh","Skeleton","Model","Text","@Modify","Component","Curve","Surf. Mesh","Poly. Mesh","Deform","Model"]
+    },
+    "Animate": {
+      "shortcut": "2", "selector_rgb": [133,167,145], "section_rgb": [128,168,147], "view_rgb": [128,168,147],
+      "rows": ["@Get","Primitive","Material","Property","@Create","Parameter","Curve","Path","Skeleton","Character","@Deform","Shape","Envelope","Deform","@Actions","Store","Apply","Templates","@Tools","Plot","Devices","Import/Export","MOTOR"]
+    },
+    "Render": {
+      "shortcut": "3", "selector_rgb": [139,153,166], "section_rgb": [139,153,163], "view_rgb": [139,153,163],
+      "rows": ["@Get","Primitive","Material","Property","Shader","Texture","Clip","@Modify","Materials","Shader","Texture","Projection","Ambience","@Render","Regions","Render","Export","Preview","@Pass","$active_pass","Edit","Partition"]
+    },
+    "ICE": {
+      "shortcut": "4", "selector_rgb": [178,191,194], "section_rgb": [178,191,194], "view_rgb": [178,191,194],
+      "rows": ["@Get","Primitive","Property","@Particles","Create","On Emission","After Emission","Force","Collision","Simulation","Model Library","@Deform","Create","Simulate","@Kinematics","Effects","Constrain","@CrowdFX","Actors","Crowd","Simulation"]
+    },
+    "Simulate": {
+      "shortcut": "Ctrl+4", "selector_rgb": [184,137,137], "section_rgb": [184,137,137], "view_rgb": [171,136,135],
+      "rows": ["@Get","Primitive","Force","Property","@Create","Rigid Body","Soft Body","Cloth","@Modify","Rigid Body","Shader","Deform","Soft Body","Cloth"]
+    },
+    "Hair": {
+      "shortcut": "Ctrl+2", "selector_rgb": [184,141,112], "section_rgb": [184,141,112], "view_rgb": [185,139,110],
+      "rows": ["@Create","Hair","Dynamics","Forces","@Modify","Shader","Scale","Brush","Rotate","Puff","Clump","Comb","Cut","Length","Interpolation","Surf Lock","Environment","Transfer Map","Copy Style","@Display","Style","Render Hairs","Stretchy","Fix"]
+    }
+  }
+}

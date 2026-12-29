@@ -1,0 +1,260 @@
+# Render, ICE and Simulate menu gaps — 0.423
+
+This includes original reference paths and clearly labeled Blender supplemental entries. It is not a complete inventory of every XSI shader plug-in. Shared Get menus such as Primitive, Material and Property are listed in MENU-COVERAGE.csv under their common paths.
+
+Historical shader-slot menus without catalog contents have explicit Blender alternatives or unavailable labels, not fabricated XSI shader implementations. Mapped paths still have behavioral differences; see RENDER-ICE-SIMULATE-GUIDE.md.
+
+| Workflow | Mapped paths | Unavailable paths |
+| --- | ---: | ---: |
+| Render | 77 | 43 |
+| ICE | 15 | 169 |
+| Simulate | 39 | 24 |
+
+## Render — unavailable entries
+
+- Render > Get > Clip > Create Clip from Source > XSI source > clip system unavailable
+- Render > Get > Clip > Delete Unused Image Sources
+- Render > Get > Clip > Delete Unused Image Sources and Clips
+- Render > Get > Shader > Contour > XSI shader system unavailable
+- Render > Get > Shader > Lightmap > XSI shader system unavailable
+- Render > Get > Shader > Photon (=) > XSI shader system unavailable
+- Render > Get > Shader > Photon Volume > XSI shader system unavailable
+- Render > Get > Shader > Surface (=) > Ambient Occlusion
+- Render > Get > Shader > Surface (=) > Edit Conversions
+- Render > Get > Shader > Surface (=) > Toon Host
+- Render > Get > Shader > Surface (=) > Toon Paint
+- Render > Get > Shader > Surface (=) > Toon Paint Ambient
+- Render > Get > Shader > Surface (=) > Toon Paint Highlight
+- Render > Get > Shader > Surface (=) > Toon Paint RimLight
+- Render > Get > Shader > Surface (=) > Toon Paint Rounded
+- Render > Get > Shader > Surface (=) > Toon Paint and Host
+- Render > Pass > Edit > New Pass > Based on Layers
+- Render > Pass > Edit > New Pass > Caustics
+- Render > Pass > Edit > New Pass > Global Illumination
+- Render > Pass > Edit > New Pass > Image Based Lighting
+- Render > Pass > Edit > New Pass > Isolate Matte
+- Render > Pass > Edit > New Pass > Lens Flare
+- Render > Pass > Edit > New Pass > More...
+- Render > Pass > Edit > New Pass > RGBA Matte
+- Render > Pass > Edit > New Pass > Selective Shadow
+- Render > Pass > Edit > New Pass > Toon
+- Render > Pass > Edit > New Pass > White Matte
+- Render > Render > Export > All Passes
+- Render > Render > Export > Current Pass
+- Render > Render > Export > Selected Object...
+- Render > Render > Export > Selected Passes
+- Render > Render > Regions > Hide > Unhide
+- Render > Render > Regions > Refresh Mode > Camera, Time and Region State
+- Render > Render > Regions > Refresh Mode > Interactive
+- Render > Render > Regions > Refresh Mode > Manual
+- Render > Render > Regions > Region Copy > Active Viewport to All Viewports
+- Render > Render > Regions > Region Copy > Active Viewport to Current Pass
+- Render > Render > Regions > Region Copy > Active Viewport to Global Renderer
+- Render > Render > Regions > Region Copy > Current Pass to Active Viewport
+- Render > Render > Regions > Track Selection
+- Render > Render > Render > Copy Render Options...
+- Render > Render > Render > KA_BatchMaker
+- Render > Render > Render > Selected Passes
+
+## ICE — unavailable entries
+
+- ICE > CrowdFX > Actors > Edit > Inspect Actor Proxies...
+- ICE > CrowdFX > Actors > Get Actor > Default Pedestrian
+- ICE > CrowdFX > Actors > Get Actor > Get From Scene
+- ICE > CrowdFX > Actors > Get Actor > Import Model
+- ICE > CrowdFX > Crowd > Create > Add Emitter(s) From Selection
+- ICE > CrowdFX > Crowd > Create > Add Goal
+- ICE > CrowdFX > Crowd > Create > Add Path
+- ICE > CrowdFX > Crowd > Create > Add Terrain
+- ICE > CrowdFX > Crowd > Create > Draw Directional Emitter
+- ICE > CrowdFX > Crowd > Create > Draw Wall
+- ICE > CrowdFX > Crowd > Edit > Select Current Crowd
+- ICE > CrowdFX > Crowd > Edit > Set As Current Crowd
+- ICE > CrowdFX > Crowd > Edit > Show > Hide Emitters
+- ICE > CrowdFX > Crowd > Edit > Show > Hide PolyMesh Copies
+- ICE > CrowdFX > Crowd > Edit > Show > Hide Walls
+- ICE > CrowdFX > Crowd > Export > Export Crowd as FBX (Geometry Pointcache)
+- ICE > CrowdFX > Crowd > Export > Export Crowd as FBX (Null Rig and Geometry)
+- ICE > CrowdFX > Crowd > Export > Export Crowd as FBX (Null Rig)
+- ICE > CrowdFX > Simulation > Create > New Basic Crowd
+- ICE > CrowdFX > Simulation > Create > New Crowd with Collision Avoidance
+- ICE > CrowdFX > Simulation > Create > New Pedestrian Crowd
+- ICE > CrowdFX > Simulation > Create > New Stadium Crowd
+- ICE > CrowdFX > Simulation > Edit > Inspect Collision Avoidance...
+- ICE > CrowdFX > Simulation > Edit > Inspect Crowd Simulation Tree
+- ICE > CrowdFX > Simulation > Edit > Inspect Emitter...
+- ICE > CrowdFX > Simulation > Edit > Inspect Init. Animations...
+- ICE > CrowdFX > Simulation > Edit > Inspect Init. Collision Avoidance...
+- ICE > CrowdFX > Simulation > Edit > Select Crowd Simulation Tree
+- ICE > Deform > Create > Lagoa Fluid Shaper
+- ICE > Deform > Create > Sculpt
+- ICE > Deform > Create > Subframe Deformation
+- ICE > Deform > Simulate > Footprints
+- ICE > Deform > Simulate > Lagoa Cloth Mesh
+- ICE > Deform > Simulate > Syflex Cloth
+- ICE > Kinematics > Constrain > Turret
+- ICE > Kinematics > Effects > Remove Particles Constraint
+- ICE > Kinematics > Effects > Transform Objects by Particles
+- ICE > Particles > After Emission > Lagoa Particles > Cached Sim Post Effect > Advect Points
+- ICE > Particles > After Emission > Lagoa Particles > Cached Sim Post Effect > Delete by Density
+- ICE > Particles > After Emission > Lagoa Particles > Cached Sim Post Effect > Density Color Gradient
+- ICE > Particles > After Emission > Lagoa Particles > Cached Sim Post Effect > Duplicate and Stretch
+- ICE > Particles > After Emission > Lagoa Particles > Cached Sim Post Effect > Point Duplicator
+- ICE > Particles > After Emission > Lagoa Particles > Cached Sim Post Effect > Velocity Color Gradient
+- ICE > Particles > After Emission > Lagoa Particles > Color From Gradient Data
+- ICE > Particles > After Emission > Lagoa Particles > Substep Data to Strands
+- ICE > Particles > After Emission > Lagoa Particles > Transform Constraint
+- ICE > Particles > After Emission > Particles > Add Curl Noise
+- ICE > Particles > After Emission > Particles > Align on Velocity
+- ICE > Particles > After Emission > Particles > Align to Camera
+- ICE > Particles > After Emission > Particles > Control Instance Animation
+- ICE > Particles > After Emission > Particles > Delete At Age Limit
+- ICE > Particles > After Emission > Particles > Kill Particles
+- ICE > Particles > After Emission > Particles > Modify Color
+- ICE > Particles > After Emission > Particles > Modify Color at Age Limit
+- ICE > Particles > After Emission > Particles > Roll Particles
+- ICE > Particles > After Emission > Particles > Spawn Trails
+- ICE > Particles > After Emission > Particles > Spin Particles
+- ICE > Particles > After Emission > Particles > State Machine > Add State
+- ICE > Particles > After Emission > Particles > State Machine > Distance to Surface Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Every Nth Particle Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Inside Geometry Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Particle Age Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Particle ID Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Particle Position Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Particle Reached Age Limit Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Particle Velocity Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Random Probability Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Visibility From Camera Trigger
+- ICE > Particles > After Emission > Particles > State Machine > Weightmap Value Trigger
+- ICE > Particles > After Emission > Particles > Stick to Location
+- ICE > Particles > After Emission > Particles > Turbulize Velocity
+- ICE > Particles > After Emission > Strands > Align To Particle Trajectory
+- ICE > Particles > After Emission > Strands > Constrain Strand Length
+- ICE > Particles > After Emission > Strands > Generate Strand Trails
+- ICE > Particles > Collision > Lagoa Particles > Add Passive Body
+- ICE > Particles > Collision > Lagoa Particles > Remove Passive Body
+- ICE > Particles > Collision > Lagoa Particles > Set Collision Data
+- ICE > Particles > Collision > Particles > Align to Surface
+- ICE > Particles > Collision > Particles > Bounce off Surface
+- ICE > Particles > Collision > Particles > Delete by Volume
+- ICE > Particles > Collision > Particles > Delete on Collision
+- ICE > Particles > Collision > Particles > Flow along Curve
+- ICE > Particles > Collision > Particles > Flow around Surface
+- ICE > Particles > Collision > Particles > Slide on Surface
+- ICE > Particles > Collision > Particles > Spawn on Collision
+- ICE > Particles > Collision > Particles > Stick to Surface
+- ICE > Particles > Collision > Strands > Add Geometry
+- ICE > Particles > Collision > Syflex > Add Collide Capsule
+- ICE > Particles > Collision > Syflex > Add Collide Mesh
+- ICE > Particles > Collision > Syflex > Add Collide Plane
+- ICE > Particles > Collision > Syflex > Add Collide Self
+- ICE > Particles > Collision > Syflex > Add Collide Sphere
+- ICE > Particles > Create > Lagoa Particles > Jello
+- ICE > Particles > Create > Lagoa Particles > Mesh Advection
+- ICE > Particles > Create > Lagoa Particles > Pouring Liquid
+- ICE > Particles > Create > Lagoa Particles > Sticky Paste
+- ICE > Particles > Create > Lagoa Particles > Surface Tension
+- ICE > Particles > Create > Lagoa Particles > Throw Breakable Structure
+- ICE > Particles > Create > Lagoa Particles > Throw Elastic Clusters
+- ICE > Particles > Create > Lagoa Particles > Volume Emission
+- ICE > Particles > Create > Particles > Basic Emission
+- ICE > Particles > Create > Particles > Basic Fire
+- ICE > Particles > Create > Particles > Blast
+- ICE > Particles > Create > Particles > Bubbles
+- ICE > Particles > Create > Particles > Cigarette Smoke
+- ICE > Particles > Create > Particles > Falling Leaves
+- ICE > Particles > Create > Particles > Rigid Bodies
+- ICE > Particles > Create > Particles > Splash from Surface Collision
+- ICE > Particles > Create > Particles > Trail at Surface Intersection
+- ICE > Particles > Create > Polygonizer > Lagoa Fluid Shaper
+- ICE > Particles > Create > Polygonizer > Surface from Point Cloud
+- ICE > Particles > Create > Strands > Dynamic Strands
+- ICE > Particles > Create > Strands > Growing Strands
+- ICE > Particles > Create > Strands > Strands Trails
+- ICE > Particles > Force > Lagoa Particles > Inspect Air Density...
+- ICE > Particles > Force > Lagoa Particles > Inspect Gravity...
+- ICE > Particles > Force > Particles > Coagulate
+- ICE > Particles > Force > Particles > Drag
+- ICE > Particles > Force > Particles > Gravity
+- ICE > Particles > Force > Particles > Neighboring
+- ICE > Particles > Force > Particles > Null Controller
+- ICE > Particles > Force > Particles > Point
+- ICE > Particles > Force > Particles > Wind
+- ICE > Particles > Force > Strands > Drag
+- ICE > Particles > Force > Strands > Gravity
+- ICE > Particles > Force > Syflex > Damp Air
+- ICE > Particles > Force > Syflex > Nail Null
+- ICE > Particles > Force > Syflex > Volume
+- ICE > Particles > Force > Syflex > Wind
+- ICE > Particles > Model Library > Lagoa Particles > Lagoa Flexible Structure
+- ICE > Particles > Model Library > Lagoa Particles > Lagoa Inelastic
+- ICE > Particles > Model Library > Lagoa Particles > Lagoa Mesh Hanging
+- ICE > Particles > Model Library > Lagoa Particles > Lagoa Simulate Mesh
+- ICE > Particles > Model Library > Model Library > Asteroid Impacts
+- ICE > Particles > Model Library > Model Library > Candle
+- ICE > Particles > Model Library > Model Library > Cigarette
+- ICE > Particles > Model Library > Model Library > Layered Fumes
+- ICE > Particles > Model Library > Model Library > Particle Spawning Fireworks
+- ICE > Particles > Model Library > Model Library > Polymesh to Dust
+- ICE > Particles > Model Library > Strands > Dynamic Hair
+- ICE > Particles > Model Library > Strands > Particle Strands Fish
+- ICE > Particles > Model Library > Strands > Particle Strands Seaweed
+- ICE > Particles > On Emission > Lagoa Particles > Color Gradient Axis
+- ICE > Particles > On Emission > Lagoa Particles > Color Gradient XYZ
+- ICE > Particles > On Emission > Lagoa Particles > Lagoa Resolution to Substeps
+- ICE > Particles > On Emission > Particles > Emit from Weightmap
+- ICE > Particles > On Emission > Particles > Limit Time Range
+- ICE > Particles > On Emission > Particles > Offset Emitter
+- ICE > Particles > On Emission > Particles > Randomize Color
+- ICE > Particles > On Emission > Particles > Randomize Direction
+- ICE > Particles > On Emission > Particles > Randomize Mass
+- ICE > Particles > On Emission > Particles > Randomize Size
+- ICE > Particles > On Emission > Particles > Randomize Speed
+- ICE > Particles > On Emission > Particles > Set Age Limit
+- ICE > Particles > On Emission > Particles > Use Instance Geometry
+- ICE > Particles > On Emission > Strands > Bend
+- ICE > Particles > On Emission > Strands > Create Strands
+- ICE > Particles > On Emission > Strands > Curl
+- ICE > Particles > On Emission > Strands > Segment Size Mode
+- ICE > Particles > On Emission > Strands > Turbulize
+- ICE > Particles > Simulation > Cache Manager...
+- ICE > Particles > Simulation > Inspect Emitter...
+- ICE > Particles > Simulation > Inspect Environment
+- ICE > Particles > Simulation > Inspect Simulation Node...
+- ICE > Particles > Simulation > Inspect Simulation Root...
+- ICE > Particles > Simulation > Load Cache from Selection
+- ICE > Particles > Simulation > Remove Initial State
+- ICE > Particles > Simulation > Save Cache on Selection
+- ICE > Particles > Simulation > Set Initial State
+
+## Simulate — unavailable entries
+
+- Simulate > Create > Cloth > Local Cloth Cluster
+- Simulate > Create > Rigid Body > Compound Rigid Body
+- Simulate > Create > Rigid Body > Multi Constraint Tool > Ball and Socket
+- Simulate > Create > Rigid Body > Multi Constraint Tool > Fixed
+- Simulate > Create > Rigid Body > Multi Constraint Tool > Hinge
+- Simulate > Create > Rigid Body > Multi Constraint Tool > Slider
+- Simulate > Create > Rigid Body > Multi Constraint Tool > Spring
+- Simulate > Get > Force > Toric
+- Simulate > Modify > Cloth > Apply Force
+- Simulate > Modify > Cloth > Disconnect Obstacle > Force > Emitter
+- Simulate > Modify > Deform > Bulge
+- Simulate > Modify > Deform > Cluster Center
+- Simulate > Modify > Deform > Fold
+- Simulate > Modify > Deform > Footprints (ice)
+- Simulate > Modify > Deform > Quick Stretch
+- Simulate > Modify > Deform > Shape Jitter
+- Simulate > Modify > Deform > by Spine
+- Simulate > Modify > Deform > by Surface
+- Simulate > Modify > Deform > by Volume
+- Simulate > Modify > Rigid Body > Add Compound Shape...
+- Simulate > Modify > Rigid Body > Set Initial State
+- Simulate > Modify > Rigid Body > Use Animation as Initial State
+- Simulate > Modify > Soft Body > Apply Force
+- Simulate > Modify > Soft Body > Disconnect Obstacle > Force > Emitter
+
+## Missing reference branch contents
+
+- None in these three workflow roots; shared-menu gaps remain in the full report.

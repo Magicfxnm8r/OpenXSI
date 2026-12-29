@@ -1,0 +1,368 @@
+﻿Reference / supplemental menu path,Status,Blender implementation / difference
+ICE/Blender/Geometry Nodes/New Geometry Tree,Blender command equivalent,Passthrough geometry node group on active mesh
+ICE/Blender/Geometry Nodes/Open ICE Tree / Geometry Nodes,Blender command equivalent,Blender Geometry Nodes; cannot load XSI ICE compounds
+ICE/Blender/Geometry Nodes/Simulation Zone Template,Blender command equivalent,Geometry state feedback only; no force or collision solver
+ICE/Blender/Geometry Nodes/Static Point Scatter,Blender command equivalent,Static scatter with small sphere instances; not particle emission
+ICE/CrowdFX/Actors/Edit/Inspect Actor Proxies...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Actors/Get Actor/Default Pedestrian,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Actors/Get Actor/Get From Scene,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Actors/Get Actor/Import Model,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Add Emitter(s) From Selection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Add Goal,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Add Path,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Add Terrain,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Draw Directional Emitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Draw Wall,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Select Current Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Set As Current Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Show/Hide Emitters,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Show/Hide PolyMesh Copies,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Show/Hide Walls,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Export/Export Crowd as FBX (Geometry Pointcache),Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Export/Export Crowd as FBX (Null Rig and Geometry),Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Export/Export Crowd as FBX (Null Rig),Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Create/New Basic Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Create/New Crowd with Collision Avoidance,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Create/New Pedestrian Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Create/New Stadium Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Collision Avoidance...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Crowd Simulation Tree,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Emitter...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Init. Animations...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Init. Collision Avoidance...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Select Crowd Simulation Tree,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Create/Bend,Blender command equivalent,Blender Simple Deform modifier
+ICE/Deform/Create/Deform by Curve,Blender command equivalent,Blender Curve modifier; not an ICE compound
+ICE/Deform/Create/Deformer Template,Blender command equivalent,New Geometry Nodes modifier; no ICE compound compatibility
+ICE/Deform/Create/Lagoa Fluid Shaper,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Create/Sculpt,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Create/Smooth,Blender command equivalent,Blender Smooth modifier; not an ICE compound
+ICE/Deform/Create/Subframe Deformation,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Create/Transform Mesh,Blender command equivalent,New Geometry Nodes modifier; no ICE compound compatibility
+ICE/Deform/Create/Turbulize Mesh,Blender command equivalent,New Geometry Nodes modifier; no ICE compound compatibility
+ICE/Deform/Simulate/Footprints,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Simulate/Lagoa Cloth Mesh,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Simulate/Syflex Cloth,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Kinematics/Constrain/Look At,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Constrain/Orientation,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Constrain/Pose,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Constrain/Position,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Constrain/Turret,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Kinematics/Constrain/to Closest Surface,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Effects/Remove Particles Constraint,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Kinematics/Effects/Transform Objects by Particles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Advect Points,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Delete by Density,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Density Color Gradient,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Duplicate and Stretch,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Point Duplicator,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Velocity Color Gradient,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Color From Gradient Data,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Substep Data to Strands,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Transform Constraint,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Add Curl Noise,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Align on Velocity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Align to Camera,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Control Instance Animation,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Delete At Age Limit,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Kill Particles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Modify Color,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Modify Color at Age Limit,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Roll Particles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Spawn Trails,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Spin Particles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Add State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Distance to Surface Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Every Nth Particle Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Inside Geometry Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle Age Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle ID Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle Position Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle Reached Age Limit Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle Velocity Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Random Probability Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Visibility From Camera Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Weightmap Value Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Stick to Location,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Turbulize Velocity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Strands/Align To Particle Trajectory,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Strands/Constrain Strand Length,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Strands/Generate Strand Trails,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Lagoa Particles/Add Passive Body,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Lagoa Particles/Remove Passive Body,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Lagoa Particles/Set Collision Data,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Align to Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Bounce off Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Delete by Volume,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Delete on Collision,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Flow along Curve,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Flow around Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Slide on Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Spawn on Collision,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Stick to Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Strands/Add Geometry,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Capsule,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Mesh,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Plane,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Self,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Sphere,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Jello,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Mesh Advection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Pouring Liquid,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Sticky Paste,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Surface Tension,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Throw Breakable Structure,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Throw Elastic Clusters,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Volume Emission,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Basic Emission,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Basic Fire,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Blast,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Bubbles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Cigarette Smoke,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Falling Leaves,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Rigid Bodies,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Splash from Surface Collision,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Trail at Surface Intersection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Polygonizer/Lagoa Fluid Shaper,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Polygonizer/Surface from Point Cloud,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Strands/Dynamic Strands,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Strands/Growing Strands,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Strands/Strands Trails,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Lagoa Particles/Inspect Air Density...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Lagoa Particles/Inspect Gravity...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Coagulate,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Drag,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Gravity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Neighboring,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Null Controller,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Point,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Wind,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Strands/Drag,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Strands/Gravity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Syflex/Damp Air,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Syflex/Nail Null,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Syflex/Volume,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Syflex/Wind,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Lagoa Particles/Lagoa Flexible Structure,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Lagoa Particles/Lagoa Inelastic,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Lagoa Particles/Lagoa Mesh Hanging,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Lagoa Particles/Lagoa Simulate Mesh,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Asteroid Impacts,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Candle,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Cigarette,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Layered Fumes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Particle Spawning Fireworks,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Polymesh to Dust,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Strands/Dynamic Hair,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Strands/Particle Strands Fish,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Strands/Particle Strands Seaweed,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Lagoa Particles/Color Gradient Axis,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Lagoa Particles/Color Gradient XYZ,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Lagoa Particles/Lagoa Resolution to Substeps,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Emit from Weightmap,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Limit Time Range,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Offset Emitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Color,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Direction,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Mass,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Size,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Speed,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Set Age Limit,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Use Instance Geometry,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Bend,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Create Strands,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Curl,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Segment Size Mode,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Turbulize,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Cache Manager...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Inspect Emitter...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Inspect Environment,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Inspect Simulation Node...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Inspect Simulation Root...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Load Cache from Selection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Remove Initial State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Save Cache on Selection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Set Initial State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Clip/Create Clip from File...,Blender command equivalent,Blender image datablock / Render Result; no XSI clip objects
+Render/Get/Clip/Create Clip from Source/Blender equivalents/Load Image...,Blender command equivalent,Load Blender image datablock; no XSI source/clip relationship
+Render/Get/Clip/Create Clip from Source/XSI source/clip system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Clip/Create Source from File...,Blender command equivalent,Blender image datablock / Render Result; no XSI clip objects
+Render/Get/Clip/Delete Unused Image Sources,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Clip/Delete Unused Image Sources and Clips,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Bump Map/Blender equivalents/Bump Node,Blender command equivalent,Unconnected Blender shader node; connect it in Shader Editor
+Render/Get/Shader/Bump Map/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Contour/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor; this does not implement the XSI shader slot
+Render/Get/Shader/Contour/XSI shader system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Displacement/Blender equivalents/Displacement Node,Blender command equivalent,Unconnected Blender shader node; connect it in Shader Editor
+Render/Get/Shader/Displacement/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Environment/Blender equivalents/World Options...,Blender command equivalent,Blender world settings
+Render/Get/Shader/Lightmap/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor; this does not implement the XSI shader slot
+Render/Get/Shader/Lightmap/XSI shader system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Material/Blender equivalents/Material Options...,Blender command equivalent,Active Blender material
+Render/Get/Shader/Photon (=)/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor; this does not implement the XSI shader slot
+Render/Get/Shader/Photon (=)/XSI shader system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Photon Volume/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor; this does not implement the XSI shader slot
+Render/Get/Shader/Photon Volume/XSI shader system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Shadow (=)/Blender equivalents/Light Path Node,Blender command equivalent,Unconnected Blender shader node; connect it in Shader Editor
+Render/Get/Shader/Shadow (=)/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Surface (=)/Ambient Occlusion,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Anisotropic,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Architectural (multi-output),Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Blinn,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Clips/Blender equivalents/Image Texture...,Blender command equivalent,Add an image texture node; connect it in Shader Editor
+Render/Get/Shader/Surface (=)/Clips/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Surface (=)/Constant,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Cook Torrance,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Disconnect,Blender command equivalent,"Disconnect active Blender material Surface output links, retaining shader nodes; shared materials affect every user."
+Render/Get/Shader/Surface (=)/Edit,Blender command equivalent,Inspect active Blender material surface parameters; not the XSI shader PPG.
+Render/Get/Shader/Surface (=)/Edit Conversions,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Insert/Blender equivalents/Image Texture...,Blender command equivalent,Add an image texture node; connect it in Shader Editor
+Render/Get/Shader/Surface (=)/Insert/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Surface (=)/Lambert,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Material (mia),Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/More...,Blender command equivalent,Blender Shader Editor
+Render/Get/Shader/Surface (=)/Phong,Blender command equivalent,Compact Phong inspector; editable Blender shader counterpart
+Render/Get/Shader/Surface (=)/Sources/Blender equivalents/Image Texture...,Blender command equivalent,Image texture node; connect in Shader Editor
+Render/Get/Shader/Surface (=)/Strauss,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Toon Host,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint Ambient,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint Highlight,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint RimLight,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint Rounded,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint and Host,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Volume/Blender equivalents/Principled Volume,Blender command equivalent,New Blender volume material
+Render/Get/Texture/Blender equivalents/Load Image Texture...,Blender command equivalent,Image Texture node; connect in Shader Editor
+Render/Modify/Ambience,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Modify/Materials,Blender command equivalent,Material Manager: shelf and real Blender shader editor
+Render/Modify/Projection/Blender equivalents/UV Editor,Blender command equivalent,Blender UV Editor
+Render/Modify/Shader,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Modify/Texture/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor
+Render/Pass/Edit/Delete Current Pass,Blender command equivalent,Delete current View Layer; keep at least one
+Render/Pass/Edit/Duplicate Current Pass,Blender command equivalent,Copy current Blender View Layer
+Render/Pass/Edit/Edit Current Pass,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Pass/Edit/Initialize Sky Shader,Blender command equivalent,Enable Blender World nodes; no XSI sky shader
+Render/Pass/Edit/New Pass/Ambient,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Ambient/Diffuse,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Based on Layers,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Caustics,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Depth,Blender command equivalent,Copy View Layer and enable Z output
+Render/Pass/Edit/New Pass/Diffuse,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Empty,Blender command equivalent,"Blender empty View Layer, not an XSI render pass"
+Render/Pass/Edit/New Pass/Global Illumination,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Glow,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Highlight,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Image Based Lighting,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Isolate Matte,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Lens Flare,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/More...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/RGBA Matte,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Reflection,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Refraction,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Selective Shadow,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Shadow,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Toon,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Volumic,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/White Matte,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Partition/Add to Partition,Blender command equivalent,Blender collections; not exclusive per-pass partitions
+Render/Pass/Partition/New Partition,Blender command equivalent,Blender collections; not exclusive per-pass partitions
+Render/Pass/Partition/Remove from Partition,Blender command equivalent,Blender collections; not exclusive per-pass partitions
+Render/Render/Export/All Passes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Export/Current Pass,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Export/Selected Object...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Export/Selected Passes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Preview,Blender command equivalent,Rendered viewport preview; not the XSI shaderball preview
+Render/Render/Regions/Active Viewport Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Regions/All Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Regions/Display/Alpha,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/Alpha-Blended RGB,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/Blue,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/Green,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/RGB Only,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/Red,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Hide/Unhide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Refresh,Blender command equivalent,Render current View Layer and frame
+"Render/Render/Regions/Refresh Mode/Camera, Time and Region State",Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Refresh Mode/Interactive,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Refresh Mode/Manual,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Copy/Active Viewport to All Viewports,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Copy/Active Viewport to Current Pass,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Copy/Active Viewport to Global Renderer,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Copy/Current Pass to Active Viewport,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Tool,Blender command equivalent,Blender camera render border
+Render/Render/Regions/Save Region Image As...,Blender command equivalent,Blender image datablock / Render Result; no XSI clip objects
+Render/Render/Regions/Track Selection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Render/All Passes,Blender command equivalent,Render Blender camera using current/all enabled View Layers
+Render/Render/Render/Copy Render Options...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Render/Current Frame,Blender command equivalent,Render Blender camera using current/all enabled View Layers
+Render/Render/Render/Current Frame (All Passes),Blender command equivalent,Render Blender camera using current/all enabled View Layers
+Render/Render/Render/Current Pass,Blender command equivalent,Render Blender camera using current/all enabled View Layers
+Render/Render/Render/KA_BatchMaker,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Render/Pass Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Render/Render Manager...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Render/Renderer Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Render/Scene Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Render/Selected Passes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Cloth/From Selection,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Create/Cloth/Local Cloth Cluster,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Active Rigid Body,Blender command equivalent,Add/configure active mesh rigid body
+Simulate/Create/Rigid Body/Compound Rigid Body,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Environment,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Create/Rigid Body/Multi Constraint Tool/Ball and Socket,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Multi Constraint Tool/Fixed,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Multi Constraint Tool/Hinge,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Multi Constraint Tool/Slider,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Multi Constraint Tool/Spring,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Passive Rigid Body,Blender command equivalent,Add/configure active mesh rigid body
+Simulate/Create/Rigid Body/Rigid Constraint/Ball and Socket,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Rigid Body/Rigid Constraint/Fixed,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Rigid Body/Rigid Constraint/Hinge,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Rigid Body/Rigid Constraint/Slider,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Rigid Body/Rigid Constraint/Spring,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Soft Body/From Selection,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Get/Force/Attractor,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Drag,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Eddy,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Fan,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Gravity,Blender command equivalent,Scene gravity used by Blender physics; not an XSI force object
+Simulate/Get/Force/Toric,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Get/Force/Turbulence,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Vortex,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Wind,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Modify/Cloth/Apply Force,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Cloth/Blender Options/Physics Options...,Blender command equivalent,Live Blender physics settings
+Simulate/Modify/Cloth/Disconnect Obstacle/Force/Emitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Cloth/Set Obstacle,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Modify/Deform/Bend,Blender command equivalent,Blender Simple Deform modifier
+Simulate/Modify/Deform/Bulge,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Cluster Center,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Fold,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Footprints (ice),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Push,Blender command equivalent,Blender Shrink/Fatten selected mesh components
+Simulate/Modify/Deform/Quick Stretch,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Randomize,Blender command equivalent,Blender selected-component transform
+Simulate/Modify/Deform/Relax,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/Shape Jitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Shear,Blender command equivalent,Blender selected-component transform
+Simulate/Modify/Deform/Shrink Wrap,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/Smooth,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/Taper,Blender command equivalent,Blender Simple Deform modifier
+Simulate/Modify/Deform/Twist,Blender command equivalent,Blender Simple Deform modifier
+Simulate/Modify/Deform/Wave,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/by Cage,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/by Curve,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/by Lattice,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/by Spine,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/by Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/by Volume,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Rigid Body/Add Compound Shape...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Rigid Body/Edit Rigid Body...,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Modify/Rigid Body/Edit Simulation Properties...,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Modify/Rigid Body/Remove Rigid Body,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Modify/Rigid Body/Set Initial State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Rigid Body/Use Animation as Initial State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Shader,Blender command equivalent,Active Blender material options
+Simulate/Modify/Soft Body/Apply Force,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Soft Body/Blender Options/Physics Options...,Blender command equivalent,Live Blender physics settings
+Simulate/Modify/Soft Body/Disconnect Obstacle/Force/Emitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Soft Body/Set Obstacle,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh

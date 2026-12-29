@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Installation, Distribution &amp; Licensing — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Getting Started &rsaquo; <strong>Installation, Distribution &amp; Licensing</strong></span>
+    <a href="../index.html#installation" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Installation, Distribution &amp; Licensing</h1>
+  <p>OpenXSI is designed to be distributed cleanly to any Softimage artist on Windows with <strong>Blender 5.3</strong> installed.</p>
+<h2>Operating Modes</h2>
+<table>
+  <tr><th>Mode</th><th>Required Software</th><th>Capabilities</th></tr>
+  <tr>
+    <td><strong>Standalone OpenXSI</strong> <span class="badge standalone">No XSI / Redshift Needed</span></td>
+    <td>Blender 5.3.0+ (free &amp; open source)</td>
+    <td>Full Softimage UI, 13 root menus, Project Manager, Material Manager, Redshift-style Cycles GPU shaders &amp; PPGs, Render Region (<code>Q</code>), Render Passes, Animation/Rigging/IK, Texture Editor, Animation Mixer, Shape Manager, Construction History, ICE/Geometry Nodes, FBX/OBJ/Alembic/USD/glTF I/O.</td>
+  </tr>
+  <tr>
+    <td><strong>Softimage Bridge Mode</strong> <span class="badge bridge">Optional Softimage 2015 SP2</span></td>
+    <td>Blender 5.3.0+ &amp; local Softimage 2015 SP2 (<code>XSIBatch.exe</code>)</td>
+    <td>Everything in Standalone Mode, <strong>plus</strong> direct <code>File &gt; Open / Import .scn</code> conversion of native Softimage scenes (geometry, cameras, rotoscopes, lights, animation, skeletons, Redshift/Softimage shaders, Image Clips, <code>.pic</code> textures, and Render Passes with partition overrides).</td>
+  </tr>
+</table>
+<h2>Launching OpenXSI</h2>
+<p>Launch OpenXSI through its isolated startup script (<code>bootstrap.py</code>). OpenXSI runs with <code>--factory-startup</code> and never overwrites your regular Blender user preferences, so your stock Blender installation stays untouched.</p>
+<div class="callout note">
+  <div class="callout-title">GPU Acceleration</div>
+  On startup and scene load, OpenXSI automatically enables Cycles GPU rendering (OptiX on NVIDIA RTX/GTX GPUs, CUDA/HIP/OneAPI fallback) across all available cards for both Render Preview and in-viewport <code>Q</code> Render Region.
+</div>
+  <div class="pager"><a href="welcome.html">&larr; Welcome to OpenXSI</a><a href="project-manager.html">Project Manager &amp; Folder Structure &rarr;</a></div>
+</body>
+</html>

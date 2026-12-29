@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redshift Utility &amp; Texture Shaders — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Materials, Shaders &amp; Redshift &rsaquo; <strong>Redshift Utility &amp; Texture Shaders</strong></span>
+    <a href="../index.html#redshift-utilities" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Redshift Utility &amp; Texture Shaders</h1>
+  <p>Redshift 3.0.67 utility and texture nodes available in the Render Tree and automatically translated during <code>.scn</code> import:</p>
+<table>
+  <tr><th>Redshift 3.0.67 Node</th><th>Cycles Equivalent</th><th>Key Behavior</th></tr>
+  <tr><td><code>Redshift_BumpMap</code></td><td><code>ShaderNodeBump</code> / <code>ShaderNodeNormalMap</code></td><td>Supports all 3 official <code>Input Map Type</code> modes: <code>0 = Height Field</code>, <code>1 = Object-Space Normal</code>, <code>2 = Tangent-Space Normal</code> (replaces deprecated <code>Normal Map</code>).</td></tr>
+  <tr><td><code>Redshift_DisplacementMap</code></td><td><code>ShaderNodeDisplacement</code></td><td>Supports Scale, New Range Min/Max, and Mid-Level; pairs with <a href="redshift-mesh.html">Redshift Mesh Parameters</a> for tessellation.</td></tr>
+  <tr><td><code>Redshift_AmbientOcclusion</code></td><td><code>ShaderNodeAmbientOcclusion</code></td><td>Contact darkening and wear masks.</td></tr>
+  <tr><td><code>Redshift_RoundCorners</code></td><td><code>ShaderNodeBevel</code></td><td>Render-time rounded edge normals.</td></tr>
+  <tr><td><code>Redshift_Fresnel</code></td><td><code>ShaderNodeFresnel</code></td><td>IOR-driven view-angle falloff.</td></tr>
+  <tr><td><code>Redshift_RaySwitch</code></td><td><code>ShaderNodeLightPath</code></td><td>Separate shading for Camera, Reflection, GI, and Transmission rays.</td></tr>
+  <tr><td><code>Redshift_Wireframe</code></td><td><code>ShaderNodeWireframe</code></td><td>Polygon edge overlay shading.</td></tr>
+  <tr><td><code>Redshift_AttributeColor</code> / <code>sib_attribute_color</code></td><td><code>ShaderNodeAttribute</code></td><td>Reads per-vertex/per-particle attributes (e.g. <code>Init_Color</code>, <code>Color</code>).</td></tr>
+  <tr><td><code>Redshift_ColorCorrection</code> / <code>ColorLayer</code></td><td><code>ShaderNodeHueSaturation</code> / <code>ShaderNodeMix</code></td><td>HSV adjustments and multi-layer color blending.</td></tr>
+  <tr><td><code>Redshift_Noise</code> / <code>Ramp</code> / <code>TextureSampler</code></td><td><code>TexNoise</code> / <code>ValToRGB</code> / <code>TexImage</code></td><td>Procedural patterns, ramps, and explicit UV textures.</td></tr>
+</table>
+  <div class="pager"><a href="redshift-materials.html">&larr; Redshift 3.0.67 Material Shaders</a><a href="redshift-deprecated.html">Deprecated Redshift Shaders &amp; Migration &rarr;</a></div>
+</body>
+</html>

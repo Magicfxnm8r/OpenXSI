@@ -1,0 +1,186 @@
+{
+  "commands": [
+    {
+      "scripting_name": "ApplyTopoOp", 
+      "name": "Boolean Difference", 
+      "arguments": [
+        {
+          "default": "BooleanDifference", 
+          "name": "PresetObj"
+        }, 
+        {
+          "default": "", 
+          "name": "ConnectionSet"
+        }, 
+        {
+          "default": "3", 
+          "name": "ConnectType"
+        }, 
+        {
+          "default": ":siPersistentOperation:siOperationMode", 
+          "name": "ImmediateMode"
+        }, 
+        {
+          "default": "None", 
+          "name": "OutputObjs"
+        }
+      ]
+    }, 
+    {
+      "scripting_name": "ApplyTopoOp", 
+      "name": "Boolean Union", 
+      "arguments": [
+        {
+          "default": "BooleanUnion", 
+          "name": "PresetObj"
+        }, 
+        {
+          "default": "", 
+          "name": "ConnectionSet"
+        }, 
+        {
+          "default": "3", 
+          "name": "ConnectType"
+        }, 
+        {
+          "default": ":siPersistentOperation:siOperationMode", 
+          "name": "ImmediateMode"
+        }, 
+        {
+          "default": "None", 
+          "name": "OutputObjs"
+        }
+      ]
+    }, 
+    {
+      "scripting_name": "ApplyTopoOp", 
+      "name": "Boolean Intersection", 
+      "arguments": [
+        {
+          "default": "BooleanIntersection", 
+          "name": "PresetObj"
+        }, 
+        {
+          "default": "", 
+          "name": "ConnectionSet"
+        }, 
+        {
+          "default": "3", 
+          "name": "ConnectType"
+        }, 
+        {
+          "default": ":siPersistentOperation:siOperationMode", 
+          "name": "ImmediateMode"
+        }, 
+        {
+          "default": "None", 
+          "name": "OutputObjs"
+        }
+      ]
+    }, 
+    {
+      "scripting_name": "ApplyGenOp", 
+      "name": "Bool Gen Difference", 
+      "arguments": [
+        {
+          "default": "BooleanGenDifference", 
+          "name": "PresetObj"
+        }, 
+        {
+          "default": "", 
+          "name": "Target"
+        }, 
+        {
+          "default": "", 
+          "name": "ConnectionSet"
+        }, 
+        {
+          "default": "3", 
+          "name": "ConnectType"
+        }, 
+        {
+          "default": ":siPersistentOperation:siOperationMode", 
+          "name": "ImmediateMode"
+        }, 
+        {
+          "default": ":siKeepGenOpInputs:siGeneratorInputsDisposalMode", 
+          "name": "GenOpInputsDisposal"
+        }, 
+        {
+          "default": "None", 
+          "name": "OutputObjs"
+        }
+      ]
+    }, 
+    {
+      "scripting_name": "ApplyGenOp", 
+      "name": "Bool Gen Union", 
+      "arguments": [
+        {
+          "default": "BooleanGenUnion", 
+          "name": "PresetObj"
+        }, 
+        {
+          "default": "", 
+          "name": "Target"
+        }, 
+        {
+          "default": "", 
+          "name": "ConnectionSet"
+        }, 
+        {
+          "default": "3", 
+          "name": "ConnectType"
+        }, 
+        {
+          "default": ":siPersistentOperation:siOperationMode", 
+          "name": "ImmediateMode"
+        }, 
+        {
+          "default": ":siKeepGenOpInputs:siGeneratorInputsDisposalMode", 
+          "name": "GenOpInputsDisposal"
+        }, 
+        {
+          "default": "None", 
+          "name": "OutputObjs"
+        }
+      ]
+    }, 
+    {
+      "scripting_name": "ApplyGenOp", 
+      "name": "Bool Gen Intersection", 
+      "arguments": [
+        {
+          "default": "BooleanGenIntersection", 
+          "name": "PresetObj"
+        }, 
+        {
+          "default": "", 
+          "name": "Target"
+        }, 
+        {
+          "default": "", 
+          "name": "ConnectionSet"
+        }, 
+        {
+          "default": "3", 
+          "name": "ConnectType"
+        }, 
+        {
+          "default": ":siPersistentOperation:siOperationMode", 
+          "name": "ImmediateMode"
+        }, 
+        {
+          "default": ":siKeepGenOpInputs:siGeneratorInputsDisposalMode", 
+          "name": "GenOpInputsDisposal"
+        }, 
+        {
+          "default": "None", 
+          "name": "OutputObjs"
+        }
+      ]
+    }
+  ], 
+  "version": "13.2.163.0", 
+  "passed": true
+}

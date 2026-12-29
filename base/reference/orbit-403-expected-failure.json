@@ -1,0 +1,8 @@
+{
+  "passed": false,
+  "checks": [
+    "Fixture uses actual camera viewport"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Steve\\Documents\\Codex\\2026-10-30\\referenced-chatgpt-conversation-this-is-an\\work\\orbit404\\test_camera_orbit.py\", line 31, in tick\n    if step<len(queue):queue[step]();step+=1;return .7\n                       ~~~~~~~~~~~^^\n  File \"C:\\Users\\Steve\\Documents\\Codex\\2026-10-30\\referenced-chatgpt-conversation-this-is-an\\work\\orbit404\\test_camera_orbit.py\", line 21, in verify\n    check(changed(data['before'],data['camera'].matrix_world),'O drag orbits camera while lattice is in Point mode');check(bpy.context.mode=='EDIT_LATTICE','Orbit preserves lattice Point mode');check(not bpy.context.scene.tool_settings.use_proportional_edit,'O does not toggle lattice proportional editing');data['cancel_before']=data['camera'].matrix_world.copy()\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Steve\\Documents\\Codex\\2026-10-30\\referenced-chatgpt-conversation-this-is-an\\work\\orbit404\\test_camera_orbit.py\", line 6, in check\n    def check(ok,label):assert ok,label;checks.append(label)\n                               ^^\nAssertionError: O drag orbits camera while lattice is in Point mode\n",
+  "proportional_edit": true
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Render Options, Cycles GPU &amp; Color Management — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Lighting, Rendering &amp; Passes &rsaquo; <strong>Render Options, Cycles GPU &amp; Color Management</strong></span>
+    <a href="../index.html#redshift-options" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Render Options, Cycles GPU &amp; Color Management</h1>
+  <p>Open <code>Render &gt; Render &gt; Render Options...</code> (or <code>Scene Options...</code>) for the Softimage-styled Render Options PPG.</p>
+<ul>
+  <li><strong>Cycles GPU</strong>: Automatically selects OptiX/CUDA across all installed GPUs.</li>
+  <li><strong>Sampling &amp; Denoising</strong>: Unified Min/Max samples, adaptive threshold, OpenImageDenoise (<code>RGB_ALBEDO_NORMAL</code>), and direct/indirect clamping tuned to match Redshift 3.0.67 defaults (Direct Clamp 16, Indirect Clamp 10).</li>
+  <li><strong>Color Management</strong>: View Transform, Exposure, and Gamma controls (set Gamma to <code>1.0</code> for 1:1 linear/sRGB parity with Softimage Redshift renders when compositing over sRGB rotoscope plates).</li>
+</ul>
+  <div class="pager"><a href="redshift-mesh.html">&larr; Redshift Mesh Parameters (Tessellation &amp; Displacement)</a><a href="playback-timeline.html">Timeline, Playback &amp; Keying (KP/L) &rarr;</a></div>
+</body>
+</html>

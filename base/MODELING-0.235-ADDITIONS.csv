@@ -1,0 +1,5 @@
+﻿Menu path,Implementation,Comparison note
+Model/Create/Poly. Mesh/Blend,ADVANCED,"Bridge two mesh objects, each with one closed boundary loop and matching vertex counts (up to 512), within the chosen maximum gap. Sources retained; no native attribute transfer or history."
+Model/Create/Poly. Mesh/Four-Sided,ADVANCED,"Create a sampled polygon Coons patch from four connected open curves. Active curve is the first boundary; remaining boundaries are matched by endpoints. Sources retained. Surface route also outputs a mesh, without native NURBS history."
+Model/Create/Poly. Mesh/Polygonizer,ADVANCED,"Voxel-remesh selected closed manifold meshes into a new polygon object. Distance is voxel size; no point-cloud/null/curve isofields, animation cache or native field controls."
+Model/Create/Surf. Mesh/Four-Sided,ADVANCED,"Create a sampled polygon Coons patch from four connected open curves. Active curve is the first boundary; remaining boundaries are matched by endpoints. Sources retained. Surface route also outputs a mesh, without native NURBS history."

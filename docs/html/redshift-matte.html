@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redshift Matte Properties &amp; Shadow Catcher — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Lighting, Rendering &amp; Passes &rsaquo; <strong>Redshift Matte Properties &amp; Shadow Catcher</strong></span>
+    <a href="../index.html#redshift-matte" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Redshift Matte Properties &amp; Shadow Catcher</h1>
+  <p>In Redshift 3.0.67, object-level <strong>Redshift Matte Parameters</strong> replace the deprecated <code>Matte Shadow Catcher</code> shader. Double-click <code>Redshift_MatteParameters</code> in XSI Explorer to edit.</p>
+<h2>Key Parameters</h2>
+<table>
+  <tr><th>Parameter</th><th>Behavior in Cycles / OpenXSI</th></tr>
+  <tr><td><code>Matte Enable</code></td><td>Marks the object as a matte surface for live compositing over the camera rotoscope / background plate.</td></tr>
+  <tr><td><code>Shadow Enable</code></td><td>Enables Cycles Shadow Catcher on the object so raytraced shadows composite cleanly via multiply over the background plate.</td></tr>
+  <tr><td><code>Shadow Transparency / Opacity</code></td><td>Controls shadow density (<code>0</code> = opaque shadow, <code>1</code> = fully transparent).</td></tr>
+  <tr><td><code>Reflection Scale</code> &amp; <code>Diffuse Scale</code></td><td>Controls how strongly reflected/bounced light from foreground objects composites onto the matte catcher without obscuring shadows.</td></tr>
+</table>
+  <div class="pager"><a href="redshift-lights.html">&larr; Redshift &amp; Softimage Lights</a><a href="redshift-mesh.html">Redshift Mesh Parameters (Tessellation &amp; Displacement) &rarr;</a></div>
+</body>
+</html>

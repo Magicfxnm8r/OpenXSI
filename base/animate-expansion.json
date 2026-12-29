@@ -1,0 +1,336 @@
+[
+  {
+    "version": 336,
+    "path": "Animate/Create/Parameter/New Custom Parameter Set",
+    "action": "SET_NEW",
+    "note": "Scene-local numeric property group on the active object; no scripted property layout."
+  },
+  {
+    "version": 337,
+    "path": "Animate/Create/Parameter/Edit Custom Parameter Sets...",
+    "action": "SET_EDIT",
+    "note": "Edit numeric properties in recorded object groups in a focused dialog."
+  },
+  {
+    "version": 338,
+    "path": "Animate/Create/Parameter/New Proxy Parameter",
+    "action": "PROXY_NEW",
+    "note": "Record an object-ID/property reference and expose the real parameter in the set editor; no cloned animation channel."
+  },
+  {
+    "version": 339,
+    "path": "Animate/Create/Parameter/Remove Proxy Parameter",
+    "action": "PROXY_REMOVE",
+    "note": "Remove a recorded proxy reference without changing the real parameter."
+  },
+  {
+    "version": 340,
+    "path": "Animate/Create/Parameter/Set Expression...",
+    "action": "EXPR_NEW",
+    "note": "One-input affine Blender driver (scale \u00d7 source + offset), not arbitrary Softimage expression syntax."
+  },
+  {
+    "version": 341,
+    "path": "Animate/Create/Parameter/Edit Expression...",
+    "action": "EXPR_EDIT",
+    "note": "Edit an existing OpenXSI affine driver; other drivers are protected."
+  },
+  {
+    "version": 342,
+    "path": "Animate/Create/Parameter/Randomize Marked Parameters/10% Relative",
+    "action": "RANDOM",
+    "note": "Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.",
+    "amount": 0.1,
+    "relative": true
+  },
+  {
+    "version": 343,
+    "path": "Animate/Create/Parameter/Randomize Marked Parameters/25% Relative",
+    "action": "RANDOM",
+    "note": "Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.",
+    "amount": 0.25,
+    "relative": true
+  },
+  {
+    "version": 344,
+    "path": "Animate/Create/Parameter/Randomize Marked Parameters/50% Relative",
+    "action": "RANDOM",
+    "note": "Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.",
+    "amount": 0.5,
+    "relative": true
+  },
+  {
+    "version": 345,
+    "path": "Animate/Create/Parameter/Randomize Marked Parameters/75% Absolute",
+    "action": "RANDOM",
+    "note": "Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.",
+    "amount": 0.75,
+    "relative": false
+  },
+  {
+    "version": 346,
+    "path": "Animate/Create/Parameter/Randomize Marked Parameters/100% Absolute",
+    "action": "RANDOM",
+    "note": "Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.",
+    "amount": 1,
+    "relative": false
+  },
+  {
+    "version": 347,
+    "path": "Animate/Create/Parameter/Sample/Bracket Parameter Values...",
+    "action": "BRACKET",
+    "note": "Sample the active object numeric parameter at integer frames and report min/max; no UI slider bracketing override."
+  },
+  {
+    "version": 348,
+    "path": "Animate/Actions/Store/Marked Parameters - Current Values",
+    "action": "STORE",
+    "note": "Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.",
+    "scope": "MARKED",
+    "mode": "CURRENT"
+  },
+  {
+    "version": 349,
+    "path": "Animate/Actions/Store/Keyable Parameters - Current Values",
+    "action": "STORE",
+    "note": "Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.",
+    "scope": "KEYABLE",
+    "mode": "CURRENT"
+  },
+  {
+    "version": 350,
+    "path": "Animate/Actions/Store/Marked Parameters - Fcurves",
+    "action": "STORE",
+    "note": "Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.",
+    "scope": "MARKED",
+    "mode": "CURVES"
+  },
+  {
+    "version": 351,
+    "path": "Animate/Actions/Store/Animated Parameters - Fcurves",
+    "action": "STORE",
+    "note": "Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.",
+    "scope": "ANIMATED",
+    "mode": "CURVES"
+  },
+  {
+    "version": 352,
+    "path": "Animate/Actions/Store/Keyable Parameters - Fcurves",
+    "action": "STORE",
+    "note": "Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.",
+    "scope": "KEYABLE",
+    "mode": "CURVES"
+  },
+  {
+    "version": 353,
+    "path": "Animate/Actions/Store/Marked Parameters - Animation or Current Values",
+    "action": "STORE",
+    "note": "Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.",
+    "scope": "MARKED",
+    "mode": "MIXED"
+  },
+  {
+    "version": 354,
+    "path": "Animate/Actions/Store/Keyable Parameters - Animation or Current Values",
+    "action": "STORE",
+    "note": "Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.",
+    "scope": "KEYABLE",
+    "mode": "MIXED"
+  },
+  {
+    "version": 355,
+    "path": "Animate/Actions/Store/Local Transformations - Animation or Current Values",
+    "action": "STORE",
+    "note": "Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.",
+    "scope": "LOCAL",
+    "mode": "MIXED"
+  },
+  {
+    "version": 356,
+    "path": "Animate/Actions/Templates/Create Empty Cnx Template",
+    "action": "TEMPLATE",
+    "note": "Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.",
+    "kind": "CNX_EMPTY"
+  },
+  {
+    "version": 357,
+    "path": "Animate/Actions/Templates/Create Empty Value Template",
+    "action": "TEMPLATE",
+    "note": "Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.",
+    "kind": "VALUE_EMPTY"
+  },
+  {
+    "version": 358,
+    "path": "Animate/Actions/Templates/Create Connection Template",
+    "action": "TEMPLATE",
+    "note": "Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.",
+    "kind": "CNX"
+  },
+  {
+    "version": 359,
+    "path": "Animate/Actions/Templates/Create Value Template",
+    "action": "TEMPLATE",
+    "note": "Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.",
+    "kind": "VALUE"
+  },
+  {
+    "version": 360,
+    "path": "Animate/Create/Path/Set Trajectory",
+    "action": "TRAJECTORY",
+    "note": "Add a fixed-position Follow Path constraint without tangent orientation; animate Offset Factor."
+  },
+  {
+    "version": 361,
+    "path": "Animate/Create/Path/Save Key on Path",
+    "action": "PATH_KEY",
+    "note": "Key current Follow Path Offset Factor at the current frame."
+  },
+  {
+    "version": 362,
+    "path": "Animate/Create/Path/Save Locked Key on Path",
+    "action": "PATH_LOCKED",
+    "note": "Key Follow Path Offset Factor with constant interpolation; native velocity-lock semantics differ."
+  },
+  {
+    "version": 363,
+    "path": "Animate/Create/Path/Convert Position Fcurves to Path",
+    "action": "PATH_CONVERT",
+    "note": "Sample evaluated world translation into a static POLY path; animation is retained."
+  },
+  {
+    "version": 364,
+    "path": "Animate/Create/Path/Path Retime",
+    "action": "PATH_RETIME",
+    "note": "Scale and offset existing active-slot Follow Path Offset Factor key times, including handles."
+  },
+  {
+    "version": 365,
+    "path": "Animate/Create/Skeleton/Create Chain from Curve",
+    "action": "CHAIN_CURVE",
+    "note": "Sample an open 3D curve into a connected rest-bone chain; no native IK solver/effector."
+  },
+  {
+    "version": 366,
+    "path": "Animate/Create/Skeleton/Store Skeleton Pose",
+    "action": "POSE_STORE",
+    "note": "Store named local bone basis matrices in the armature; no mixer action source."
+  },
+  {
+    "version": 367,
+    "path": "Animate/Create/Skeleton/Apply Skeleton Pose",
+    "action": "POSE_APPLY",
+    "note": "Restore a named stored pose after checking bone names and matrices."
+  },
+  {
+    "version": 368,
+    "path": "Animate/Create/Skeleton/Set Neutral Pose",
+    "action": "NEUTRAL_SET",
+    "note": "Object-level neutral helper parent preserving world transform; not per-bone native neutral layers. Requires unanimated/unconstrained object."
+  },
+  {
+    "version": 369,
+    "path": "Animate/Create/Skeleton/Remove Neutral Pose",
+    "action": "NEUTRAL_REMOVE",
+    "note": "Remove the owned neutral helper and restore the previous parent while preserving world transform."
+  },
+  {
+    "version": 370,
+    "path": "Animate/Create/Skeleton/Set Minimum Rotation Limit",
+    "action": "LIMIT_MIN",
+    "note": "Set selected pose-bone local Euler minimum on a chosen axis using Blender Limit Rotation."
+  },
+  {
+    "version": 371,
+    "path": "Animate/Create/Skeleton/Set Maximum Rotation Limit",
+    "action": "LIMIT_MAX",
+    "note": "Set selected pose-bone local Euler maximum on a chosen axis using Blender Limit Rotation."
+  },
+  {
+    "version": 372,
+    "path": "Animate/Create/Skeleton/Duplicate Symmetry",
+    "action": "SYMMETRY",
+    "note": "Duplicate armature and data reflected across world X=0; no live symmetry constraint or bone name remapping."
+  },
+  {
+    "version": 373,
+    "path": "Animate/Create/Skeleton/Inspect Chain Properties...",
+    "action": "CHAIN_REPORT",
+    "note": "Report rest length, parent/connected state and pose-bone limit constraints."
+  },
+  {
+    "version": 374,
+    "path": "Animate/Create/Skeleton/Create Control Splines",
+    "action": "CONTROL_SPLINES",
+    "note": "Create static world-space rest-bone line splines; not a driven control rig."
+  },
+  {
+    "version": 375,
+    "path": "Animate/Deform/Envelope/Smooth Envelope Weights",
+    "action": "WEIGHT_SMOOTH",
+    "note": "Average unlocked vertex-group weights over mesh-edge neighbors, with strength and iterations; no native envelope operator."
+  },
+  {
+    "version": 376,
+    "path": "Animate/Deform/Envelope/Edit Weights...",
+    "action": "WEIGHT_EDIT",
+    "note": "Assign an explicit group weight to selected vertices on the active original mesh in Object mode."
+  },
+  {
+    "version": 377,
+    "path": "Animate/Deform/Envelope/Assign to No Deformer",
+    "action": "WEIGHT_CLEAR",
+    "note": "Remove selected-vertex memberships from unlocked groups; locked groups are preserved."
+  },
+  {
+    "version": 378,
+    "path": "Animate/Deform/Envelope/Select Deformer from Envelope",
+    "action": "DEFORMER_SELECT",
+    "note": "Select in-view armatures referenced by the active mesh armature modifiers."
+  },
+  {
+    "version": 379,
+    "path": "Animate/Deform/Envelope/Create Bounding Volume/Box",
+    "action": "BOUND_BOX",
+    "note": "Create a wireframe evaluated-world-bounds helper; it is not associated with an envelope automatically."
+  },
+  {
+    "version": 380,
+    "path": "Animate/Deform/Envelope/Create Bounding Volume/Sphere",
+    "action": "BOUND_SPHERE",
+    "note": "Create a wireframe evaluated-world-bounds helper; it is not associated with an envelope automatically."
+  },
+  {
+    "version": 381,
+    "path": "Animate/Deform/Shape/Modulate Shape Key with Weight Map",
+    "action": "SHAPE_MASK",
+    "note": "Assign an existing vertex group as the active relative shape key mask; topology unchanged."
+  },
+  {
+    "version": 382,
+    "path": "Animate/Tools/Plot/Marked Parameters",
+    "action": "PLOT",
+    "note": "Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation.",
+    "scope": "MARKED"
+  },
+  {
+    "version": 383,
+    "path": "Animate/Tools/Plot/Keyable Parameters",
+    "action": "PLOT",
+    "note": "Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation.",
+    "scope": "KEYABLE"
+  },
+  {
+    "version": 384,
+    "path": "Animate/Tools/Plot/Shape",
+    "action": "PLOT",
+    "note": "Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation.",
+    "scope": "SHAPE"
+  },
+  {
+    "version": 385,
+    "path": "Animate/Tools/Plot/Curve",
+    "action": "PLOT",
+    "note": "Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation.",
+    "scope": "CURVE"
+  }
+]

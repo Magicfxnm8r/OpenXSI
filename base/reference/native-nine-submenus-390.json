@@ -1,0 +1,636 @@
+{
+  "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\bin\\toolbarobj.dll",
+  "source_sha256": "c99ba34deb1b8f3136b728e17fea255c25e9a59429e3255d7d4ede3ec408a2b6",
+  "resource_type": 4,
+  "resource_id": 204,
+  "resource_sha256": "8f08fceb5fe254443b1a2fe7ffab9509b00f47e1952c0817b3107745ba4f4e11",
+  "source_scope": "Installed compiled Model toolbar MENU template; not a live plugin-expanded menu capture",
+  "submenus": {
+    "Model/Get/Primitive/Point Cloud": {
+      "label": "Point Cloud",
+      "native_label": "Poin&t Cloud",
+      "flags": 16,
+      "id": null,
+      "children": [
+        {
+          "label": "Cone",
+          "native_label": "&Cone",
+          "flags": 0,
+          "id": 41531
+        },
+        {
+          "label": "Cube",
+          "native_label": "C&ube",
+          "flags": 0,
+          "id": 41532
+        },
+        {
+          "label": "Cylinder",
+          "native_label": "C&ylinder",
+          "flags": 0,
+          "id": 41533
+        },
+        {
+          "label": "Disc",
+          "native_label": "&Disc",
+          "flags": 0,
+          "id": 41534
+        },
+        {
+          "label": "Grid",
+          "native_label": "&Grid",
+          "flags": 0,
+          "id": 41535
+        },
+        {
+          "label": "Sphere",
+          "native_label": "&Sphere",
+          "flags": 0,
+          "id": 41536
+        },
+        {
+          "label": "Torus",
+          "native_label": "&Torus",
+          "flags": 0,
+          "id": 41537
+        },
+        {
+          "label": "",
+          "native_label": "",
+          "flags": 0,
+          "id": 0
+        },
+        {
+          "label": "Empty",
+          "native_label": "Empty",
+          "flags": 128,
+          "id": 41546
+        }
+      ]
+    },
+    "Model/Get/Primitive/Implicit": {
+      "label": "Implicit",
+      "native_label": "&Implicit",
+      "flags": 16,
+      "id": null,
+      "children": [
+        {
+          "label": "Arc",
+          "native_label": "&Arc",
+          "flags": 0,
+          "id": 33020
+        },
+        {
+          "label": "Circle",
+          "native_label": "C&ircle",
+          "flags": 0,
+          "id": 33019
+        },
+        {
+          "label": "Spiral",
+          "native_label": "S&piral",
+          "flags": 0,
+          "id": 33021
+        },
+        {
+          "label": "Square",
+          "native_label": "S&quare",
+          "flags": 0,
+          "id": 33026
+        },
+        {
+          "label": "",
+          "native_label": "",
+          "flags": 0,
+          "id": 0
+        },
+        {
+          "label": "Bone",
+          "native_label": "&Bone",
+          "flags": 0,
+          "id": 33024
+        },
+        {
+          "label": "Cone",
+          "native_label": "&Cone",
+          "flags": 0,
+          "id": 33023
+        },
+        {
+          "label": "Cube",
+          "native_label": "C&ube",
+          "flags": 0,
+          "id": 33018
+        },
+        {
+          "label": "Cylinder",
+          "native_label": "C&ylinder",
+          "flags": 0,
+          "id": 33025
+        },
+        {
+          "label": "Disc",
+          "native_label": "&Disc",
+          "flags": 0,
+          "id": 40190
+        },
+        {
+          "label": "Grid",
+          "native_label": "&Grid",
+          "flags": 0,
+          "id": 33017
+        },
+        {
+          "label": "Sphere",
+          "native_label": "&Sphere",
+          "flags": 0,
+          "id": 33015
+        },
+        {
+          "label": "Torus",
+          "native_label": "&Torus",
+          "flags": 128,
+          "id": 33016
+        }
+      ]
+    },
+    "Model/Get/Primitive/Control Object": {
+      "label": "Control Object",
+      "native_label": "C&ontrol Object",
+      "flags": 16,
+      "id": null,
+      "children": [
+        {
+          "label": "Wave",
+          "native_label": "&Wave",
+          "flags": 0,
+          "id": 40034
+        },
+        {
+          "label": "Volume Deform",
+          "native_label": "V&olume Deform",
+          "flags": 0,
+          "id": 41090
+        },
+        {
+          "label": "",
+          "native_label": "",
+          "flags": 0,
+          "id": 0
+        },
+        {
+          "label": "Attractor",
+          "native_label": "&Attractor",
+          "flags": 0,
+          "id": 40908
+        },
+        {
+          "label": "Drag",
+          "native_label": "&Drag",
+          "flags": 0,
+          "id": 41155
+        },
+        {
+          "label": "Eddy",
+          "native_label": "&Eddy",
+          "flags": 0,
+          "id": 41117
+        },
+        {
+          "label": "Fan",
+          "native_label": "&Fan",
+          "flags": 0,
+          "id": 41118
+        },
+        {
+          "label": "Gravity",
+          "native_label": "&Gravity",
+          "flags": 0,
+          "id": 40906
+        },
+        {
+          "label": "Toric",
+          "native_label": "T&oric",
+          "flags": 0,
+          "id": 41332
+        },
+        {
+          "label": "Turbulence",
+          "native_label": "&Turbulence",
+          "flags": 0,
+          "id": 41156
+        },
+        {
+          "label": "Vortex",
+          "native_label": "&Vortex",
+          "flags": 0,
+          "id": 40909
+        },
+        {
+          "label": "Wind",
+          "native_label": "Wi&nd",
+          "flags": 128,
+          "id": 40907
+        }
+      ]
+    },
+    "Property/Texture Projection": {
+      "label": "Texture Projection",
+      "native_label": "&Texture Projection",
+      "flags": 16,
+      "id": null,
+      "children": [
+        {
+          "label": "Create New Projection...",
+          "native_label": "Create &New Projection...",
+          "flags": 0,
+          "id": 40561
+        },
+        {
+          "label": "UV",
+          "native_label": "&UV",
+          "flags": 0,
+          "id": 40970
+        },
+        {
+          "label": "Planar XY",
+          "native_label": "Planar &XY",
+          "flags": 0,
+          "id": 40971
+        },
+        {
+          "label": "Planar YZ",
+          "native_label": "Planar &YZ",
+          "flags": 0,
+          "id": 40972
+        },
+        {
+          "label": "Planar XZ",
+          "native_label": "Planar X&Z",
+          "flags": 0,
+          "id": 40973
+        },
+        {
+          "label": "Cylindrical",
+          "native_label": "&Cylindrical",
+          "flags": 0,
+          "id": 40974
+        },
+        {
+          "label": "Spherical",
+          "native_label": "Sp&herical",
+          "flags": 0,
+          "id": 40975
+        },
+        {
+          "label": "Spatial",
+          "native_label": "&Spatial",
+          "flags": 0,
+          "id": 40977
+        },
+        {
+          "label": "Cubic",
+          "native_label": "Cu&bic",
+          "flags": 0,
+          "id": 41300
+        },
+        {
+          "label": "Camera Projection",
+          "native_label": "C&amera Projection",
+          "flags": 0,
+          "id": 40976
+        },
+        {
+          "label": "Unique UVs (polymesh)",
+          "native_label": "Uni&que UVs (polymesh)",
+          "flags": 0,
+          "id": 1900
+        },
+        {
+          "label": "Contour Stretch UVs",
+          "native_label": "C&ontour Stretch UVs",
+          "flags": 0,
+          "id": 1901
+        },
+        {
+          "label": "",
+          "native_label": "",
+          "flags": 0,
+          "id": 0
+        },
+        {
+          "label": "Connect to Projection",
+          "native_label": "C&onnect to Projection",
+          "flags": 0,
+          "id": 33177
+        },
+        {
+          "label": "Connect to Support",
+          "native_label": "Conn&ect to Support",
+          "flags": 0,
+          "id": 33176
+        },
+        {
+          "label": "Constrain Support to Bounding Box",
+          "native_label": "Constrain Support to &Bounding Box",
+          "flags": 128,
+          "id": 40203
+        }
+      ]
+    },
+    "Property/Texture Map": {
+      "label": "Texture Map",
+      "native_label": "T&exture Map",
+      "flags": 16,
+      "id": null,
+      "children": [
+        {
+          "label": "Texture Map",
+          "native_label": "&Texture Map",
+          "flags": 0,
+          "id": 41101
+        },
+        {
+          "label": "UV",
+          "native_label": "&UV",
+          "flags": 0,
+          "id": 41102
+        },
+        {
+          "label": "XY",
+          "native_label": "&XY",
+          "flags": 0,
+          "id": 41103
+        },
+        {
+          "label": "YZ",
+          "native_label": "&YZ",
+          "flags": 0,
+          "id": 41104
+        },
+        {
+          "label": "XZ",
+          "native_label": "X&Z",
+          "flags": 0,
+          "id": 41105
+        },
+        {
+          "label": "Cylindrical",
+          "native_label": "&Cylindrical",
+          "flags": 0,
+          "id": 41106
+        },
+        {
+          "label": "Spherical",
+          "native_label": "Sp&herical",
+          "flags": 0,
+          "id": 41107
+        },
+        {
+          "label": "Camera",
+          "native_label": "C&amera",
+          "flags": 0,
+          "id": 41108
+        },
+        {
+          "label": "Cubic",
+          "native_label": "Cu&bic",
+          "flags": 0,
+          "id": 41301
+        },
+        {
+          "label": "Spatial",
+          "native_label": "&Spatial",
+          "flags": 128,
+          "id": 41109
+        }
+      ]
+    },
+    "Property/User Data Map": {
+      "label": "User Data Map",
+      "native_label": "User Data Map",
+      "flags": 16,
+      "id": null,
+      "children": [
+        {
+          "label": "New Template",
+          "native_label": "New Template",
+          "flags": 0,
+          "id": 41177
+        },
+        {
+          "label": "New Template Parameter",
+          "native_label": "New Template Parameter",
+          "flags": 0,
+          "id": 41179
+        },
+        {
+          "label": "",
+          "native_label": "",
+          "flags": 0,
+          "id": 0
+        },
+        {
+          "label": "New Templated Data Map",
+          "native_label": "New Templated Data Map",
+          "flags": 0,
+          "id": 41180
+        },
+        {
+          "label": "",
+          "native_label": "",
+          "flags": 0,
+          "id": 0
+        },
+        {
+          "label": "Set User Data Value",
+          "native_label": "Set User Data Value",
+          "flags": 0,
+          "id": 41181
+        },
+        {
+          "label": "Edit User Data Value",
+          "native_label": "Edit User Data Value",
+          "flags": 128,
+          "id": 41182
+        }
+      ]
+    },
+    "Property/Map Paint Tools": {
+      "label": "Map Paint Tools",
+      "native_label": "Map Paint Tools",
+      "flags": 16,
+      "id": null,
+      "children": [
+        {
+          "label": "Paint Tool",
+          "native_label": "&Paint Tool",
+          "flags": 0,
+          "id": 40707
+        },
+        {
+          "label": "Paint Push Tool",
+          "native_label": "Paint P&ush Tool",
+          "flags": 0,
+          "id": 41038
+        },
+        {
+          "label": "Paint Vertex Color Tool",
+          "native_label": "Paint &Vertex Color Tool",
+          "flags": 0,
+          "id": 41070
+        },
+        {
+          "label": "Brush Properties...",
+          "native_label": "&Brush Properties...",
+          "flags": 128,
+          "id": 40506
+        }
+      ]
+    },
+    "Property/Store in Override": {
+      "label": "Store in Override",
+      "native_label": "&Store in Override",
+      "flags": 16,
+      "id": null,
+      "children": [
+        {
+          "label": "Materials",
+          "native_label": "&Materials",
+          "flags": 0,
+          "id": 40903
+        },
+        {
+          "label": "Visibility",
+          "native_label": "&Visibility",
+          "flags": 0,
+          "id": 40913
+        },
+        {
+          "label": "Geometry Approximation",
+          "native_label": "&Geometry Approximation",
+          "flags": 0,
+          "id": 40911
+        },
+        {
+          "label": "Selected Properties",
+          "native_label": "&Selected Properties",
+          "flags": 128,
+          "id": 40912
+        }
+      ]
+    }
+  },
+  "corrected_command": {
+    "path": "Model/Create/Curve/Extract from Surface",
+    "label": "Extract from Surface",
+    "native_label": "E&xtract from Surface",
+    "flags": 0,
+    "id": 32964
+  },
+  "corrected_parent_menu": {
+    "path": "Model/Create/Curve",
+    "label": "Curve",
+    "native_label": "Curve",
+    "flags": 16,
+    "id": null,
+    "children": [
+      {
+        "label": "Draw Cubic by CVs",
+        "native_label": "Draw Cubic by &CVs",
+        "flags": 0,
+        "id": 40567
+      },
+      {
+        "label": "Draw Cubic by Bezier-Knot Points",
+        "native_label": "Draw Cubic by &Bezier-Knot Points",
+        "flags": 0,
+        "id": 41343
+      },
+      {
+        "label": "Draw Cubic by Knot Points",
+        "native_label": "Draw Cubic by &Knot Points",
+        "flags": 0,
+        "id": 32840
+      },
+      {
+        "label": "Draw Linear",
+        "native_label": "Draw &Linear",
+        "flags": 0,
+        "id": 32839
+      },
+      {
+        "label": "Sketch",
+        "native_label": "&Sketch",
+        "flags": 0,
+        "id": 40542
+      },
+      {
+        "label": "",
+        "native_label": "",
+        "flags": 0,
+        "id": 0
+      },
+      {
+        "label": "Extract Segment",
+        "native_label": "Extract Segment",
+        "flags": 0,
+        "id": 40033
+      },
+      {
+        "label": "Extract from Edges",
+        "native_label": "&Extract from Edges",
+        "flags": 0,
+        "id": 41313
+      },
+      {
+        "label": "Extract from Surface",
+        "native_label": "E&xtract from Surface",
+        "flags": 0,
+        "id": 32964
+      },
+      {
+        "label": "Extract from Subcurves",
+        "native_label": "Extract from Subcur&ves",
+        "flags": 0,
+        "id": 41099
+      },
+      {
+        "label": "Fit on Curve",
+        "native_label": "Fi&t on Curve",
+        "flags": 0,
+        "id": 32836
+      },
+      {
+        "label": "",
+        "native_label": "",
+        "flags": 0,
+        "id": 0
+      },
+      {
+        "label": "Blend",
+        "native_label": "Blend",
+        "flags": 0,
+        "id": 40757
+      },
+      {
+        "label": "Fillet Intersection",
+        "native_label": "&Fillet Intersection",
+        "flags": 0,
+        "id": 40530
+      },
+      {
+        "label": "Intersect Surfaces",
+        "native_label": "I&ntersect Surfaces",
+        "flags": 0,
+        "id": 32914
+      },
+      {
+        "label": "Merge",
+        "native_label": "&Merge",
+        "flags": 128,
+        "id": 40528
+      }
+    ]
+  }
+}

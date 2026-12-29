@@ -1,0 +1,40 @@
+{
+  "native_version": "13.2.163.0",
+  "files": [
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\userdata_CreatingaTemplate.htm",
+      "sha256": "a91aeb45b81cd6d6b269c325c479f078b8114371524b6d2b71095835f00d4841"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\userdata_CreatingaDataMap.htm",
+      "sha256": "a0725bdef48d6209f5df93e2939452f90f1a853e22999ff353c5af73f41f297a"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\userdata_SettingandEditingMapValues.htm",
+      "sha256": "c5f852d1571feb839944aefe5a715d4aa07429474b17e54f8e4a9a80fa570859"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\CreateUserDataMap.html",
+      "sha256": "249e2f060a8e5718252bed4072aaf2af54eb0c48b1c0b668e54326a395227519"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\InspectUserData.html",
+      "sha256": "b59766c48b2d2bbf46690072da9962485fe580320433ea66fd5c952bd416060e"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\UserDataMap.html",
+      "sha256": "9088fc398025bab9657eff9e7763a04c1f060949730d3e51cd8f5c48063b21de"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\UserDataMap.ItemValue.html",
+      "sha256": "a346c9ed32b56ff4c57e1dae2c5a4d221cb8e0ae82458cd7739d0e72bbfa2624"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\CustomProperty.AddParameter3.html",
+      "sha256": "572a1a68d2ede2881e931149bfd8228045c691e589a64cfda409b1266c6f2ade"
+    }
+  ],
+  "observed": "Native API custom property, scalar fields, sparse cluster map and complete-record writes. Script reproduces the documented multi-edit rule; no native interactive dialog automation.",
+  "implementation": "OpenXSI JSON maps and typed object custom properties; point clusters use existing vertex groups; four scalar types",
+  "visual_status": "No fresh native PPG screenshot; unverified native visual match"
+}

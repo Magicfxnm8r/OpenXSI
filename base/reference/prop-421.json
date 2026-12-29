@@ -1,0 +1,17 @@
+{
+  "evidence": "User screenshot/report and installed native 2015 guide. No fresh native runtime comparison.",
+  "sources": [
+    {
+      "path": "C:\\Users\\Steve\\AppData\\Local\\Temp\\codex-clipboard-1a791a7e-0b74-47bc-884a-1661acb8a4c0.png",
+      "sha256": "a54aeb2de4646ad87002599251f0bdc943489bab6d60330e50d2d8ff34680de6"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\property6064.htm",
+      "sha256": "68b32f00d181c088d01a198c99e918320317dab57588adaf294a7a64e3cb5af3"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\sculpting_UsingProportionalModeling.htm",
+      "sha256": "bd7edf44f050335e3bcf78eb034e36d41489b2811cba5423769ab168b54b1660"
+    }
+  ]
+}

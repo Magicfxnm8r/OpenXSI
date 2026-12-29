@@ -1,0 +1,24 @@
+{
+  "native_version": "13.2.163.0",
+  "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\phenolib\\spdl\\sibase\\material-phong.spdl",
+  "sha256": "cba1266132f09229f432efe3db878d4f80026850095283720bbdf3349ce61fca",
+  "native_folders": {
+    "Illumination": [
+      "Diffuse",
+      "Specular"
+    ],
+    "Transparency / Reflection": [
+      "Transparency",
+      "Reflection"
+    ],
+    "Indirect Illumination": [
+      "Global Illumination / Caustics / Final Gathering",
+      "Translucency",
+      "Incandescence"
+    ]
+  },
+  "source_layout": "Default, lines 850\u2013920",
+  "fixture": "Fresh native default Phong scalar/flag parameters; COM colors are not serialized numerically and are not verified RGB fixtures.",
+  "user_reference": "user-material-reference-396.png",
+  "limits": "Native layout evidence and Blender-only behavior checks. No exact Phong render, RGB color-space, complete PPG, native GI/radiance, translucency, reflection or slider-ramp parity is certified."
+}

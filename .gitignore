@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.blend1
+*.lock
+*.bak
+profile/projects.json
+profile/config/converted-scenes/
+profile/config/bookmarks.txt
+profile/config/recent-files.txt
+profile/config/recents.toml
+profile/config/platform_support.txt
+profile/extensions/.cache/
+.DS_Store
+Thumbs.db

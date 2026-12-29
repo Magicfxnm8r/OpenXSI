@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redshift 3.0.67 Material Shaders — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Materials, Shaders &amp; Redshift &rsaquo; <strong>Redshift 3.0.67 Material Shaders</strong></span>
+    <a href="../index.html#redshift-materials" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Redshift 3.0.67 Material Shaders</h1>
+  <p>OpenXSI implements Redshift 3.0.67's current material shader suite translated cleanly onto Cycles GPU (available to all users, with or without a Redshift license).</p>
+<h2>Current Material Shaders</h2>
+<table>
+  <tr><th>Shader</th><th>Cycles Mapping</th><th>Notes</th></tr>
+  <tr><td><code>Redshift_StandardMaterial</code></td><td>Principled BSDF (GGX, Coat, Sheen, Thin Film, Transmission, SSS, Emission)</td><td>Recommended uber-shader for all new PBR assets.</td></tr>
+  <tr><td><code>Redshift_Material</code></td><td>Principled BSDF + 14 Official Presets</td><td>Includes all 14 Redshift 3.0.67 presets: <em>Glass, Tinted Glass, Water, Plastic, Aluminium, Copper, Gold, Iron, Lead, Platinum, Silver, Milky Coffee, Jade, Paper</em>.</td></tr>
+  <tr><td><code>Redshift_MaterialBlender</code></td><td>Mix Shader / Additive Add Shader</td><td>Layers Base + Coat/Layer materials driven by masks or procedural noise.</td></tr>
+  <tr><td><code>Redshift_CarPaint</code></td><td>Dual-lobe Principled + Layer Weight Edge Falloff + Metallic Flakes</td><td>Automotive metallic paint with clearcoat.</td></tr>
+  <tr><td><code>Redshift_Hair</code></td><td>Principled Hair BSDF</td><td>Physical melanin/roughness hair shading.</td></tr>
+  <tr><td><code>Redshift_Skin</code></td><td>Principled BSDF with multi-radius Random Walk SSS</td><td>Subsurface scattering tuned for skin.</td></tr>
+  <tr><td><code>Redshift_Incandescent</code></td><td>Emission Shader</td><td>Self-illuminated surfaces and mesh emitters.</td></tr>
+</table>
+<div class="callout note">
+  <div class="callout-title">Deprecated Material Shaders</div>
+  <code>Redshift_Architectural</code> and <code>Redshift_MatteShadowCatcher</code> are deprecated in Redshift 3.0.67. See <a href="redshift-deprecated.html">Deprecated Redshift Shaders &amp; Migration</a>.
+</div>
+  <div class="pager"><a href="render-tree.html">&larr; Render Tree Authoring</a><a href="redshift-utilities.html">Redshift Utility &amp; Texture Shaders &rarr;</a></div>
+</body>
+</html>

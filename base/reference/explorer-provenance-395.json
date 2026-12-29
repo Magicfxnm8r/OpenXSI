@@ -1,0 +1,15 @@
+{
+  "native_version": "13.2.163.0",
+  "files": [
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\xsiexplorer20.htm",
+      "sha256": "8f49655a449ea4915ce299171d561bc901095e0c071c338528aaea97ad186d63"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\xsiexplorer4.htm",
+      "sha256": "1997a6326e0994a2ad28dd402140bd2e0fb01662f46781b647224143d0e6fe44"
+    }
+  ],
+  "evidence": "User screenshot and clarification: right-click Phong icon, Properties. Native API fixture records actual sphere property names, Kinematics and Phong shader. Documentation describes two-pane tree/viewer and selection tracking.",
+  "limits": "API fixture is not an interactive native menu test. Native Phong shading, parameter-page appearance, icons and all Explorer menus are not certified identical."
+}

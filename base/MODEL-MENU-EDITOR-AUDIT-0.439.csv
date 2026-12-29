@@ -1,0 +1,404 @@
+﻿button,path,operator,dispatch,ui_status,full_native_verified
+Model/Get/Primitive,Model/Get/Primitive/Null,openxsi.primitive_parameters,{'kind': 'Null'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Curve/Arc,openxsi.primitive_parameters,{'kind': 'Arc'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Curve/Circle,openxsi.primitive_parameters,{'kind': 'Circle'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Curve/Spiral,openxsi.primitive_parameters,{'kind': 'Spiral'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Curve/Square,openxsi.primitive_parameters,{'kind': 'Square'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Curve/Blender Tools/Bezier Curve (Blender),curve.primitive_bezier_curve_add,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Get/Primitive,Model/Get/Primitive/Curve/Blender Tools/Bezier Circle (Blender),curve.primitive_bezier_circle_add,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Get/Primitive,Model/Get/Primitive/Curve/Blender Tools/NURBS Curve (Blender),curve.primitive_nurbs_curve_add,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Get/Primitive,Model/Get/Primitive/Curve/Blender Tools/NURBS Circle (Blender),curve.primitive_nurbs_circle_add,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Cone...,openxsi.primitive_parameters,{'kind': 'Cone'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Cube...,openxsi.primitive_parameters,{'kind': 'Cube'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Cylinder...,openxsi.primitive_parameters,{'kind': 'Cylinder'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Disc...,openxsi.primitive_parameters,{'kind': 'Disc'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Grid...,openxsi.primitive_parameters,{'kind': 'Grid'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Sphere...,openxsi.sphere_parameters,{},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Torus...,openxsi.primitive_parameters,{'kind': 'Torus'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Dodecahedron...,openxsi.primitive_parameters,{'kind': 'Dodecahedron'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Icosahedron...,openxsi.primitive_parameters,{'kind': 'Icosahedron'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Octahedron...,openxsi.primitive_parameters,{'kind': 'Octahedron'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Tetrahedron...,openxsi.primitive_parameters,{'kind': 'Tetrahedron'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Rhombicosidodecahedron...,openxsi.geometry_preset,{'kind': 'Rhombicosidodecahedron'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Soccer Ball,openxsi.geometry_preset,{'kind': 'SoccerBall'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Polygon Mesh/Empty,openxsi.empty_mesh,{},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Surface/Cone,openxsi.primitive_parameters,{'kind': 'Surface Cone'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Surface/Cube,openxsi.primitive_parameters,{'kind': 'Surface Cube'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Surface/Cylinder,openxsi.primitive_parameters,{'kind': 'Surface Cylinder'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Surface/Disc,openxsi.primitive_parameters,{'kind': 'Surface Disc'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Surface/Grid,openxsi.primitive_parameters,{'kind': 'Surface Grid'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Surface/Sphere,openxsi.primitive_parameters,{'kind': 'Surface Sphere'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Surface/Torus,openxsi.primitive_parameters,{'kind': 'Surface Torus'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Point Cloud/Cone,openxsi.recovered_cloud,{'shape': 'Cone'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Point Cloud/Cube,openxsi.recovered_cloud,{'shape': 'Cube'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Point Cloud/Cylinder,openxsi.recovered_cloud,{'shape': 'Cylinder'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Point Cloud/Disc,openxsi.recovered_cloud,{'shape': 'Disc'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Point Cloud/Grid,openxsi.recovered_cloud,{'shape': 'Grid'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Point Cloud/Sphere,openxsi.recovered_cloud,{'shape': 'Sphere'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Point Cloud/Torus,openxsi.recovered_cloud,{'shape': 'Torus'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Point Cloud/Empty,openxsi.recovered_cloud,{'shape': 'Empty'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Arc,openxsi.implicit_helper,{'shape': 'Arc'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Circle,openxsi.implicit_helper,{'shape': 'Circle'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Spiral,openxsi.implicit_helper,{'shape': 'Spiral'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Square,openxsi.implicit_helper,{'shape': 'Square'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Bone,openxsi.implicit_bone,{},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Cone,openxsi.implicit_helper,{'shape': 'Cone'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Cube,openxsi.implicit_helper,{'shape': 'Cube'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Cylinder,openxsi.implicit_helper,{'shape': 'Cylinder'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Disc,openxsi.implicit_helper,{'shape': 'Disc'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Grid,openxsi.implicit_helper,{'shape': 'Grid'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Sphere,openxsi.implicit_helper,{'shape': 'Sphere'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Implicit/Torus,openxsi.implicit_helper,{'shape': 'Torus'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Wave,openxsi.control_create,{'kind': 'Wave'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Volume Deform,openxsi.control_create,{'kind': 'Volume Deform'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Attractor,openxsi.control_create,{'kind': 'Attractor'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Drag,openxsi.control_create,{'kind': 'Drag'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Eddy,openxsi.control_create,{'kind': 'Eddy'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Fan,openxsi.control_create,{'kind': 'Fan'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Gravity,openxsi.control_create,{'kind': 'Gravity'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Toric,openxsi.control_create,{'kind': 'Toric'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Turbulence,openxsi.control_create,{'kind': 'Turbulence'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Vortex,openxsi.control_create,{'kind': 'Vortex'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Control Object/Wind,openxsi.control_create,{'kind': 'Wind'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Lattice,openxsi.lattice,{},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Get/Primitive,Model/Get/Primitive/Stand-in,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Geometry Shader Primitive,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Annotation,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Annotation'},Temporary/generic Blender property dialog for this command,False
+Model/Get/Primitive,Model/Get/Primitive/Camera/Perspective,openxsi.add_camera_rig,{},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Get/Primitive,Model/Get/Primitive/Camera/Telephoto,openxsi.menu_equivalent,{'command': 'Model/Get/Primitive/Camera/Telephoto'},Temporary/generic Blender property dialog in operator family,False
+Model/Get/Primitive,Model/Get/Primitive/Camera/Wide Angle,openxsi.menu_equivalent,{'command': 'Model/Get/Primitive/Camera/Wide Angle'},Temporary/generic Blender property dialog in operator family,False
+Model/Get/Primitive,Model/Get/Primitive/Camera/Orthographic,openxsi.menu_equivalent,{'command': 'Model/Get/Primitive/Camera/Orthographic'},Temporary/generic Blender property dialog in operator family,False
+Model/Get/Primitive,Model/Get/Primitive/Camera/More...,openxsi.menu_equivalent,{'command': 'Model/Get/Primitive/Camera/More...'},Temporary/generic Blender property dialog in operator family,False
+Model/Get/Primitive,Model/Get/Primitive/Camera/Stereo,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Camera/Stereo'},Temporary/generic Blender property dialog for this command,False
+Model/Get/Primitive,Model/Get/Primitive/Light/Infinite,object.light_add,{'type': 'SUN'},Immediate/native host operator; property-window behavior needs review,False
+Model/Get/Primitive,Model/Get/Primitive/Light/Light Box,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Light/Light Box'},Temporary/generic Blender property dialog for this command,False
+Model/Get/Primitive,Model/Get/Primitive/Light/Neon,openxsi.menu_equivalent,{'command': 'Model/Get/Primitive/Light/Neon'},Temporary/generic Blender property dialog in operator family,False
+Model/Get/Primitive,Model/Get/Primitive/Light/Point,object.light_add,{'type': 'POINT'},Immediate/native host operator; property-window behavior needs review,False
+Model/Get/Primitive,Model/Get/Primitive/Light/Spot,object.light_add,{'type': 'SPOT'},Immediate/native host operator; property-window behavior needs review,False
+Model/Get/Primitive,Model/Get/Primitive/Light/Flat,object.light_add,{'type': 'AREA'},Immediate/native host operator; property-window behavior needs review,False
+Model/Get/Primitive,Model/Get/Primitive/Light/More...,openxsi.menu_equivalent,{'command': 'Model/Get/Primitive/Light/More...'},Temporary/generic Blender property dialog in operator family,False
+Model/Get/Primitive,Model/Get/Primitive/Light/Associate Light,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Light/Associate Light'},Temporary/generic Blender property dialog for this command,False
+Model/Get/Primitive,Model/Get/Primitive/Light/Light Rig from Image,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Skeleton - Man - Basic,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Skeleton - Man - Complete,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Skeleton - Woman - Basic,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Skeleton - Woman - Complete,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Biped - Box,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Biped - Box'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Biped - SI|3D Skeleton,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Biped - Skeleton,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Biped - Rig,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Quadruped - Rig,,{},Unavailable,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Body - Man,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Body - Man'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Body - Woman,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Body - Woman'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Face - Man,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Face - Man'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Face - Woman,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Face - Woman'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Character - Man,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Character - Man'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Mesh - Bull,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Mesh - Bull'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Mesh - Car,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Mesh - Car'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Mesh - Fish,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Mesh - Fish'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Mesh - Horse,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Mesh - Horse'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Mesh - Lizard,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Mesh - Lizard'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Mesh - Male,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Mesh - Male'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Get/Primitive,Model/Get/Primitive/Model/Mesh - T_rex,openxsi.modeling_complete,{'command': 'Model/Get/Primitive/Model/Mesh - T_rex'},Immediate action/tool/editor; no native parameter-page certification,False
+Material,Material/Assign Material,openxsi.render_tool,{'command': 'ASSIGN'},Temporary/generic Blender property dialog in operator family,False
+Material,Material/UnAssign Material,openxsi.render_tool,{'command': 'UNASSIGN'},Temporary/generic Blender property dialog in operator family,False
+Material,Material/Make Material Local,openxsi.render_tool,{'command': 'LOCAL'},Temporary/generic Blender property dialog in operator family,False
+Material,Material/Phong,openxsi.phong_material,{},Dedicated persistent parameter editor; native parity remains partial,False
+Material,Material/Lambert,openxsi.render_tool,"{'command': 'MATERIAL', 'preset': 'DIFFUSE', 'name': 'Lambert'}",Temporary/generic Blender property dialog in operator family,False
+Material,Material/Blinn,openxsi.render_tool,"{'command': 'MATERIAL', 'preset': 'PRINCIPLED', 'name': 'Blinn'}",Temporary/generic Blender property dialog in operator family,False
+Material,Material/Cook-Torrance,openxsi.render_tool,"{'command': 'MATERIAL', 'preset': 'PRINCIPLED', 'name': 'Cook-Torrance'}",Temporary/generic Blender property dialog in operator family,False
+Material,Material/Strauss,openxsi.render_tool,"{'command': 'MATERIAL', 'preset': 'PRINCIPLED', 'name': 'Strauss'}",Temporary/generic Blender property dialog in operator family,False
+Material,Material/Anisotropic,openxsi.render_tool,"{'command': 'MATERIAL', 'preset': 'ANISOTROPIC', 'name': 'Anisotropic'}",Temporary/generic Blender property dialog in operator family,False
+Material,Material/Constant,openxsi.render_tool,"{'command': 'MATERIAL', 'preset': 'EMISSION', 'name': 'Constant'}",Temporary/generic Blender property dialog in operator family,False
+Material,Material/ICE Particle Volume,openxsi.render_tool,"{'command': 'MATERIAL', 'preset': 'VOLUME', 'name': 'ICE Particle Volume'}",Temporary/generic Blender property dialog in operator family,False
+Material,Material/Ambient Occlusion,openxsi.modeling_complete,{'command': 'Material/Ambient Occlusion'},Temporary/generic Blender property dialog for this command,False
+Material,Material/Architectural,openxsi.render_tool,"{'command': 'MATERIAL', 'preset': 'GLASS', 'name': 'Architectural'}",Temporary/generic Blender property dialog in operator family,False
+Material,Material/Car Paint,openxsi.render_tool,"{'command': 'MATERIAL', 'preset': 'METAL', 'name': 'Car Paint'}",Temporary/generic Blender property dialog in operator family,False
+Material,Material/Toon Host,openxsi.modeling_complete,{'command': 'Material/Toon Host'},Temporary/generic Blender property dialog for this command,False
+Material,Material/Toon Paint,openxsi.modeling_complete,{'command': 'Material/Toon Paint'},Temporary/generic Blender property dialog for this command,False
+Material,Material/Toon Paint Ambient,openxsi.modeling_complete,{'command': 'Material/Toon Paint Ambient'},Temporary/generic Blender property dialog for this command,False
+Material,Material/Toon Paint and Host,openxsi.modeling_complete,{'command': 'Material/Toon Paint and Host'},Temporary/generic Blender property dialog for this command,False
+Material,Material/Toon Paint Highlight,openxsi.modeling_complete,{'command': 'Material/Toon Paint Highlight'},Temporary/generic Blender property dialog for this command,False
+Material,Material/Toon Paint Rimlight,openxsi.modeling_complete,{'command': 'Material/Toon Paint Rimlight'},Temporary/generic Blender property dialog for this command,False
+Material,Material/Toon Paint Rounded,openxsi.modeling_complete,{'command': 'Material/Toon Paint Rounded'},Temporary/generic Blender property dialog for this command,False
+Material,Material/More...,openxsi.modeling_complete,{'command': 'Material/More...'},Immediate action/tool/editor; no native parameter-page certification,False
+Property,Property/Texture Projection/Create New Projection...,openxsi.texture_workflow,{'action': 'PROJECTION'},Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Projection/UV,openxsi.texture_projection,{'mode': 'UV'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Texture Projection/Planar XY,openxsi.texture_projection,{'mode': 'Planar XY'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Texture Projection/Planar YZ,openxsi.texture_projection,{'mode': 'Planar YZ'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Texture Projection/Planar XZ,openxsi.texture_projection,{'mode': 'Planar XZ'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Texture Projection/Cylindrical,openxsi.texture_projection,{'mode': 'Cylindrical'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Texture Projection/Spherical,openxsi.texture_projection,{'mode': 'Spherical'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Texture Projection/Spatial,openxsi.texture_projection,{'mode': 'Spatial'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Texture Projection/Cubic,openxsi.texture_projection,{'mode': 'Cubic'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Texture Projection/Camera Projection,openxsi.texture_workflow,{'action': 'CAMERA'},Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Projection/Unique UVs (polymesh),openxsi.texture_workflow,{'action': 'UNIQUE'},Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Projection/Contour Stretch UVs,openxsi.contour_stretch,{},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Texture Projection/Connect to Projection,openxsi.projection_link,{'action': 'PROJECTION'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Texture Projection/Connect to Support,openxsi.projection_link,{'action': 'SUPPORT'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Texture Projection/Constrain Support to Bounding Box,openxsi.projection_link,{'action': 'BOUNDS'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Texture Map/Texture Map,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'Texture Map'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Map/UV,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'UV'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Map/XY,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'XY'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Map/YZ,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'YZ'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Map/XZ,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'XZ'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Map/Cylindrical,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'Cylindrical'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Map/Spherical,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'Spherical'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Map/Camera,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'Camera'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Map/Cubic,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'Cubic'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Texture Map/Spatial,openxsi.texture_workflow,"{'action': 'MAP', 'mode': 'Spatial'}",Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Color At Vertices Map,openxsi.menu_equivalent,{'command': 'Property/Color At Vertices Map'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Render Map,openxsi.interface_batch30,{'command': 'Property/Render Map'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Symmetry Map,openxsi.modeling_complete,{'command': 'Property/Symmetry Map'},Temporary/generic Blender property dialog for this command,False
+Property,Property/User Data Map/New Template,openxsi.user_data,{'action': 'TEMPLATE'},Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/User Data Map/New Template Parameter,openxsi.user_data,{'action': 'PARAMETER'},Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/User Data Map/New Templated Data Map,openxsi.user_data,{'action': 'MAP'},Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/User Data Map/Set User Data Value,openxsi.user_data,{'action': 'SET'},Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/User Data Map/Edit User Data Value,openxsi.user_data,{'action': 'EDIT'},Custom editor route in operator family; per-command coverage needs review,False
+Property,Property/Weight Map,openxsi.menu_equivalent,{'command': 'Property/Weight Map'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/GATOR,openxsi.modeling_complete,{'command': 'Property/GATOR'},Temporary/generic Blender property dialog for this command,False
+Property,Property/Map Paint Tools/Paint Tool,openxsi.recovered_paint,{'mode': 'WEIGHT_PAINT'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Map Paint Tools/Paint Push Tool,openxsi.recovered_paint,{'mode': 'SCULPT'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Map Paint Tools/Paint Vertex Color Tool,openxsi.recovered_paint,{'mode': 'VERTEX_PAINT'},OpenXSI action/tool; dedicated parameter editor not established,False
+Property,Property/Map Paint Tools/Brush Properties...,openxsi.brush_properties,{},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Annotation,openxsi.menu_equivalent,{'command': 'Property/Annotation'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Attribute Display,openxsi.interface_batch30,{'command': 'Property/Attribute Display'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Display,openxsi.menu_equivalent,{'command': 'Property/Display'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Polygon Cluster Visibility,openxsi.modeling_complete,{'command': 'Property/Polygon Cluster Visibility'},Temporary/generic Blender property dialog for this command,False
+Property,Property/Geometry Approximation,openxsi.menu_equivalent,{'command': 'Property/Geometry Approximation'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Static KineState,openxsi.interface_batch30,{'command': 'Property/Static KineState'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Synoptic,,{},Unavailable,False
+Property,Property/Transform Setup,openxsi.menu_equivalent,{'command': 'Property/Transform Setup'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Ultimapper,openxsi.modeling_complete,{'command': 'Property/Ultimapper'},Temporary/generic Blender property dialog for this command,False
+Property,Property/Binormal,openxsi.modeling_complete,{'command': 'Property/Binormal'},Temporary/generic Blender property dialog for this command,False
+Property,Property/CustomColor,openxsi.menu_equivalent,{'command': 'Property/CustomColor'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/TextProp,openxsi.modeling_complete,{'command': 'Property/TextProp'},Temporary/generic Blender property dialog for this command,False
+Property,Property/Tangent,openxsi.modeling_complete,{'command': 'Property/Tangent'},Temporary/generic Blender property dialog for this command,False
+Property,Property/Point Oven Morph Property,openxsi.model_reference,{'action': 'CACHE_IMPORT'},File browser route (family); native format/command differences require review,False
+Property,Property/Override,openxsi.modeling_complete,{'command': 'Property/Override'},Temporary/generic Blender property dialog for this command,False
+Property,Property/Store in Override/Materials,openxsi.store_override,{'kind': 'MATERIAL'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Store in Override/Visibility,openxsi.store_override,{'kind': 'VISIBILITY'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Store in Override/Geometry Approximation,openxsi.store_override,{'kind': 'GEOMETRY'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Store in Override/Selected Properties,openxsi.store_override,{'kind': 'PARAMETER'},Temporary/generic Blender property dialog in operator family,False
+Property,Property/Delete Override,openxsi.modeling_complete,{'command': 'Property/Delete Override'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Curve,Model/Create/Curve/Draw Cubic by CVs,openxsi.menu_equivalent,{'command': 'Model/Create/Curve/Draw Cubic by CVs'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Curve,Model/Create/Curve/Draw Cubic by Bezier-Knot Points,openxsi.menu_equivalent,{'command': 'Model/Create/Curve/Draw Cubic by Bezier-Knot Points'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Curve,Model/Create/Curve/Draw Cubic by Knot Points,openxsi.menu_equivalent,{'command': 'Model/Create/Curve/Draw Cubic by Knot Points'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Curve,Model/Create/Curve/Draw Linear,openxsi.menu_equivalent,{'command': 'Model/Create/Curve/Draw Linear'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Curve,Model/Create/Curve/Sketch,openxsi.modeling_complete,{'command': 'Model/Create/Curve/Sketch'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Curve,Model/Create/Curve/Extract Segment,openxsi.modeling_complete,{'command': 'Model/Create/Curve/Extract Segment'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Curve,Model/Create/Curve/Extract from Edges,openxsi.menu_equivalent,{'command': 'Model/Create/Curve/Extract from Edges'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Curve,Model/Create/Curve/Extract from Surface,openxsi.extract_surface_curve,{},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Curve,Model/Create/Curve/Extract from Subcurves,openxsi.menu_equivalent,{'command': 'Model/Create/Curve/Extract from Subcurves'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Curve,Model/Create/Curve/Fit on Curve,openxsi.modeling_complete,{'command': 'Model/Create/Curve/Fit on Curve'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Curve,Model/Create/Curve/Blend,openxsi.modeling_complete,{'command': 'Model/Create/Curve/Blend'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Curve,Model/Create/Curve/Fillet Intersection,openxsi.create_fillet,{'surface': False},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Curve,Model/Create/Curve/Intersect Surfaces,openxsi.construction_refine,{'command': 'Model/Create/Curve/Intersect Surfaces'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Curve,Model/Create/Curve/Merge,openxsi.modeling_complete,{'command': 'Model/Create/Curve/Merge'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Birail,openxsi.modeling_workbench,{'command': 'Model/Create/Surf. Mesh/Birail'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Curve Net,openxsi.construction_refine,{'command': 'Model/Create/Surf. Mesh/Curve Net'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Extrusion Along Axis,openxsi.modeling_complete,{'command': 'Model/Create/Surf. Mesh/Extrusion Along Axis'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Extrusion Along Curve,openxsi.modeling_complete,{'command': 'Model/Create/Surf. Mesh/Extrusion Along Curve'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Extrusion - 2 Profiles,openxsi.modeling_complete,{'command': 'Model/Create/Surf. Mesh/Extrusion - 2 Profiles'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Four-Sided,openxsi.construction_refine,{'command': 'Model/Create/Surf. Mesh/Four-Sided'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Loft,openxsi.modeling_complete,{'command': 'Model/Create/Surf. Mesh/Loft'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Revolution Around Axis,openxsi.modeling_complete,{'command': 'Model/Create/Surf. Mesh/Revolution Around Axis'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Revolution Around Curve,openxsi.modeling_workbench,{'command': 'Model/Create/Surf. Mesh/Revolution Around Curve'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Blend,openxsi.construction_refine,{'command': 'Model/Create/Surf. Mesh/Blend'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Fit,openxsi.construction_refine,{'command': 'Model/Create/Surf. Mesh/Fit'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Fillet Intersection,openxsi.create_fillet,{'surface': True},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Merge,openxsi.modeling_complete,{'command': 'Model/Create/Surf. Mesh/Merge'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Assemble,openxsi.modeling_complete,{'command': 'Model/Create/Surf. Mesh/Assemble'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Continuity Manager,openxsi.construction_refine,{'command': 'Model/Create/Surf. Mesh/Continuity Manager'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Surf. Mesh,Model/Create/Surf. Mesh/Snap Boundary,openxsi.construction_refine,{'command': 'Model/Create/Surf. Mesh/Snap Boundary'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Birail,openxsi.modeling_workbench,{'command': 'Model/Create/Poly. Mesh/Birail'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Curve Net,openxsi.construction_refine,{'command': 'Model/Create/Poly. Mesh/Curve Net'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Extrusion Along Axis,openxsi.modeling_complete,{'command': 'Model/Create/Poly. Mesh/Extrusion Along Axis'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Extrusion Along Curve,openxsi.modeling_complete,{'command': 'Model/Create/Poly. Mesh/Extrusion Along Curve'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Extrusion - 2 Profiles,openxsi.modeling_complete,{'command': 'Model/Create/Poly. Mesh/Extrusion - 2 Profiles'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Four-Sided,openxsi.construction_refine,{'command': 'Model/Create/Poly. Mesh/Four-Sided'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Loft,openxsi.modeling_complete,{'command': 'Model/Create/Poly. Mesh/Loft'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Revolution Around Axis,openxsi.modeling_complete,{'command': 'Model/Create/Poly. Mesh/Revolution Around Axis'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Revolution Around Curve,openxsi.modeling_workbench,{'command': 'Model/Create/Poly. Mesh/Revolution Around Curve'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Blend,openxsi.construction_refine,{'command': 'Model/Create/Poly. Mesh/Blend'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Boolean/Union,openxsi.create_boolean,{'operation': 'UNION'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Boolean/Intersection,openxsi.create_boolean,{'operation': 'INTERSECT'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Boolean/Difference,openxsi.create_boolean,{'operation': 'DIFFERENCE'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Extract Polygons (delete),mesh.separate,{'type': 'SELECTED'},Immediate/native host operator; property-window behavior needs review,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Extract Polygons (keep),openxsi.extract_copy,{},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Merge,openxsi.modeling_complete,{'command': 'Model/Create/Poly. Mesh/Merge'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Subdivision,openxsi.subdivision,{},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Curves To Mesh,openxsi.convert_mesh,{},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Nurbs To Mesh,openxsi.convert_mesh,{},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Create/Poly. Mesh,Model/Create/Poly. Mesh/Polygonizer,openxsi.construction_refine,{'command': 'Model/Create/Poly. Mesh/Polygonizer'},Temporary/generic Blender property dialog in operator family,False
+Model/Create/Skeleton,Model/Create/Skeleton/2D Chain,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/2D Chain'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/3D Chain,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/3D Chain'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Draw Bones,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Draw Bones'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Create/Skeleton,Model/Create/Skeleton/Inspect Chain Properties...,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Inspect Chain Properties...'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Chain Up-Vector,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Chain Up-Vector'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Chain Preferred Axis,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Chain Preferred Axis'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Add Bone to Chain,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Add Bone to Chain'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Create/Skeleton,Model/Create/Skeleton/Break Chain at Bone,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Break Chain at Bone'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Move Joint/Branch,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Move Joint/Branch'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Create/Skeleton,Model/Create/Skeleton/Set Minimum Rotation Limit,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Set Minimum Rotation Limit'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Set Maximum Rotation Limit,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Set Maximum Rotation Limit'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Reset Bone to Preferred Rotation,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Reset Bone to Preferred Rotation'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Create/Skeleton,Model/Create/Skeleton/Align Root to First Bone,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Align Root to First Bone'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Key All Bone Rotations,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Key All Bone Rotations'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Create/Skeleton,Model/Create/Skeleton/Create Chain from Curve,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Create Chain from Curve'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Create Spine,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Create Spine'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Create Tail,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Create Tail'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Create Control Splines,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Create Control Splines'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Duplicate Symmetry,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Duplicate Symmetry'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Store Skeleton Pose,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Store Skeleton Pose'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Create/Skeleton,Model/Create/Skeleton/Apply Skeleton Pose,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Apply Skeleton Pose'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Create/Skeleton,Model/Create/Skeleton/Set Neutral Pose,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Set Neutral Pose'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/Remove Neutral Pose,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Remove Neutral Pose'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Skeleton,Model/Create/Skeleton/SI|3D Skeleton Drawing,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/SI|3D Skeleton Drawing'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Create/Skeleton,Model/Create/Skeleton/Align Root to First Bone When Drawing,openxsi.modeling_complete,{'command': 'Model/Create/Skeleton/Align Root to First Bone When Drawing'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Create/Model,Model/Create/Model/New Model,openxsi.modeling_complete,{'command': 'Model/Create/Model/New Model'},Temporary/generic Blender property dialog for this command,False
+Model/Create/Model,Model/Create/Model/New Referenced Model,openxsi.model_reference,{'action': 'LINK'},File browser route (family); native format/command differences require review,False
+Model/Create/Model,Model/Create/Model/New Empty Referenced Model,openxsi.model_reference,{'action': 'EMPTY'},File browser route (family); native format/command differences require review,False
+Model/Create/Text,Model/Create/Text/Curves,openxsi.modeling_complete,{'command': 'Model/Create/Text/Curves'},Dedicated persistent Text editor; native parity remains partial,False
+Model/Create/Text,Model/Create/Text/Planar Mesh,openxsi.modeling_complete,{'command': 'Model/Create/Text/Planar Mesh'},Dedicated persistent Text editor; native parity remains partial,False
+Model/Create/Text,Model/Create/Text/Solid Mesh,openxsi.modeling_complete,{'command': 'Model/Create/Text/Solid Mesh'},Dedicated persistent Text editor; native parity remains partial,False
+Model/Modify/Component,Model/Modify/Component/Move Point Tool,transform.translate,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Component,Model/Modify/Component/Tweak Component Tool,transform.translate,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Component,Model/Modify/Component/Tweak User Normals Tool,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Tweak User Normals Tool'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Average,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Set User Normals/Average'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Vertex,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Set User Normals/Vertex'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Polygon,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Set User Normals/Polygon'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Invert,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Set User Normals/Invert'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Normalize,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Set User Normals/Normalize'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Set Value...,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Set User Normals/Set Value...'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Copy,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Set User Normals/Copy'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Paste,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Set User Normals/Paste'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Reset,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Set User Normals/Reset'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/User,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Set User Normals/User'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Auto,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Set User Normals/Auto'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Modify/Component,Model/Modify/Component/Set User Normals/Settings...,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Set User Normals/Settings...'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Component,Model/Modify/Component/View Plane Proportional Transform Tool,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/View Plane Proportional Transform Tool'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/View Plane Pivot Transform Tool,openxsi.modeling_complete,{'command': 'Model/Modify/Component/View Plane Pivot Transform Tool'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Component,Model/Modify/Component/Relative Mode,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Relative Mode'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Modify/Component,Model/Modify/Component/Proportional,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Proportional'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Proportional Setup...,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Proportional Setup...'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Attach/Detach Volume Deform,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Attach/Detach Volume Deform'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Modify/Component,Model/Modify/Component/Inspect Volume Deform...,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Inspect Volume Deform...'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Component,Model/Modify/Component/Volume Deform Setup...,openxsi.modeling_complete,{'command': 'Model/Modify/Component/Volume Deform Setup...'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Component,Model/Modify/Component/Mark Hard Edge/Vertex,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Mark Hard Edge/Vertex'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Component,Model/Modify/Component/Set Edge/Vertex Crease Value,openxsi.menu_equivalent,{'command': 'Model/Modify/Component/Set Edge/Vertex Crease Value'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Curve,Model/Modify/Curve/Tweak Curve,transform.translate,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Add-Point Tool by CVs,curve.extrude_move,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Add-Point Tool by Bezier-Knot Points,openxsi.menu_equivalent,{'command': 'Model/Modify/Curve/Add-Point Tool by Bezier-Knot Points'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Curve,Model/Modify/Curve/Add-Point Tool by Knot Points,openxsi.menu_equivalent,{'command': 'Model/Modify/Curve/Add-Point Tool by Knot Points'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Curve,Model/Modify/Curve/Delete Point Tool,curve.delete,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Remove Knots,curve.dissolve_verts,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Align Bezier Handles,curve.handle_type_set,{'type': 'ALIGNED'},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Align Bezier Handles Back to Forward,openxsi.menu_equivalent,{'command': 'Model/Modify/Curve/Align Bezier Handles Back to Forward'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Curve,Model/Modify/Curve/Align Bezier Handles Forward to Back,openxsi.menu_equivalent,{'command': 'Model/Modify/Curve/Align Bezier Handles Forward to Back'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Curve,Model/Modify/Curve/Make Knots Bezier,curve.spline_type_set,{'type': 'BEZIER'},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Make Bezier-Knots Corners,curve.handle_type_set,{'type': 'VECTOR'},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Make Knot Segments Linear,curve.handle_type_set,{'type': 'VECTOR'},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Make Knots Non-Bezier,curve.spline_type_set,{'type': 'NURBS'},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Insert Bezier-Knot,curve.subdivide,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Insert Knot,curve.subdivide,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Inverse,curve.switch_direction,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Open/Close,curve.cyclic_toggle,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Curve,Model/Modify/Curve/Shift U,openxsi.modeling_complete,{'command': 'Model/Modify/Curve/Shift U'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Curve,Model/Modify/Curve/Clean,openxsi.menu_equivalent,{'command': 'Model/Modify/Curve/Clean'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Curve,Model/Modify/Curve/Raise Degree,openxsi.menu_equivalent,{'command': 'Model/Modify/Curve/Raise Degree'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Curve,Model/Modify/Curve/Reparameterize,openxsi.modeling_complete,{'command': 'Model/Modify/Curve/Reparameterize'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Curve,Model/Modify/Curve/Set Knots Multiplicity,openxsi.modeling_complete,{'command': 'Model/Modify/Curve/Set Knots Multiplicity'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Curve,Model/Modify/Curve/Stitch,openxsi.menu_equivalent,{'command': 'Model/Modify/Curve/Stitch'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Insert Knot Curve,openxsi.modeling_complete,{'command': 'Model/Modify/Surf. Mesh/Insert Knot Curve'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Remove Knot,openxsi.modeling_complete,{'command': 'Model/Modify/Surf. Mesh/Remove Knot'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Invert Normals,curve.switch_direction,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Open/Close,openxsi.modeling_complete,{'command': 'Model/Modify/Surf. Mesh/Open/Close'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Shift UV,openxsi.modeling_complete,{'command': 'Model/Modify/Surf. Mesh/Shift UV'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Swap UV,openxsi.modeling_complete,{'command': 'Model/Modify/Surf. Mesh/Swap UV'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Clean,,{},Unavailable,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Reparameterize,openxsi.modeling_complete,{'command': 'Model/Modify/Surf. Mesh/Reparameterize'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Extend to Curve,,{},Unavailable,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Stitch,openxsi.construction_refine,{'command': 'Model/Modify/Surf. Mesh/Stitch'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Snip,,{},Unavailable,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Trim by Projection,,{},Unavailable,False
+Model/Modify/Surf. Mesh,Model/Modify/Surf. Mesh/Delete Trim,,{},Unavailable,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Add/Edit Polygon Tool,openxsi.polygon_command,{'command': 'P00'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Add Edge Tool,openxsi.polygon_command,{'command': 'P01'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Add Smooth Edge Loop Tool,openxsi.polygon_command,{'command': 'P02'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Add Vertex Tool,openxsi.polygon_command,{'command': 'P03'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Knife Tool,openxsi.polygon_command,{'command': 'P04'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Split Edge Tool,openxsi.polygon_command,{'command': 'P05'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Split Polygon Tool,openxsi.polygon_command,{'command': 'P06'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Weld Point Tool,openxsi.polygon_command,{'command': 'P07'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Bevel Components,openxsi.polygon_command,{'command': 'P08'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Collapse Components,openxsi.polygon_command,{'command': 'P09'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Delete Components,openxsi.polygon_command,{'command': 'P10'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Disconnect Components,openxsi.polygon_command,{'command': 'P11'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Dissolve Components,openxsi.polygon_command,{'command': 'P12'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Dissolve and Clean Adjacent Vertices,openxsi.polygon_command,{'command': 'P13'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Duplicate Polygons,openxsi.polygon_command,{'command': 'P14'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Duplicate Polygons Along Curve,openxsi.polygon_command,{'command': 'P15'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Extrude Along Normal,openxsi.polygon_command,{'command': 'P16'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Extrude Along Axis,openxsi.polygon_command,{'command': 'P17'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Extrude Along Curve,openxsi.polygon_command,{'command': 'P18'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Inset Polygons,openxsi.polygon_command,{'command': 'P19'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Offset Polygons Contour,openxsi.polygon_command,{'command': 'P20'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Apply Thickness,openxsi.polygon_command,{'command': 'P21'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Apply Slice Between Two Vertices,openxsi.polygon_command,{'command': 'P22'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Cap Hole,openxsi.polygon_command,{'command': 'P23'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Split Edges (with split control),openxsi.polygon_command,{'command': 'P24'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Subdivide Polygons/Edges,openxsi.polygon_command,{'command': 'P25'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Local Subdivision Refinement,openxsi.polygon_command,{'command': 'P26'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Bridge Polygons,openxsi.polygon_command,{'command': 'P27'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Dice Polygons,openxsi.polygon_command,{'command': 'P28'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Invert Polygons,openxsi.polygon_command,{'command': 'P29'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Slice Polygons,openxsi.polygon_command,{'command': 'P30'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Symmetrize Polygons,openxsi.polygon_command,{'command': 'P31'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Spin Edges,openxsi.polygon_command,{'command': 'P32'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Turn Polygon Internal Edges,openxsi.polygon_command,{'command': 'P33'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Boolean/Union,openxsi.polygon_boolean,{'operation': 'UNION'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Boolean/Intersection,openxsi.polygon_boolean,{'operation': 'INTERSECT'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Boolean/Difference,openxsi.polygon_boolean,{'operation': 'DIFFERENCE'},OpenXSI action/tool; dedicated parameter editor not established,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Filter Edges,openxsi.polygon_command,{'command': 'P34'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Filter Points,openxsi.polygon_command,{'command': 'P35'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Filter Polygons,openxsi.polygon_command,{'command': 'P36'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Polygon Reduction,openxsi.polygon_command,{'command': 'P37'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Quadrangulate,openxsi.polygon_command,{'command': 'P38'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Triangulate,openxsi.polygon_command,{'command': 'P39'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Weld Points To Target,openxsi.polygon_command,{'command': 'P40'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Weld Boundary Points/Edges,openxsi.polygon_command,{'command': 'P41'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Poly. Mesh,Model/Modify/Poly. Mesh/Bridge Boundary Points/Edges,openxsi.polygon_command,{'command': 'P42'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/by Curve,openxsi.menu_equivalent,{'command': 'Model/Modify/Deform/by Curve'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/by Cage,openxsi.modeling_complete,{'command': 'Model/Modify/Deform/by Cage'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Deform,Model/Modify/Deform/by Lattice,openxsi.menu_equivalent,{'command': 'Model/Modify/Deform/by Lattice'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/by Spine,openxsi.modeling_complete,{'command': 'Model/Modify/Deform/by Spine'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Deform,Model/Modify/Deform/by Surface,openxsi.modeling_complete,{'command': 'Model/Modify/Deform/by Surface'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Deform,Model/Modify/Deform/by Volume,openxsi.modeling_complete,{'command': 'Model/Modify/Deform/by Volume'},Immediate action/tool/editor; no native parameter-page certification,False
+Model/Modify/Deform,Model/Modify/Deform/Bend,openxsi.deform,{'method': 'BEND'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/Bulge,openxsi.menu_equivalent,{'command': 'Model/Modify/Deform/Bulge'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/Shear,transform.shear,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Deform,Model/Modify/Deform/Taper,openxsi.deform,{'method': 'TAPER'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/Twist,openxsi.deform,{'method': 'TWIST'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/Fold,openxsi.modeling_complete,{'command': 'Model/Modify/Deform/Fold'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Deform,Model/Modify/Deform/Footprints (ICE),,{},Unavailable,False
+Model/Modify/Deform,Model/Modify/Deform/Push,openxsi.model_operator,{'kind': 'Push'},Dedicated persistent parameter editor; native parity remains partial,False
+Model/Modify/Deform,Model/Modify/Deform/Relax,mesh.vertices_smooth,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Deform,Model/Modify/Deform/Smooth,mesh.vertices_smooth,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Deform,Model/Modify/Deform/Shrink Wrap,openxsi.menu_equivalent,{'command': 'Model/Modify/Deform/Shrink Wrap'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/Quick Stretch,openxsi.menu_equivalent,{'command': 'Model/Modify/Deform/Quick Stretch'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/Wave,openxsi.menu_equivalent,{'command': 'Model/Modify/Deform/Wave'},Temporary/generic Blender property dialog in operator family,False
+Model/Modify/Deform,Model/Modify/Deform/Randomize,transform.vertex_random,{},Immediate/native host operator; property-window behavior needs review,False
+Model/Modify/Deform,Model/Modify/Deform/Shape Jitter,openxsi.modeling_complete,{'command': 'Model/Modify/Deform/Shape Jitter'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Deform,Model/Modify/Deform/Cluster Center,openxsi.modeling_complete,{'command': 'Model/Modify/Deform/Cluster Center'},Temporary/generic Blender property dialog for this command,False
+Model/Modify/Model,Model/Modify/Model/Convert To Reference...,openxsi.model_reference,{'action': 'EXPORT'},File browser route (family); native format/command differences require review,False
+Model/Modify/Model,Model/Modify/Model/Update Referenced Model,openxsi.model_reference,{'action': 'RELOAD'},File browser route (family); native format/command differences require review,False
+Model/Modify/Model,Model/Modify/Model/Set Resolution/OffLoaded,openxsi.model_reference,{'action': 'OFFLOAD'},File browser route (family); native format/command differences require review,False
+Model/Modify/Model,Model/Modify/Model/Set Resolution/First Resolution,openxsi.model_reference,{'action': 'RESTORE'},File browser route (family); native format/command differences require review,False
+Model/Modify/Model,Model/Modify/Model/Set Resolution/Second Resolution,openxsi.model_reference,{'action': 'RESOLUTION_2'},File browser route (family); native format/command differences require review,False
+Model/Modify/Model,Model/Modify/Model/Set Resolution/Third Resolution,openxsi.model_reference,{'action': 'RESOLUTION_3'},File browser route (family); native format/command differences require review,False
+Model/Modify/Model,Model/Modify/Model/Make Referenced Model Local,openxsi.model_reference,{'action': 'LOCAL'},File browser route (family); native format/command differences require review,False
+Model/Modify/Model,Model/Modify/Model/Advanced/Commit To Reference,,{},Unavailable,False
+Model/Modify/Model,Model/Modify/Model/Add Empty Delta,openxsi.model_reference,{'action': 'DELTA_NEW'},File browser route (family); native format/command differences require review,False
+Model/Modify/Model,Model/Modify/Model/Import Delta,openxsi.model_reference,{'action': 'DELTA_IMPORT'},File browser route (family); native format/command differences require review,False
+Model/Modify/Model,Model/Modify/Model/Export Delta,openxsi.model_reference,{'action': 'DELTA_EXPORT'},File browser route (family); native format/command differences require review,False

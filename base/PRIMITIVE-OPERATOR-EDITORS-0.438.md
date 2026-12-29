@@ -1,0 +1,25 @@
+# OpenXSI 0.438 — retained solid, helper and Push editors
+
+Seventeen additional Model menu routes now open persistent, live property editors. The wider Get/Create/Modify conversion remains open.
+
+- Get > Primitive > Polygon Mesh: Tetrahedron, Octahedron and Dodecahedron gain retained parameter pages. Icosahedron's existing page now supports Geodesic Frequency and Angular/Geodesic subdivision. Rhombicosidodecahedron and SoccerBall load the actual native geometry presets and open a Geometry inspector with Name and point/polygon statistics. These stored presets have no invented Radius parameter. The native SoccerBall has 542 points and 540 polygons.
+- Get > Primitive > Implicit: Arc, Circle, Cone, Cube, Cylinder, Disc, Grid, Sphere, Spiral, Square and Torus gain live native-derived shape controls. These remain non-rendering Blender wire helpers derived from native conversion geometry, rather than native implicit glyph objects.
+- Modify > Deform > Push: a dedicated Push page controls Amplitude and Mute on an independent retained operator. It supports an object or selected mesh components, native-derived displacement, parameter dragging/typing, Escape, local Undo/Redo, animation keys, presets, Explorer reopening and save/reopen. The base mesh, authored shapes and materials are retained.
+
+Repeated Push creation now uses the current selection instead of reusing the previous invocation's target. Closed-window Undo/Redo captures actual settings, names and animation channels, including component mode and selected points. Blender's component Undo does not retain all object-level settings, so property checkpoints use its whole-data encoder through a private empty scene and restore the saved component mode. The private scene contains no geometry and is tagged as internal context. Ordinary mesh Undo and user mode changes are not continuously overridden.
+
+## Evidence and checks
+
+Owned Softimage 2015 SP2 13.2.163.0 batch workers captured 38 regular-solid cases, 11 changed-helper cases and 6 Push displacement cases. All 55 comparisons pass within 0.00002 position units. Solid comparisons also check face connectivity and winding. Both spherical subdivision methods were tested through frequency 5. Native Push uses normalized sums of unit incident face normals; the replacement node graph implements that field rather than Blender's default weighted vertex normals.
+
+1,038 checks pass: 55 new native comparison cases, 581 desktop checks, and 402 geometry, preservation, animation, history and retained-reference checks. The desktop checks cover 32 shared primitive kinds, solid preset inspectors, Push controls and component/object Undo/Redo. Source files parse successfully. Replacement captures were inspected, including the Angular Icosahedron, SoccerBall geometry inspector and keyed Push panel. Numeric fixtures and automated replacement screenshots are not a fresh side-by-side native UI certification. Zero routes are fully native-certified.
+
+## Remaining differences and work
+
+The regular-solid implementation limits generated triangular faces to 262,144 and finite float32 positions. Native declarations permit much higher frequencies. Native unbounded Radius slider suggestions are replaced by a usable finite slider range; typed values remain bounded by supported storage. Native negative Radius values retain their parameter but clamp the resulting regular-solid geometry to 0.001, as observed. Doo-Sabin/Loop and prior degenerate mesh Torus cases remain unavailable.
+
+The implicit helpers use conversion-derived curve samples (Arc/Spiral use 257 samples), not native implicit display, rendering or operator history. Stored geometry imports do not reproduce native preset UV/material/history data. Push is currently the only new dedicated deformation profile; its native comparison is bounded to Cube, Grid and Sphere whole-object and selected-point cases. Full native topology-changing construction history, every animation/driver interaction and native visual parity remain unverified. Existing authored geometry/weights/shape guards remain active; regeneration is rejected when it would discard authored data.
+
+The updated Model/shared Material/Property audit has 403 routes in 35 branches: 38 dedicated persistent parameter-editor routes plus 3 Text routes, 75 confirmed generic modeling-completion dialogs, 137 other generic-dialog-family routes and 19 unavailable routes. The remaining immediate tools, custom editor families and file-browser routes still require individual review. This release does not finish all Get/Create/Modify menus or all six interfaces. Continue with remaining Null/light/camera/helper editors and native Create/Modify parameter pages. Research-only native extrusion, revolution, loft and Twist observations are retained separately; no corresponding new editor is claimed in this release.
+
+Earlier builds are unchanged. Extract the archive into a new folder and run Launch-OpenXSI.cmd. Blender 5.2 remains the runtime. Native .scn support and Product Help remain deferred.

@@ -1,0 +1,130 @@
+{
+  "motion": {
+    "root_moved": {
+      "camera": [
+        3.0, 
+        2.0, 
+        20.0
+      ], 
+      "interest": [
+        3.0, 
+        0.0, 
+        0.0
+      ]
+    }, 
+    "interest_moved": {
+      "camera": [
+        3.0, 
+        2.0, 
+        20.0
+      ], 
+      "interest": [
+        3.0, 
+        3.0, 
+        0.0
+      ]
+    }, 
+    "before": {
+      "camera": [
+        0.0, 
+        2.0, 
+        20.0
+      ], 
+      "interest": [
+        0.0, 
+        0.0, 
+        0.0
+      ]
+    }
+  }, 
+  "version": "13.2.163.0", 
+  "objects": [
+    {
+      "position": [
+        0.0, 
+        2.0, 
+        20.0
+      ], 
+      "type": "CameraRoot", 
+      "name": "Camera_Root", 
+      "parent": "Scene_Root"
+    }, 
+    {
+      "position": [
+        0.0, 
+        2.0, 
+        20.0
+      ], 
+      "parameters": {
+        "clipdefaultbutton": "0.0", 
+        "projplane": "False", 
+        "dist": "5.6", 
+        "projplaneoffy": "0.0", 
+        "lensshader": "None", 
+        "orthoheight": "0.1", 
+        "projplaneheight": "0.194881889764", 
+        "lookatdist": "1.0", 
+        "aspect": "1.77777777778", 
+        "motionblurenable": "False", 
+        "subpixelzoom": "False", 
+        "projplanereset": "0.0", 
+        "motionbluroffset": "0.0", 
+        "fov": "53.638", 
+        "pixelratio": "1.0", 
+        "farover": "0.0", 
+        "clipselectedbutton": "0.0", 
+        "fovtype": "1", 
+        "projplanewidth": "0.346456692913", 
+        "proj": "1", 
+        "nearover": "0.0", 
+        "autokey": "False", 
+        "subfrustumleft": "0.0", 
+        "viewvolume": "False", 
+        "interestdist": "20.0997512422", 
+        "far": "32768.0", 
+        "subfrustumright": "1.0", 
+        "clipscenebutton": "0.0", 
+        "planewidth": "35.3886851893", 
+        "autoupdatecoidist": "True", 
+        "projplanedist": "8.70334680003", 
+        "focal": "35.0", 
+        "std": "18", 
+        "subfrustumtop": "1.0", 
+        "zeroparallaxplane": "False", 
+        "dof": "False", 
+        "projplaneoffx": "0.0", 
+        "sequencercam": "False", 
+        "subfrustumbottom": "0.0", 
+        "near": "0.1", 
+        "motionblurspeed": "0.5", 
+        "projplanelockaspect": "True", 
+        "nearfarover": "False", 
+        "interestconstr": "True"
+      }, 
+      "type": "camera", 
+      "name": "Camera", 
+      "parent": "Camera_Root"
+    }, 
+    {
+      "position": [
+        0.0, 
+        0.0, 
+        0.0
+      ], 
+      "type": "CameraInterest", 
+      "name": "Camera_Interest", 
+      "parent": "Camera_Root"
+    }, 
+    {
+      "position": [
+        1.0, 
+        1.0, 
+        1.0
+      ], 
+      "type": "light", 
+      "name": "light", 
+      "parent": "Scene_Root"
+    }
+  ], 
+  "passed": true
+}

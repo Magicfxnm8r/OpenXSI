@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Render Passes &amp; Partition Overrides — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Lighting, Rendering &amp; Passes &rsaquo; <strong>Render Passes &amp; Partition Overrides</strong></span>
+    <a href="../index.html#render-passes" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Render Passes &amp; Partition Overrides</h1>
+  <p>Switch active passes from the top menu bar's <strong>Pass</strong> dropdown, the Render toolbar, or XSI Explorer.</p>
+<h2>Per-Pass Settings (<code>Render &gt; Pass Options...</code>)</h2>
+<ul>
+  <li><strong>Output &amp; Camera</strong>: Per-pass camera, resolution (or inherit Scene Render Options), frame range, and output path (defaults to <code>Project/Render_Pictures/</code>).</li>
+  <li><strong>Pass Shaders</strong>: Dedicated per-pass Environment shader (double-click <code>Redshift_Environment</code> in the Pass Shaders tab to edit).</li>
+  <li><strong>Partition Visibility Overrides</strong>: Automatically enforces per-pass viewport and render visibility for partition members.</li>
+  <li><strong>Partition Material Overrides</strong>: Automatically applies per-pass matte/holdout or custom partition materials when switching to a matte pass (e.g. <code>cutaway_matte</code>, <code>button_matte</code>) and restores every object's true base material (e.g. <code>chrome</code>) when switching back to a beauty pass. Supports both Material Library overrides and local-only partition shader graphs.</li>
+</ul>
+  <div class="pager"><a href="render-region.html">&larr; Render Region (Q) &amp; Render Preview</a><a href="redshift-environment.html">Redshift Environment Shader &rarr;</a></div>
+</body>
+</html>

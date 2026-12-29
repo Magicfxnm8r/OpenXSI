@@ -1,0 +1,21 @@
+# OpenXSI 0.425 — editable proportional falloff
+
+MoveProportional now includes Select, Add, Remove, Linear and Smooth tangent tools; draggable red selected knots and black tangent handles; numeric Time (percentage of radius) and Value fields; curve Undo/Redo with Ctrl-Z/Ctrl-Shift-Z; a retained preset dropdown; and an editing help popup. Delete removes the selected internal point. Endpoints remain. The dedicated PPG retains the shared palette/icons and replaces the read-only plot. Bias now has numeric entry and a draggable slider.
+
+The edited profile drives the influence colors, numeric component translation and OpenXSI mesh translation/rotation/scale routes, including axis/gizmo routes that use the coordinate adapter. Custom transforms freeze the initial weights for the duration of a gesture, retain selection/edit mode, support numeric input and X/Y/Z constraints, and restore the original coordinates on Escape. Selected points remain red; Prop off removes the influence overlay. Untouched presets at neutral Bias continue using Blender's existing transform route.
+
+The small green boxes beside Distance Limit and Falloff Bias insert real animation keys into a Scene action. Yellow indicates a key at the current frame; purple indicates animation on another frame. Right-click either box to set or remove a key. Scrubbing evaluates the parameters and synchronizes the transform radius. These keys animate tool settings used for edits at that frame; they do not retroactively replay completed mesh edits as native Softimage deformation-history operators. Curves and animation channels survive saving/reopening a .blend file.
+
+## Validation and evidence
+
+16 focused profile/weight/deformation/animation/persistence checks and 12 editing-route checks pass. Fifteen actual desktop interactions pass: Prop on/right-click, distance typing, point insertion/drag, handle drag, curve Undo/Redo, Bias typing, both animation-key boxes, modal typed translation, cache cleanup, modal scale Escape restoration and Prop off. The final editor capture was inspected. Seven inherited regression suites also pass (live proportional presets/colors, toggle, front selection, construction modes/safety, coordinates and proportional numeric movement). Workers close themselves. The old-file save warning on desktop-worker exit is inherited startup-file bookkeeping; no user scene was opened or changed.
+
+Native evidence: Steve's attached comparison, the installed Softimage 2015 offline MoveProportional guide (property6064.htm), and the installed 2015 SP2 C3DMoveComponentProportionalOp SPDL. The native declaration explicitly marks Distance Limit and Bias Animatable. The guide says Bias changes influence without modifying the profile; the editor therefore draws the unbiased profile through its control points. No fresh live native replay or claim of fully native-equivalent behavior.
+
+## Bounded behavior
+
+Custom profiles apply to mesh Edit mode, with per-mesh neighborhoods; the existing projected/connected distance options remain. Handles have monotonic time, knots stay within 0–100% radius and amplitudes within 0–1. Outside the radius influence is zero. Smooth starts as an exact two-knot Smooth curve and Linear as a straight line; other presets seed sampled knots when converted to an editable curve. Smooth tangent action makes horizontal handles at the selected knot. The full Softimage animation-editor command set, extrapolation and arbitrary graph ranges are not implemented.
+
+Bias uses a finite Schlick curve (neutral .5, endpoints 0/1); the exact proprietary native Bias formula remains unverified. The custom modal transform supports median or cursor pivot, axis constraints and numeric values; native surface/vertex snapping is explicitly rejected rather than silently applied incorrectly. Full native pivot choices, modal radius wheel controls, transform tools/scripts bypassing the OpenXSI adapter, driver/NLA animation cases and evaluated modifier cages are not certified. Local reference, NURBS U/V limits, Slide On Surface and Tagged Points Only remain deferred. There are no misleading active key boxes for unsupported surface parameters. No historical operator stack was added.
+
+Launch with Launch-OpenXSI.cmd. Earlier releases and native installations remain unchanged; .scn support and Product Help remain deferred.

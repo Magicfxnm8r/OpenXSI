@@ -1,0 +1,11 @@
+{
+  "native_version": "Softimage 2015 SP2 13.2.163.0",
+  "documented_pages": [
+    "generating_UsingBirail.htm",
+    "generating_RevolvingCurvesAroundCurves.htm"
+  ],
+  "generated_fixture_source": "native_construction_probe.py",
+  "native_geometry_sha256": "194a4dc5e6d846d16bf954d775688950b96ff522950506d012793d3e8020395a",
+  "scope": "Planar Birail and straight-axis Revolution invariant comparisons only",
+  "manual_native_interaction": false
+}

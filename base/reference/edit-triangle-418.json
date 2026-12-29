@@ -1,0 +1,13 @@
+{
+  "evidence": "User screenshots; native popup contents compared against prior screenshot-derived Edit menu; no fresh live Softimage replay",
+  "sources": [
+    {
+      "path": "C:\\Users\\Steve\\AppData\\Local\\Temp\\codex-clipboard-a6b15804-3080-4807-b440-ab1e3c8dd009.png",
+      "sha256": "8c1e93d7c848f8325127b0647faeeef084d1eceb1cf8c3518cb1acbf0b16d7d9"
+    },
+    {
+      "path": "C:\\Users\\Steve\\AppData\\Local\\Temp\\codex-clipboard-c450f4fa-76c9-40b5-b37d-e5a4d8b6fa22.png",
+      "sha256": "4677855b9277b9a74f4f681cc8538ed521dcd5da7310b9910ded0487e1dd9e97"
+    }
+  ]
+}

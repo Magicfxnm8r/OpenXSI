@@ -1,0 +1,24 @@
+{
+  "cases": {
+    "visibility": {
+      "after": {
+        "source": true, 
+        "entry": false, 
+        "getvalue": true
+      }, 
+      "near": {
+        "source": true, 
+        "entry": true
+      }, 
+      "source": "Child.visibility.viewvis", 
+      "entry_before": "True", 
+      "entries": [
+        "Root.RootOverride.viewvis"
+      ], 
+      "entry": "Root.RootOverride.viewvis", 
+      "before": true
+    }
+  }, 
+  "version": "13.2.163.0", 
+  "passed": true
+}

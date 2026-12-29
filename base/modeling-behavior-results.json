@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "version": [
+    0,
+    409,
+    0
+  ],
+  "checks": [
+    "Hook control produces the expected vertex displacement",
+    "Neutral lattice preserves source positions",
+    "Editing lattice points deforms the mesh",
+    "Stored tangent and binormal vectors are unit and orthogonal",
+    "Symmetry map is reciprocal on a symmetric cube",
+    "Normal paste rejects matching counts with different loop topology",
+    "Stored skeleton pose restores the selected bone transforms",
+    "Key All Bone Rotations keys all bones without selection",
+    "Align-root setting creates an actual root control",
+    "Generated root axis aligns with first bone",
+    "Jitter is reproducible with the same seed",
+    "Closed profile extrusion has only its two end boundaries, with no seam crack",
+    "Construction preserves its source curve",
+    "Eevee toon material uses a supported shader-to-color graph",
+    "Cycles toon material uses Toon BSDF"
+  ],
+  "native_parity": false
+}

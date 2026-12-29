@@ -1,0 +1,19 @@
+[
+  "Hair/Create/Dynamics",
+  "Hair/Modify/Brush",
+  "Hair/Modify/Environment/Apply Force",
+  "Hair/Modify/Environment/Set Obstacle",
+  "Hair/Modify/Interpolation/Merge",
+  "Hair/Modify/Interpolation/Shatter",
+  "Hair/Modify/Interpolation/Split",
+  "Hair/Modify/Length/Resample Stretched Hairs",
+  "Hair/Modify/Transfer Map",
+  "ICE/Kinematics/Constrain/Turret",
+  "ICE/Kinematics/Effects/Remove Particles Constraint",
+  "ICE/Kinematics/Effects/Transform Objects by Particles",
+  "Simulate/Get/Force/Toric",
+  "Simulate/Create/Cloth/Local Cloth Cluster",
+  "Simulate/Create/Rigid Body/Compound Rigid Body",
+  "Simulate/Modify/Rigid Body/Add Compound Shape...",
+  "Simulate/Modify/Rigid Body/Set Initial State"
+]

@@ -1,0 +1,7 @@
+{
+  "native_runtime": "Softimage 13.2.163.0; owned batch worker",
+  "native_fixture": "Four cumulative point-deformation stages; 32 coordinates replayed in Blender. No native skin/storage replay.",
+  "guide": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\basic_mod_OperatorStack.htm",
+  "guide_sha256": "69e2ec99d084285594b3916ee8466bfce2ae44c9c775a67a4a8681a0ee1fe21c",
+  "visual_review": "Both Blender captures inspected; no side-by-side native visual certification"
+}

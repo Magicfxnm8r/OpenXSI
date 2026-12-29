@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "Model",
+    "file": "reference\\Softimage-2015-SP2-Model.png",
+    "source": "User-supplied Softimage 2015 SP2 screenshot",
+    "sha256": "20156205b1e541d7e8c74e23564767ee46ac1179b960d8d5220e57dfccaf415d"
+  },
+  {
+    "mode": "Animate",
+    "file": "reference\\Softimage-2015-SP2-Animate.png",
+    "source": "User-supplied Softimage 2015 SP2 screenshot",
+    "sha256": "7acff766eaedb557d4ad7e0add1625196e95ecc8a4c8904e5cc8176b1a8a8b5f"
+  },
+  {
+    "mode": "Render",
+    "file": "reference\\Softimage-2015-SP2-Render.png",
+    "source": "User-supplied Softimage 2015 SP2 screenshot",
+    "sha256": "b2400cd27cb031c409ae1692129ef9974bf3fac2c3f4a742b208cc509f158b31"
+  },
+  {
+    "mode": "ICE",
+    "file": "reference\\Softimage-2015-SP2-ICE.png",
+    "source": "User-supplied Softimage 2015 SP2 screenshot",
+    "sha256": "85aa1c86cca6a9ff3feba3cd17a26b48a8f4e2d907c098b025212edb13c918cd"
+  },
+  {
+    "mode": "Simulate",
+    "file": "reference\\Softimage-2015-SP2-Simulate.png",
+    "source": "User-supplied Softimage 2015 SP2 screenshot",
+    "sha256": "f9156355f73abea0e70c804ed7c737b2a36273a95a4b734f09f24b2d4366b0bf"
+  },
+  {
+    "mode": "Hair",
+    "file": "reference\\Softimage-2015-SP2-Hair.png",
+    "source": "User-supplied Softimage 2015 SP2 screenshot",
+    "sha256": "f8a62a6fe2139bd3a5ad6f47a0e06564e5167a6066592dda94105090ccbf207e"
+  }
+]

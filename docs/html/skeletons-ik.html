@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Skeletons, 2D/3D IK Chains &amp; Envelopes — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Animation &amp; Rigging &rsaquo; <strong>Skeletons, 2D/3D IK Chains &amp; Envelopes</strong></span>
+    <a href="../index.html#skeletons-ik" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Skeletons, 2D/3D IK Chains &amp; Envelopes</h1>
+  <p>Create Softimage-style live IK skeleton chains from <code>Animate &gt; Create &gt; Skeleton &gt; Draw 2D Chain</code> or <code>Draw 3D Chain</code>.</p>
+<h2>Softimage Chain Structure</h2>
+<ul>
+  <li>Every chain creates a <code>root</code>, connected deformable chain bones, and an independent tip <strong>Effector (<code>eff</code>)</strong> driving a live Blender IK solver.</li>
+  <li><strong>2D Chains</strong> automatically lock planar hinge axes for predictable limb bending; <strong>3D Chains</strong> allow full ball-joint rotation.</li>
+  <li>Press <kbd>Ctrl</kbd>+<kbd>R</kbd> (or <code>Inspect Chain Properties</code>) to open the <strong>Kinematic Chain &amp; Joint PPG</strong> (IK/FK Blend, Preferred Angle, Stiffness, Rotation Limits, Chain Length).</li>
+  <li>Bind meshes with <code>Animate &gt; Deform &gt; Envelope &gt; Set Envelope</code> (automatically placed in the Animation construction region).</li>
+</ul>
+  <div class="pager"><a href="animation-mixer.html">&larr; Animation Mixer (Alt+0)</a><a href="constraints.html">Constraints, CnsComp &amp; ChldComp &rarr;</a></div>
+</body>
+</html>

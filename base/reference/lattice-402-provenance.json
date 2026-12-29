@@ -1,0 +1,26 @@
+{
+  "native_version": "Softimage 2015 SP2 13.2.163.0",
+  "sources": [
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\c3dlattice.spdl",
+      "sha256": "26a9d4028e8a742db8a051866e1e900bf83cc754ab7f0f5af59b7763d69c6368"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\latticeop.spdl",
+      "sha256": "96e53f9ee0fdb5768b9c656f29dc994cd544c3b092789cbf8bd77e961f6999d1"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\deforms_Lattices.htm",
+      "sha256": "f8b03f10c277ac2631235517b7fe47e812b6c15fea52d05a3a280f5280a24c76"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\GetPrimLattice.html",
+      "sha256": "82323795ab19a53ad9266241c28ddc0b81a82427ac53fb35a1ec3c435fcd03fe"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\X3DObject.AddLattice.html",
+      "sha256": "c43d5beb7919d0a6f4cbe91ebeb4121ab6e79820515ef5236ac48aaf5139a013"
+    }
+  ],
+  "evidence": "Fresh bounded SDK worker; user screenshot used for visual reference; Blender numeric tests and automated desktop captures are distinct from a manual native UI comparison."
+}

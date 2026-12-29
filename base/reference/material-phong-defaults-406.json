@@ -1,0 +1,50 @@
+{
+  "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\phenolib\\spdl\\sibase\\material-phong.spdl",
+  "sha256": "cba1266132f09229f432efe3db878d4f80026850095283720bbdf3349ce61fca",
+  "evidence": "Installed factory SPDL declarations, not a fresh runtime export",
+  "values": {
+    "diffuse_inuse": true,
+    "diffuse": [
+      0.7,
+      0.7,
+      0.7,
+      1.0
+    ],
+    "ambient": [
+      0.3,
+      0.3,
+      0.3,
+      1.0
+    ],
+    "specular_inuse": true,
+    "specular": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "shiny": 50.0,
+    "refract_inuse": true,
+    "transparency": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "index_of_refraction": 1.0,
+    "reflect_inuse": true,
+    "reflectivity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "translucent_inuse": true,
+    "translucency": 0.0,
+    "incand_inuse": true,
+    "incandescence": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "inc_inten": 0.0
+  }
+}

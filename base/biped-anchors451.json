@@ -1,0 +1,400 @@
+{
+  "version": "13.2.163.0",
+  "nominal_native_height": 20,
+  "conversion": "host=(native.x,-native.z,native.y)*height/20",
+  "anchors": {
+    "Root": {
+      "native_name": "cog",
+      "native_position": [
+        0.0,
+        11.752461189747807,
+        -0.3645293548738872
+      ]
+    },
+    "Spine": {
+      "native_name": "SpineBase",
+      "native_position": [
+        0.0,
+        12.266189259384147,
+        -0.6543246405823481
+      ]
+    },
+    "Chest": {
+      "native_name": "RibCageEnd",
+      "native_position": [
+        0.0,
+        16.91822831269596,
+        -0.36463973391731064
+      ]
+    },
+    "Neck": {
+      "native_name": "Neck",
+      "native_position": [
+        0.0,
+        17.913212216234076,
+        -0.4188847781277518
+      ]
+    },
+    "Head": {
+      "native_name": "Head",
+      "native_position": [
+        0.0,
+        19.10719290048004,
+        -0.4369664595312203
+      ]
+    },
+    "Hip.L": {
+      "native_name": "LLeg",
+      "native_position": [
+        0.995733296198532,
+        11.07819179793591,
+        -0.3354660424460815
+      ]
+    },
+    "Knee.L": {
+      "native_name": "LKnee",
+      "native_position": [
+        1.5687419580431312,
+        5.6612148692251765,
+        -0.061357155727339296
+      ]
+    },
+    "Ankle.L": {
+      "native_name": "LFoot1",
+      "native_position": [
+        2.0560430004351855,
+        1.1468105723505655,
+        -0.3107010277976038
+      ]
+    },
+    "Toe.L": {
+      "native_name": "LFoot3",
+      "native_position": [
+        2.0560430004351864,
+        0.19551862608414783,
+        1.3041172240558105
+      ]
+    },
+    "Shoulder.L": {
+      "native_name": "LShoulder",
+      "native_position": [
+        1.9051209508248546,
+        16.892026120737707,
+        -0.3784819568462824
+      ]
+    },
+    "Elbow.L": {
+      "native_name": "LElbow",
+      "native_position": [
+        4.889381486633484,
+        16.825156658702014,
+        -0.6780919884187707
+      ]
+    },
+    "Wrist.L": {
+      "native_name": "LHand",
+      "native_position": [
+        7.884487180599594,
+        16.77139160837131,
+        -0.5155594345828605
+      ]
+    },
+    "Finger1_1.L": {
+      "native_name": "LThumb1",
+      "native_position": [
+        8.414834213690092,
+        16.611636273393053,
+        -0.15777135417609683
+      ]
+    },
+    "Finger1_2.L": {
+      "native_name": "LThumb2",
+      "native_position": [
+        8.656754866398202,
+        16.539730286758363,
+        0.06020847503298643
+      ]
+    },
+    "Finger1_3.L": {
+      "native_name": "LThumb3",
+      "native_position": [
+        8.821003480428207,
+        16.46412778328515,
+        0.16674344866220417
+      ]
+    },
+    "Finger2_1.L": {
+      "native_name": "LIndex1",
+      "native_position": [
+        9.01470321873056,
+        16.786176809226472,
+        -0.2871834866625599
+      ]
+    },
+    "Finger2_2.L": {
+      "native_name": "LIndex2",
+      "native_position": [
+        9.392144692092863,
+        16.776323419529593,
+        -0.2643557756068604
+      ]
+    },
+    "Finger2_3.L": {
+      "native_name": "LIndex3",
+      "native_position": [
+        9.614931107933371,
+        16.766912885741185,
+        -0.2465661628172036
+      ]
+    },
+    "Finger3_1.L": {
+      "native_name": "LMiddle1",
+      "native_position": [
+        9.01614255064166,
+        16.761942376675115,
+        -0.5055083807107801
+      ]
+    },
+    "Finger3_2.L": {
+      "native_name": "LMiddle2",
+      "native_position": [
+        9.39852330008548,
+        16.810652998702828,
+        -0.517411588917104
+      ]
+    },
+    "Finger3_3.L": {
+      "native_name": "LMiddle3",
+      "native_position": [
+        9.670035972656528,
+        16.80036089531926,
+        -0.5379082005074679
+      ]
+    },
+    "Finger4_1.L": {
+      "native_name": "LRing1",
+      "native_position": [
+        8.954236460657087,
+        16.745767592990052,
+        -0.6973352795085432
+      ]
+    },
+    "Finger4_2.L": {
+      "native_name": "LRing2",
+      "native_position": [
+        9.288477467127226,
+        16.74466517450081,
+        -0.8254364636438842
+      ]
+    },
+    "Finger4_3.L": {
+      "native_name": "LRing3",
+      "native_position": [
+        9.504384418756233,
+        16.743395286289747,
+        -0.8901030274386226
+      ]
+    },
+    "Finger5_1.L": {
+      "native_name": "LPinky1",
+      "native_position": [
+        8.85364389775735,
+        16.636569151639634,
+        -0.8870041921112756
+      ]
+    },
+    "Finger5_2.L": {
+      "native_name": "LPinky2",
+      "native_position": [
+        9.135554853521713,
+        16.661028063308855,
+        -1.0635972157867701
+      ]
+    },
+    "Finger5_3.L": {
+      "native_name": "LPinky3",
+      "native_position": [
+        9.27386543991852,
+        16.671510203666358,
+        -1.1476678758010275
+      ]
+    },
+    "Hip.R": {
+      "native_name": "RLeg",
+      "native_position": [
+        -0.9957332961985391,
+        11.0781917979359,
+        -0.335466042446082
+      ]
+    },
+    "Knee.R": {
+      "native_name": "RKnee",
+      "native_position": [
+        -1.5687419580431265,
+        5.661214869225164,
+        -0.06135715572733912
+      ]
+    },
+    "Ankle.R": {
+      "native_name": "RFoot1",
+      "native_position": [
+        -2.056043000435244,
+        1.1468105723505069,
+        -0.310701027797606
+      ]
+    },
+    "Toe.R": {
+      "native_name": "RFoot3",
+      "native_position": [
+        -2.0560430004353374,
+        0.19551862608409382,
+        1.3041172240557999
+      ]
+    },
+    "Shoulder.R": {
+      "native_name": "RShoulder",
+      "native_position": [
+        -1.9051209508248474,
+        16.892026120737704,
+        -0.37848195684628183
+      ]
+    },
+    "Elbow.R": {
+      "native_name": "RElbow",
+      "native_position": [
+        -4.889381486633516,
+        16.825156658702085,
+        -0.6780919884187708
+      ]
+    },
+    "Wrist.R": {
+      "native_name": "RHand",
+      "native_position": [
+        -7.88448718059984,
+        16.77139160837173,
+        -0.5155594345828591
+      ]
+    },
+    "Finger1_1.R": {
+      "native_name": "RThumb1",
+      "native_position": [
+        -8.41483421369009,
+        16.611636273393064,
+        -0.15777135417609706
+      ]
+    },
+    "Finger1_2.R": {
+      "native_name": "RThumb2",
+      "native_position": [
+        -8.656754866398202,
+        16.539730286758367,
+        0.060208475032986264
+      ]
+    },
+    "Finger1_3.R": {
+      "native_name": "RThumb3",
+      "native_position": [
+        -8.821003480428205,
+        16.464127783285157,
+        0.16674344866220395
+      ]
+    },
+    "Finger2_1.R": {
+      "native_name": "RIndex1",
+      "native_position": [
+        -9.014703218730695,
+        16.786176809226554,
+        -0.28718348666255866
+      ]
+    },
+    "Finger2_2.R": {
+      "native_name": "RIndex2",
+      "native_position": [
+        -9.392144692092863,
+        16.776323419529586,
+        -0.2643557756068606
+      ]
+    },
+    "Finger2_3.R": {
+      "native_name": "RIndex3",
+      "native_position": [
+        -9.61493110793363,
+        16.766912885740798,
+        -0.2465661628172586
+      ]
+    },
+    "Finger3_1.R": {
+      "native_name": "RMiddle1",
+      "native_position": [
+        -9.016142550641712,
+        16.761942376675357,
+        -0.5055083807107811
+      ]
+    },
+    "Finger3_2.R": {
+      "native_name": "RMiddle2",
+      "native_position": [
+        -9.39852330008548,
+        16.81065299870285,
+        -0.5174115889171041
+      ]
+    },
+    "Finger3_3.R": {
+      "native_name": "RMiddle3",
+      "native_position": [
+        -9.670035972656631,
+        16.800360895319113,
+        -0.5379082005074913
+      ]
+    },
+    "Finger4_1.R": {
+      "native_name": "RRing1",
+      "native_position": [
+        -8.954236460657171,
+        16.745767592990223,
+        -0.6973352795085657
+      ]
+    },
+    "Finger4_2.R": {
+      "native_name": "RRing2",
+      "native_position": [
+        -9.288477467127228,
+        16.7446651745008,
+        -0.8254364636438846
+      ]
+    },
+    "Finger4_3.R": {
+      "native_name": "RRing3",
+      "native_position": [
+        -9.504384418755887,
+        16.743395286289882,
+        -0.8901030274385807
+      ]
+    },
+    "Finger5_1.R": {
+      "native_name": "RPinky1",
+      "native_position": [
+        -8.8536438977574,
+        16.636569151639783,
+        -0.887004192111275
+      ]
+    },
+    "Finger5_2.R": {
+      "native_name": "RPinky2",
+      "native_position": [
+        -9.135554853521715,
+        16.66102806330887,
+        -1.0635972157867695
+      ]
+    },
+    "Finger5_3.R": {
+      "native_name": "RPinky3",
+      "native_position": [
+        -9.273865439918938,
+        16.6715102036658,
+        -1.1476678758010022
+      ]
+    }
+  },
+  "scope": "Subset of measured control positions only; original guide410items, full native rig/controls/hierarchy and calibration are not reproduced"
+}

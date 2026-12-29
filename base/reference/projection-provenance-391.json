@@ -1,0 +1,33 @@
+{
+  "native_version": "Softimage 2015 SP2 13.2.163.0",
+  "files": [
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\CreateProjection.html",
+      "sha256": "d5d721d208867b949dac1155d889d470765d8e84f81514359d75e388514e5437"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\siTxtCreationType.html",
+      "sha256": "564dd8d26aacf852810ca1ed9041ce9eba31d40b73cba3fde63ee654d437f5db"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\siTxtDefaultCreationType.html",
+      "sha256": "a9dac92c2454bfeeb980b09460ae4be00c2b119f2227002087775b51abe3fe85"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\siTxtProjFitMethod.html",
+      "sha256": "2f0c1c1a73902d602540350de40e0927420b8e5319f6476e993c9c80889a253f"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\DSScripts\\Texture.vbs",
+      "sha256": "74e3d3f91667f02eebd9e2bd233566f550612481388ba2715bf9ff24e3cfc8fa"
+    },
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\c3duvprojectiondef.spdl",
+      "sha256": "0438a8ce11dd71805c283f9c72ef953c4d023ea8f1f2111614e92e786a198720"
+    }
+  ],
+  "native_command": "CreateProjection",
+  "object_relative_fitting": 2,
+  "polygon_uv_fallback": 4,
+  "settings_scope": "Factory/default coordinate generation only; native SRT/support/editor not implemented"
+}

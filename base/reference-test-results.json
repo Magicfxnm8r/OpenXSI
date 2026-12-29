@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "version": [
+    0,
+    416,
+    0
+  ],
+  "checks": [
+    "Export selected geometry to new library",
+    "Linked instance and recoverable hidden original",
+    "Library preserves geometry",
+    "Offload collection instance",
+    "Restore collection instance",
+    "Reload real linked library",
+    "Empty transform delta recorded",
+    "Export transform snapshot",
+    "Import transform snapshot",
+    "Delta restores transform",
+    "Referenced collection made local",
+    "Appended geometry is local",
+    "Resolution collection switch RESOLUTION_2",
+    "Resolution collection switch RESOLUTION_3",
+    "Existing delta preserved",
+    "Existing library preserved",
+    "Empty referenced model placeholder",
+    "Empty reference resolves to real collection",
+    "Point Oven counterpart loads MDD cache",
+    "MDD cache evaluates the expected second-frame vertex positions"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "version": "0.417",
+  "conforms": false,
+  "cases": [
+    {
+      "mode": "MODELING",
+      "base_vertices_changed": true,
+      "shape_key_count": 0,
+      "modifier_order": [
+        "First",
+        "Second"
+      ],
+      "region_tags": {
+        "First": "MODELING",
+        "Second": "MODELING"
+      }
+    },
+    {
+      "mode": "SHAPE",
+      "base_vertices_changed": true,
+      "shape_key_count": 0,
+      "modifier_order": [
+        "First",
+        "Second"
+      ],
+      "region_tags": {
+        "First": "SHAPE",
+        "Second": "MODELING"
+      }
+    },
+    {
+      "mode": "ANIMATION",
+      "base_vertices_changed": true,
+      "shape_key_count": 0,
+      "modifier_order": [
+        "First",
+        "Second"
+      ],
+      "region_tags": {
+        "First": "ANIMATION",
+        "Second": "MODELING"
+      }
+    },
+    {
+      "mode": "SECONDARY",
+      "base_vertices_changed": true,
+      "shape_key_count": 0,
+      "modifier_order": [
+        "First",
+        "Second"
+      ],
+      "region_tags": {
+        "First": "SECONDARY",
+        "Second": "MODELING"
+      }
+    }
+  ],
+  "shape_manager": {
+    "popup_path_reached": true,
+    "mode_after_open": "MODELING",
+    "evidence": "Called actual invoke path with a stub popup host; no desktop or native Softimage replay"
+  },
+  "checks_completed": 9,
+  "evidence": {
+    "user_image": {
+      "path": "C:\\Users\\Steve\\AppData\\Local\\Temp\\codex-clipboard-3748230e-c9d3-47eb-8f8e-8e771ff0b4d6.png",
+      "sha256": "fc120a80d3115d9b9f3587dc1fbeb1e3f48c55c4d3335d3daa80ac5d7eb7ce3d"
+    },
+    "inspected_sources": {
+      "main_menu_bar.py": "7795edc99a3d27aa614a5aeafbb4e55dcf53e02d54aa065d4fa46efe2f232854",
+      "animate_tools.py": "aaaeab96d6edab216f3b5cda94830f7105ae894caaa86b325ef98d1ecfb421c3",
+      "xsi_explorer.py": "afe1ef87ec42595a7ad909c3b10054d1c990ca882a186dbc643fa78987a71002",
+      "scene_explorer.py": "a2e7432a99d8a710a589a575948e2e6f6057b11de520dbac7fe9c84d6bcfb134"
+    },
+    "fresh_native_replay": false,
+    "release_modified": false
+  }
+}

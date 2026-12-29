@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OpenXSI 0.647 — Offline Documentation</title>
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span>OpenXSI Documentation</span>
+      <span class="brand-badge">0.647 &bull; Offline Help</span>
+    </div>
+    <div class="search-wrap">
+      <span class="search-icon">&#128269;</span>
+      <input id="docSearch" type="search" placeholder="Search OpenXSI docs (e.g. Render Region, Redshift, IK, Material, Z zoom)..." autocomplete="off">
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Documentation Contents">
+    <div class="toc-group">
+      <button class="toc-group-btn" type="button"><span class="toc-arrow">&#9660;</span>Getting Started</button>
+      <ul class="toc-list">
+        <li><a href="#welcome" data-slug="welcome">Welcome to OpenXSI</a></li>
+        <li><a href="#installation" data-slug="installation">Installation, Distribution &amp; Licensing</a></li>
+        <li><a href="#project-manager" data-slug="project-manager">Project Manager &amp; Folder Structure</a></li>
+        <li><a href="#scn-import" data-slug="scn-import">Importing Softimage .scn Scenes</a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <button class="toc-group-btn" type="button"><span class="toc-arrow">&#9660;</span>Interface &amp; Navigation</button>
+      <ul class="toc-list">
+        <li><a href="#interface-overview" data-slug="interface-overview">Interface Overview</a></li>
+        <li><a href="#viewport-navigation" data-slug="viewport-navigation">Viewport Navigation &amp; Visibility</a></li>
+        <li><a href="#xsi-explorer" data-slug="xsi-explorer">XSI Explorer &amp; Scene Search</a></li>
+        <li><a href="#property-editors" data-slug="property-editors">Property Editors (PPGs) &amp; History Navigation</a></li>
+        <li><a href="#keyboard-shortcuts" data-slug="keyboard-shortcuts">Keyboard Shortcuts Reference</a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <button class="toc-group-btn" type="button"><span class="toc-arrow">&#9660;</span>Modeling &amp; Construction History</button>
+      <ul class="toc-list">
+        <li><a href="#modeling-workflow" data-slug="modeling-workflow">Modeling Workflow, Primitives &amp; Freeze</a></li>
+        <li><a href="#construction-history" data-slug="construction-history">Construction History Operator Stack</a></li>
+        <li><a href="#texture-editor" data-slug="texture-editor">Texture Editor (Alt+7) &amp; UV Tools</a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <button class="toc-group-btn" type="button"><span class="toc-arrow">&#9660;</span>Materials, Shaders &amp; Redshift</button>
+      <ul class="toc-list">
+        <li><a href="#material-manager" data-slug="material-manager">Material Manager &amp; Image Clips</a></li>
+        <li><a href="#render-tree" data-slug="render-tree">Render Tree Authoring</a></li>
+        <li><a href="#redshift-materials" data-slug="redshift-materials">Redshift 3.0.67 Material Shaders</a></li>
+        <li><a href="#redshift-utilities" data-slug="redshift-utilities">Redshift Utility &amp; Texture Shaders</a></li>
+        <li><a href="#redshift-deprecated" data-slug="redshift-deprecated">Deprecated Redshift Shaders &amp; Migration</a></li>
+        <li><a href="#image-clips" data-slug="image-clips">Image Clips, .pic Files &amp; Color Profiles</a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <button class="toc-group-btn" type="button"><span class="toc-arrow">&#9660;</span>Lighting, Rendering &amp; Passes</button>
+      <ul class="toc-list">
+        <li><a href="#render-region" data-slug="render-region">Render Region (Q) &amp; Render Preview</a></li>
+        <li><a href="#render-passes" data-slug="render-passes">Render Passes &amp; Partition Overrides</a></li>
+        <li><a href="#redshift-environment" data-slug="redshift-environment">Redshift Environment Shader</a></li>
+        <li><a href="#redshift-lights" data-slug="redshift-lights">Redshift &amp; Softimage Lights</a></li>
+        <li><a href="#redshift-matte" data-slug="redshift-matte">Redshift Matte Properties &amp; Shadow Catcher</a></li>
+        <li><a href="#redshift-mesh" data-slug="redshift-mesh">Redshift Mesh Parameters (Tessellation &amp; Displacement)</a></li>
+        <li><a href="#redshift-options" data-slug="redshift-options">Render Options, Cycles GPU &amp; Color Management</a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <button class="toc-group-btn" type="button"><span class="toc-arrow">&#9660;</span>Animation &amp; Rigging</button>
+      <ul class="toc-list">
+        <li><a href="#playback-timeline" data-slug="playback-timeline">Timeline, Playback &amp; Keying (KP/L)</a></li>
+        <li><a href="#animation-editor" data-slug="animation-editor">Animation Editor (FCurve &amp; Dopesheet)</a></li>
+        <li><a href="#animation-mixer" data-slug="animation-mixer">Animation Mixer (Alt+0)</a></li>
+        <li><a href="#skeletons-ik" data-slug="skeletons-ik">Skeletons, 2D/3D IK Chains &amp; Envelopes</a></li>
+        <li><a href="#constraints" data-slug="constraints">Constraints, CnsComp &amp; ChldComp</a></li>
+        <li><a href="#shape-manager" data-slug="shape-manager">Shape Manager (Blendshapes / Shape Keys)</a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <button class="toc-group-btn" type="button"><span class="toc-arrow">&#9660;</span>ICE, Simulation, Hair &amp; Face Robot</button>
+      <ul class="toc-list">
+        <li><a href="#ice-and-particles" data-slug="ice-and-particles">ICE Tree, Point Clouds &amp; Simulation</a></li>
+        <li><a href="#hair-and-facerobot" data-slug="hair-and-facerobot">Hair, Cloth &amp; Face Robot</a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <button class="toc-group-btn" type="button"><span class="toc-arrow">&#9660;</span>Reference &amp; Scripting</button>
+      <ul class="toc-list">
+        <li><a href="#menu-reference" data-slug="menu-reference">Complete 13-Root Menu Reference</a></li>
+        <li><a href="#python-sdk" data-slug="python-sdk">Python Scripting &amp; Command History</a></li>
+      </ul>
+    </div>
+    </nav>
+    <iframe id="docFrame" class="content-frame" title="OpenXSI Documentation Content" src="html/welcome.html"></iframe>
+  </div>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/docs.js"></script>
+</body>
+</html>

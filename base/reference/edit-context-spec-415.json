@@ -1,0 +1,199 @@
+{
+  "evidence": "User Softimage screenshots; transcription, not a new live native replay",
+  "sources": [
+    {
+      "path": "C:\\Users\\Steve\\AppData\\Local\\Temp\\codex-clipboard-babb9846-cf6e-458a-928c-bf1d58e276ff.png",
+      "sha256": "e3076ca20c1f3dba063dc76bd91d2fe03f6a351284b9f97319906cd8253483b1"
+    },
+    {
+      "path": "C:\\Users\\Steve\\AppData\\Local\\Temp\\codex-clipboard-dc273edd-22a4-4cb9-86a2-d4595b608056.png",
+      "sha256": "46fb55914c1f4c8558c33ff9419dd5c6183e687f977cd453bd77e53f549ad4f6"
+    },
+    {
+      "path": "C:\\Users\\Steve\\AppData\\Local\\Temp\\codex-clipboard-751c4192-57e7-4b2d-a81d-c633ef906177.png",
+      "sha256": "fcd79c2334ed00755bacbbe8a88621a20594299d187bf4bc5b0cec65774098e8"
+    }
+  ],
+  "rows": [
+    [
+      "branch",
+      "Duplicate/Instantiate",
+      "Edit/Duplicate/Instantiate",
+      ""
+    ],
+    [
+      "command",
+      "Duplicate/Instantiate Options...",
+      "Edit/Duplicate/Instantiate Options...",
+      ""
+    ],
+    [
+      "separator",
+      "",
+      "",
+      ""
+    ],
+    [
+      "command",
+      "Create Transform Group",
+      "Edit/Create Transform Group",
+      "Shift+/"
+    ],
+    [
+      "command",
+      "Remove Transform Group",
+      "Edit/Remove Transform Group",
+      "Ctrl+Shift+/"
+    ],
+    [
+      "separator",
+      "",
+      "",
+      ""
+    ],
+    [
+      "command",
+      "Create Group",
+      "Edit/Create Group",
+      "Ctrl+G"
+    ],
+    [
+      "command",
+      "Add to Group",
+      "Edit/Add to Group",
+      ""
+    ],
+    [
+      "command",
+      "Remove from Group",
+      "Edit/Remove from Group",
+      ""
+    ],
+    [
+      "command",
+      "Remove Group",
+      "Edit/Remove Group",
+      "Ctrl+Shift+G"
+    ],
+    [
+      "separator",
+      "",
+      "",
+      ""
+    ],
+    [
+      "command",
+      "Create Cluster",
+      "Edit/Create Cluster",
+      "Ctrl+L"
+    ],
+    [
+      "command",
+      "Create Cluster with Center",
+      "Edit/Create Cluster with Center",
+      ""
+    ],
+    [
+      "command",
+      "Create Non-Overlapping Cluster",
+      "Edit/Create Non-Overlapping Cluster",
+      ""
+    ],
+    [
+      "command",
+      "Add to Cluster",
+      "Edit/Add to Cluster",
+      ""
+    ],
+    [
+      "command",
+      "Remove Cluster",
+      "Edit/Remove Cluster",
+      "Ctrl+Shift+L"
+    ],
+    [
+      "command",
+      "Remove from Cluster",
+      "Edit/Remove from Cluster",
+      ""
+    ],
+    [
+      "separator",
+      "",
+      "",
+      ""
+    ],
+    [
+      "branch",
+      "Model",
+      "Edit/Model",
+      ""
+    ],
+    [
+      "branch",
+      "Operator",
+      "Edit/Operator",
+      ""
+    ],
+    [
+      "separator",
+      "",
+      "",
+      ""
+    ],
+    [
+      "command",
+      "Delete All",
+      "Edit/Delete All",
+      ""
+    ],
+    [
+      "command",
+      "Delete Selected",
+      "Edit/Delete Selected",
+      ""
+    ],
+    [
+      "command",
+      "Delete Selected Permanent",
+      "Edit/Delete Selected Permanent",
+      "Shift+Delete"
+    ],
+    [
+      "separator",
+      "",
+      "",
+      ""
+    ],
+    [
+      "command",
+      "Info Scene...",
+      "Edit/Info Scene...",
+      "Ctrl+Enter"
+    ],
+    [
+      "command",
+      "Info Selection...",
+      "Edit/Info Selection...",
+      "Shift+Enter"
+    ],
+    [
+      "command",
+      "Info Geometry...",
+      "Edit/Info Geometry...",
+      ""
+    ],
+    [
+      "separator",
+      "",
+      "",
+      ""
+    ],
+    [
+      "pending",
+      "Properties",
+      "",
+      ""
+    ]
+  ]
+}

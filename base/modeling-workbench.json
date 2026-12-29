@@ -1,0 +1,452 @@
+[
+  {
+    "action": "BIRAIL",
+    "label": "Birail",
+    "group": "Construction",
+    "require": "RAILS",
+    "note": "Sampled polygon guided extrusion: active open profile plus two open rails. Endpoint pairing uses proximity; sources retained. No native NURBS history or isoline picking.",
+    "native": "Model/Create/Poly. Mesh/Birail",
+    "build": 236
+  },
+  {
+    "action": "BIRAIL",
+    "label": "Birail",
+    "group": "Construction",
+    "require": "RAILS",
+    "note": "Sampled polygon guided extrusion: active open profile plus two open rails. Endpoint pairing uses proximity; sources retained. No native NURBS history or isoline picking.",
+    "native": "Model/Create/Surf. Mesh/Birail",
+    "build": 237
+  },
+  {
+    "action": "REV_CURVE",
+    "label": "Revolution Around Curve",
+    "group": "Construction",
+    "require": "TWO_CURVES",
+    "note": "Static polygon revolution: active profile points rotate around their nearest sampled axis segment. Full 360 degrees; sources retained. Native curved-axis parameterization is not established.",
+    "native": "Model/Create/Poly. Mesh/Revolution Around Curve",
+    "build": 238
+  },
+  {
+    "action": "REV_CURVE",
+    "label": "Revolution Around Curve",
+    "group": "Construction",
+    "require": "TWO_CURVES",
+    "note": "Static polygon revolution: active profile points rotate around their nearest sampled axis segment. Full 360 degrees; sources retained. Native curved-axis parameterization is not established.",
+    "native": "Model/Create/Surf. Mesh/Revolution Around Curve",
+    "build": 239
+  },
+  {
+    "action": "RESAMPLE",
+    "label": "Resample by Arc Length",
+    "group": "Curves",
+    "require": "CURVE",
+    "note": "Create a uniformly spaced sampled poly curve; sources retained.",
+    "native": "",
+    "build": 240
+  },
+  {
+    "action": "SIMPLIFY",
+    "label": "Simplify by Deviation",
+    "group": "Curves",
+    "require": "CURVE",
+    "note": "Create a poly curve simplified by world-space Ramer-Douglas-Peucker tolerance.",
+    "native": "",
+    "build": 241
+  },
+  {
+    "action": "SMOOTH",
+    "label": "Smooth with Fixed Ends",
+    "group": "Curves",
+    "require": "CURVE",
+    "note": "Create a Laplacian-smoothed sampled curve with fixed open endpoints.",
+    "native": "",
+    "build": 242
+  },
+  {
+    "action": "EXTEND",
+    "label": "Extend Both Ends",
+    "group": "Curves",
+    "require": "OPEN_CURVE",
+    "note": "Extend a sampled open curve along its endpoint tangents.",
+    "native": "",
+    "build": 243
+  },
+  {
+    "action": "PROJECT",
+    "label": "Project onto Mesh",
+    "group": "Curves",
+    "require": "CURVE_MESH",
+    "note": "Project sampled active curve points to the nearest point on the other selected mesh.",
+    "native": "",
+    "build": 244
+  },
+  {
+    "action": "OFFSET",
+    "label": "Offset in Plane",
+    "group": "Curves",
+    "require": "OPEN_CURVE",
+    "note": "Offset an open sampled curve in the plane perpendicular to the selected axis; source must be planar.",
+    "native": "",
+    "build": 245
+  },
+  {
+    "action": "RIBBON",
+    "label": "Ribbon from Curve",
+    "group": "Curves",
+    "require": "OPEN_CURVE",
+    "note": "Create a constant-width sampled ribbon using the selected up axis; rejects parallel tangent/up directions.",
+    "native": "",
+    "build": 246
+  },
+  {
+    "action": "LENGTH",
+    "label": "Measure Curve Length",
+    "group": "Curves",
+    "require": "CURVE",
+    "note": "Report evaluated sampled world-space length without changing source geometry.",
+    "native": "",
+    "build": 247
+  },
+  {
+    "action": "SPLINES",
+    "label": "Copy Splines Separately",
+    "group": "Curves",
+    "require": "MULTI_CURVE",
+    "note": "Copy each selected active curve spline into a separate object, retaining source and control data.",
+    "native": "",
+    "build": 248
+  },
+  {
+    "action": "DIRECTION",
+    "label": "Align Curve Directions",
+    "group": "Curves",
+    "require": "CURVES",
+    "note": "Create sampled curve copies with direction matched to the active curve tangent.",
+    "native": "",
+    "build": 249
+  },
+  {
+    "action": "ENDPOINTS",
+    "label": "Mark Curve Endpoints",
+    "group": "Curves",
+    "require": "OPEN_CURVE",
+    "note": "Create two named world-space empty markers at evaluated curve endpoints.",
+    "native": "",
+    "build": 250
+  },
+  {
+    "action": "TANGENTS",
+    "label": "Tangent Lines",
+    "group": "Curves",
+    "require": "CURVE",
+    "note": "Create a wire mesh displaying sampled normalized tangent vectors, scaled by Amount.",
+    "native": "",
+    "build": 251
+  },
+  {
+    "action": "ARCLENGTH",
+    "label": "Arc Length Attribute",
+    "group": "Curves",
+    "require": "CURVE",
+    "note": "Create a sampled edge mesh with cumulative world-space arc length on points.",
+    "native": "",
+    "build": 252
+  },
+  {
+    "action": "CURVATURE",
+    "label": "Curvature Attribute",
+    "group": "Curves",
+    "require": "CURVE",
+    "note": "Create a sampled edge mesh with discrete turning-angle per unit arc length on points.",
+    "native": "",
+    "build": 253
+  },
+  {
+    "action": "FRAMES",
+    "label": "Transport Frame Lines",
+    "group": "Curves",
+    "require": "OPEN_CURVE",
+    "note": "Create wire axes from a parallel-transport frame along the sampled open curve.",
+    "native": "",
+    "build": 254
+  },
+  {
+    "action": "POINTS",
+    "label": "Sample Points",
+    "group": "Curves",
+    "require": "CURVE",
+    "note": "Create a vertex-only mesh sampled uniformly along the active curve.",
+    "native": "",
+    "build": 255
+  },
+  {
+    "action": "BOUNDARY_CURVES",
+    "label": "Boundary Curves",
+    "group": "Mesh Output",
+    "require": "MESH",
+    "note": "Copy each closed or open mesh boundary chain into poly curves; branch vertices are rejected.",
+    "native": "",
+    "build": 256
+  },
+  {
+    "action": "SHARP_CURVES",
+    "label": "Sharp Edge Wires",
+    "group": "Mesh Output",
+    "require": "MESH",
+    "note": "Create a wire mesh from evaluated edges exceeding the chosen dihedral angle.",
+    "native": "",
+    "build": 257
+  },
+  {
+    "action": "FACE_CENTERS",
+    "label": "Face Center Points",
+    "group": "Mesh Output",
+    "require": "MESH",
+    "note": "Create a point mesh at world-space evaluated face centers.",
+    "native": "",
+    "build": 258
+  },
+  {
+    "action": "FACE_NORMALS",
+    "label": "Face Normal Lines",
+    "group": "Mesh Output",
+    "require": "MESH",
+    "note": "Create wire lines from evaluated face centers along world-space face normals.",
+    "native": "",
+    "build": 259
+  },
+  {
+    "action": "VERTEX_NORMALS",
+    "label": "Vertex Normal Lines",
+    "group": "Mesh Output",
+    "require": "MESH",
+    "note": "Create wire lines along world-space evaluated vertex normals.",
+    "native": "",
+    "build": 260
+  },
+  {
+    "action": "QUALITY",
+    "label": "Mesh Quality Report",
+    "group": "Mesh Checks",
+    "require": "MESH",
+    "note": "Report topology counts, area, boundary and nonmanifold edges; no geometry changes.",
+    "native": "",
+    "build": 261
+  },
+  {
+    "action": "SELECT_BOUNDARY",
+    "label": "Select Boundary Edges",
+    "group": "Mesh Checks",
+    "require": "LOCAL_MESH",
+    "note": "Select boundary edges on the active original mesh and enter Edit mode.",
+    "native": "",
+    "build": 262
+  },
+  {
+    "action": "SELECT_NONMANIFOLD",
+    "label": "Select Nonmanifold Edges",
+    "group": "Mesh Checks",
+    "require": "LOCAL_MESH",
+    "note": "Select edges with other than two incident faces on the original mesh and enter Edit mode.",
+    "native": "",
+    "build": 263
+  },
+  {
+    "action": "SELECT_AREA",
+    "label": "Select Small Faces",
+    "group": "Mesh Checks",
+    "require": "LOCAL_MESH",
+    "note": "Select original faces whose world-space area is at most Tolerance.",
+    "native": "",
+    "build": 264
+  },
+  {
+    "action": "SELECT_LOOSE",
+    "label": "Select Isolated Vertices",
+    "group": "Mesh Checks",
+    "require": "LOCAL_MESH",
+    "note": "Select original vertices without incident edges and enter Edit mode.",
+    "native": "",
+    "build": 265
+  },
+  {
+    "action": "SELECT_DUPLICATES",
+    "label": "Select Coincident Vertices",
+    "group": "Mesh Checks",
+    "require": "LOCAL_MESH",
+    "note": "Select original vertices with another vertex within world-space Tolerance; no welding.",
+    "native": "",
+    "build": 266
+  },
+  {
+    "action": "SELECT_SKINNY",
+    "label": "Select Skinny Triangles",
+    "group": "Mesh Checks",
+    "require": "LOCAL_MESH",
+    "note": "Select triangular faces whose normalized area quality is below Tolerance (0\u20131).",
+    "native": "",
+    "build": 267
+  },
+  {
+    "action": "SELECT_SHARP",
+    "label": "Select Sharp Edges",
+    "group": "Mesh Checks",
+    "require": "LOCAL_MESH",
+    "note": "Select original edges exceeding the chosen dihedral angle.",
+    "native": "",
+    "build": 268
+  },
+  {
+    "action": "ISLANDS",
+    "label": "Island ID Attribute",
+    "group": "Mesh Attributes",
+    "require": "LOCAL_MESH",
+    "note": "Store connected vertex-island indices in a point integer attribute.",
+    "native": "",
+    "build": 269
+  },
+  {
+    "action": "EDGE_LENGTH",
+    "label": "Edge Length Attribute",
+    "group": "Mesh Attributes",
+    "require": "LOCAL_MESH",
+    "note": "Store world-space edge lengths in an edge float attribute.",
+    "native": "",
+    "build": 270
+  },
+  {
+    "action": "FACE_AREA",
+    "label": "Face Area Attribute",
+    "group": "Mesh Attributes",
+    "require": "LOCAL_MESH",
+    "note": "Store world-space evaluated original-face areas in a face float attribute; modifiers excluded.",
+    "native": "",
+    "build": 271
+  },
+  {
+    "action": "CORNER_ANGLE",
+    "label": "Corner Angle Attribute",
+    "group": "Mesh Attributes",
+    "require": "LOCAL_MESH",
+    "note": "Store world-space polygon interior corner angles in a corner float attribute.",
+    "native": "",
+    "build": 272
+  },
+  {
+    "action": "VALENCE",
+    "label": "Vertex Valence Attribute",
+    "group": "Mesh Attributes",
+    "require": "LOCAL_MESH",
+    "note": "Store original incident-edge counts in a point integer attribute.",
+    "native": "",
+    "build": 273
+  },
+  {
+    "action": "BOUNDARY_DISTANCE",
+    "label": "Distance from Boundary",
+    "group": "Mesh Attributes",
+    "require": "LOCAL_MESH",
+    "note": "Store shortest edge-path world-space distance to any boundary vertex; unreachable vertices use -1.",
+    "native": "",
+    "build": 274
+  },
+  {
+    "action": "PLANARITY",
+    "label": "Face Planarity Attribute",
+    "group": "Mesh Attributes",
+    "require": "LOCAL_MESH",
+    "note": "Store maximum world-space vertex distance from each polygon plane.",
+    "native": "",
+    "build": 275
+  },
+  {
+    "action": "SURFACE_U",
+    "label": "U Control Curves",
+    "group": "Surfaces",
+    "require": "SURFACE",
+    "note": "Copy NURBS surface control rows as poly curves; these are control rows, not evaluated isocurves.",
+    "native": "",
+    "build": 276
+  },
+  {
+    "action": "SURFACE_V",
+    "label": "V Control Curves",
+    "group": "Surfaces",
+    "require": "SURFACE",
+    "note": "Copy NURBS surface control columns as poly curves; these are control columns, not evaluated isocurves.",
+    "native": "",
+    "build": 277
+  },
+  {
+    "action": "SURFACE_CAGE",
+    "label": "Surface Control Cage",
+    "group": "Surfaces",
+    "require": "SURFACE",
+    "note": "Create a wire mesh from surface control rows and columns in world coordinates.",
+    "native": "",
+    "build": 278
+  },
+  {
+    "action": "SURFACE_CORNERS",
+    "label": "Surface Corner Markers",
+    "group": "Surfaces",
+    "require": "SURFACE",
+    "note": "Create named empties at four control-grid corners per NURBS patch.",
+    "native": "",
+    "build": 279
+  },
+  {
+    "action": "SURFACE_BOUNDS",
+    "label": "Surface Patch Bounds",
+    "group": "Surfaces",
+    "require": "SURFACE",
+    "note": "Create world-axis aligned wire bounding boxes of each patch control grid.",
+    "native": "",
+    "build": 280
+  },
+  {
+    "action": "ISLAND_COPIES",
+    "label": "Copy Mesh Islands",
+    "group": "Mesh Output",
+    "require": "MESH",
+    "note": "Create one mesh per evaluated vertex-connected island; source retained; attributes excluded.",
+    "native": "",
+    "build": 281
+  },
+  {
+    "action": "CENTROID",
+    "label": "Closed Volume Centroid",
+    "group": "Mesh Output",
+    "require": "MESH",
+    "note": "Create a world-space centroid marker from signed tetrahedral volumes of a closed manifold mesh.",
+    "native": "",
+    "build": 282
+  },
+  {
+    "action": "BOUNDS",
+    "label": "Evaluated Bounds",
+    "group": "Mesh Output",
+    "require": "MESH",
+    "note": "Create a world-axis aligned wire bounding box around evaluated mesh geometry.",
+    "native": "",
+    "build": 283
+  },
+  {
+    "action": "SURFACE_REPORT",
+    "label": "Surface Patch Report",
+    "group": "Surfaces",
+    "require": "SURFACE",
+    "note": "Report NURBS patch dimensions, degrees and cyclic flags; no geometry changes.",
+    "native": "",
+    "build": 284
+  },
+  {
+    "action": "SOURCES",
+    "label": "Select Construction Sources",
+    "group": "Construction",
+    "require": "RESULT",
+    "note": "Select surviving original source objects recorded on an OpenXSI modeling-tool output.",
+    "native": "",
+    "build": 285
+  }
+]

@@ -1,0 +1,1340 @@
+﻿Softimage reference menu path,OpenXSI 0.423 status,Implementation / note
+Animate/Actions/Apply/Action,Blender command equivalent,Assign an existing Blender object action
+Animate/Actions/Apply/Paste Action...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Actions/Apply/Reconnect Animation Mixer,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Actions/Store/Animated Parameters - Fcurves,Blender command equivalent,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Animated Parameters - Fcurves & Expressions,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Actions/Store/Character Key Set - Animation or Current Values,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Actions/Store/Character Key Set - Current Values,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Actions/Store/Character Key Set - Fcurves,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Actions/Store/Keyable Parameters - All Sources,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Actions/Store/Keyable Parameters - Animation or Current Values,Blender command equivalent,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Keyable Parameters - Current Values,Blender command equivalent,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Keyable Parameters - Fcurves,Blender command equivalent,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Local Transformations - Animation or Current Values,Blender command equivalent,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Marked Parameters - All Sources,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Actions/Store/Marked Parameters - Animation or Current Values,Blender command equivalent,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Marked Parameters - Current Values,Blender command equivalent,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Marked Parameters - Fcurves,Blender command equivalent,Store selected active-object channels into a separate slotted Blender action; preserve the assigned action. Fcurves copy active-slot keys/modifiers; mixed adds static channels. No native mixer source.
+Animate/Actions/Store/Transformations - All Sources,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Actions/Store/Transformations - Current Values,Blender command equivalent,Copy current SRT into a separate saved Blender action
+Animate/Actions/Store/Transformations - Fcurves,Blender command equivalent,"Copy the active Blender action, including its channels"
+Animate/Actions/Templates/Create Connection Template,Blender command equivalent,Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.
+Animate/Actions/Templates/Create Empty Cnx Template,Blender command equivalent,Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.
+Animate/Actions/Templates/Create Empty Value Template,Blender command equivalent,Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.
+Animate/Actions/Templates/Create Value Template,Blender command equivalent,Store named scene-local connection/value template metadata for explicit marked channels; not an XSI mixer template or automatic retargeter.
+Animate/Create/Character/Biped - Define Step Marks,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Biped - Deform Motion,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Biped Dog Leg Guide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Biped Guide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Biped Tags/Center of Gravity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Biped Tags/Left Foot,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Biped Tags/Right Foot,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Constraints Outside Model Boundaries/Activate,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Constraints Outside Model Boundaries/Deactivate,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Constraints Outside Model Boundaries/Remove,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Constraints Outside Model Boundaries/Select,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Hierarchy from Guide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Quadruped Guide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Rig from Biped Dog Leg Guide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Rig from Biped Guide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Character/Rig from Quadruped Guide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Blend,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Draw Cubic by Bezier-Knot Points,Blender command equivalent,Create editable Blender spline; not XSI click drawing
+Animate/Create/Curve/Draw Cubic by CVs,Blender command equivalent,Create editable Blender spline; not XSI click drawing
+Animate/Create/Curve/Draw Cubic by Knot Points,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Draw Linear,Blender command equivalent,Create editable Blender spline; not XSI click drawing
+Animate/Create/Curve/Extract Segment,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Extract from Edges,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Extract from Subcurves,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Extract from Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Fillet Intersection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Fit on Curve,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Intersect Surfaces,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Merge,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Curve/Sketch,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Parameter/Custom Property Wizard,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Parameter/Edit Custom Parameter Sets...,Blender command equivalent,Edit numeric properties in recorded object groups in a focused dialog.
+Animate/Create/Parameter/Edit Expression...,Blender command equivalent,Edit an existing OpenXSI affine driver; other drivers are protected.
+Animate/Create/Parameter/Edit Parameter Definition...,Blender command equivalent,Active-object numeric custom property
+Animate/Create/Parameter/New Custom Parameter,Blender command equivalent,Active-object numeric custom property
+Animate/Create/Parameter/New Custom Parameter Set,Blender command equivalent,Scene-local numeric property group on the active object; no scripted property layout.
+Animate/Create/Parameter/New DisplayInfo from Marked Parameters,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Parameter/New Proxy Parameter,Blender command equivalent,Record an object-ID/property reference and expose the real parameter in the set editor; no cloned animation channel.
+Animate/Create/Parameter/Randomize Marked Parameters/10% Relative,Blender command equivalent,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Randomize Marked Parameters/100% Absolute,Blender command equivalent,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Randomize Marked Parameters/25% Relative,Blender command equivalent,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Randomize Marked Parameters/50% Relative,Blender command equivalent,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Randomize Marked Parameters/75% Absolute,Blender command equivalent,Seeded numeric randomization of explicit marked paths. Relative bounds use magnitude; absolute bounds use the dialog range.
+Animate/Create/Parameter/Remove Custom Parameter,Blender command equivalent,Active-object numeric custom property
+Animate/Create/Parameter/Remove Proxy Parameter,Blender command equivalent,Remove a recorded proxy reference without changing the real parameter.
+Animate/Create/Parameter/Sample/Bracket Parameter Values...,Blender command equivalent,Sample the active object numeric parameter at integer frames and report min/max; no UI slider bracketing override.
+Animate/Create/Parameter/Set Expression...,Blender command equivalent,"One-input affine Blender driver (scale × source + offset), not arbitrary Softimage expression syntax."
+Animate/Create/Path/Convert Position Fcurves to Path,Blender command equivalent,Sample evaluated world translation into a static POLY path; animation is retained.
+Animate/Create/Path/Path Retime,Blender command equivalent,"Scale and offset existing active-slot Follow Path Offset Factor key times, including handles."
+Animate/Create/Path/Save Key on Path,Blender command equivalent,Key current Follow Path Offset Factor at the current frame.
+Animate/Create/Path/Save Locked Key on Path,Blender command equivalent,Key Follow Path Offset Factor with constant interpolation; native velocity-lock semantics differ.
+Animate/Create/Path/Set Path,Blender command equivalent,Blender Follow Path constraint; animate Offset Factor
+Animate/Create/Path/Set Trajectory,Blender command equivalent,Add a fixed-position Follow Path constraint without tangent orientation; animate Offset Factor.
+Animate/Create/Skeleton/2D Chain,Blender command equivalent,Straight connected Blender bone chain
+Animate/Create/Skeleton/3D Chain,Blender command equivalent,Straight connected Blender bone chain
+Animate/Create/Skeleton/Add Bone to Chain,Blender command equivalent,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/Align Root to First Bone,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Skeleton/Align Root to First Bone When Drawing,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Skeleton/Apply Skeleton Pose,Blender command equivalent,Restore a named stored pose after checking bone names and matrices.
+Animate/Create/Skeleton/Blender Modes/Edit Bones,Blender command equivalent,Blender armature mode
+Animate/Create/Skeleton/Blender Modes/Object Mode,Blender command equivalent,Blender armature mode
+Animate/Create/Skeleton/Blender Modes/Pose Mode,Blender command equivalent,Blender armature mode
+Animate/Create/Skeleton/Break Chain at Bone,Blender command equivalent,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/Chain Preferred Axis,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Skeleton/Chain Up-Vector,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Skeleton/Create Chain from Curve,Blender command equivalent,Sample an open 3D curve into a connected rest-bone chain; no native IK solver/effector.
+Animate/Create/Skeleton/Create Control Splines,Blender command equivalent,Create static world-space rest-bone line splines; not a driven control rig.
+Animate/Create/Skeleton/Create Spine,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Skeleton/Create Tail,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Skeleton/Draw Bones,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Skeleton/Duplicate Symmetry,Blender command equivalent,Duplicate armature and data reflected across world X=0; no live symmetry constraint or bone name remapping.
+Animate/Create/Skeleton/Inspect Chain Properties...,Blender command equivalent,"Report rest length, parent/connected state and pose-bone limit constraints."
+Animate/Create/Skeleton/Key All Bone Rotations,Blender command equivalent,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/Move Joint/Branch,Blender command equivalent,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/Remove Neutral Pose,Blender command equivalent,Remove the owned neutral helper and restore the previous parent while preserving world transform.
+Animate/Create/Skeleton/Reset Bone to Preferred Rotation,Blender command equivalent,Selected Blender bones; Edit/Pose mode required
+Animate/Create/Skeleton/SI|3D Skeleton Drawing,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Create/Skeleton/Set Maximum Rotation Limit,Blender command equivalent,Set selected pose-bone local Euler maximum on a chosen axis using Blender Limit Rotation.
+Animate/Create/Skeleton/Set Minimum Rotation Limit,Blender command equivalent,Set selected pose-bone local Euler minimum on a chosen axis using Blender Limit Rotation.
+Animate/Create/Skeleton/Set Neutral Pose,Blender command equivalent,Object-level neutral helper parent preserving world transform; not per-bone native neutral layers. Requires unanimated/unconstrained object.
+Animate/Create/Skeleton/Store Skeleton Pose,Blender command equivalent,Store named local bone basis matrices in the armature; no mixer action source.
+Animate/Deform/Deform/Bend,Blender command equivalent,Blender Simple Deform modifier
+Animate/Deform/Deform/Bulge,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Deform/Cluster Center,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Deform/Fold,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Deform/Footprints (ice),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Deform/Push,Blender command equivalent,Blender Shrink/Fatten selected mesh components
+Animate/Deform/Deform/Quick Stretch,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Deform/Randomize,Blender command equivalent,Blender selected-component transform
+Animate/Deform/Deform/Relax,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/Shape Jitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Deform/Shear,Blender command equivalent,Blender selected-component transform
+Animate/Deform/Deform/Shrink Wrap,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/Smooth,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/Taper,Blender command equivalent,Blender Simple Deform modifier
+Animate/Deform/Deform/Twist,Blender command equivalent,Blender Simple Deform modifier
+Animate/Deform/Deform/Wave,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/by Cage,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/by Curve,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/by Lattice,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Animate/Deform/Deform/by Spine,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Deform/by Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Deform/by Volume,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Assign to No Deformer,Blender command equivalent,Remove selected-vertex memberships from unlocked groups; locked groups are preserved.
+Animate/Deform/Envelope/Associate Bounding Volume/Exclusive,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Associate Bounding Volume/Inclusive,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Associate Bounding Volume/Limit,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Clear Weight Locks,Blender command equivalent,Blender armature parenting / vertex groups
+Animate/Deform/Envelope/Create Bounding Volume/Box,Blender command equivalent,Create a wireframe evaluated-world-bounds helper; it is not associated with an envelope automatically.
+Animate/Deform/Envelope/Create Bounding Volume/Sphere,Blender command equivalent,Create a wireframe evaluated-world-bounds helper; it is not associated with an envelope automatically.
+Animate/Deform/Envelope/Create Symmetry Mapping Template,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Edit Weights...,Blender command equivalent,Assign an explicit group weight to selected vertices on the active original mesh in Object mode.
+Animate/Deform/Envelope/Lock Weights,Blender command equivalent,Blender armature parenting / vertex groups
+Animate/Deform/Envelope/Mirror Weights,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Reassign Locally,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Remove Deformers,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Remove Envelope,Blender command equivalent,Blender armature parenting / vertex groups
+Animate/Deform/Envelope/Reset Actor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Select Deformer from Envelope,Blender command equivalent,Select in-view armatures referenced by the active mesh armature modifiers.
+Animate/Deform/Envelope/Set Envelope,Blender command equivalent,Blender armature parenting / vertex groups
+Animate/Deform/Envelope/Set Reference Poses,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Envelope/Smooth Envelope Weights,Blender command equivalent,"Average unlocked vertex-group weights over mesh-edge neighbors, with strength and iterations; no native envelope operator."
+Animate/Deform/Envelope/Unlock Weights,Blender command equivalent,Blender armature parenting / vertex groups
+Animate/Deform/Shape/Apply Shape Key,Blender command equivalent,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Convert Shape Reference Mode...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Shape/Deform Keys/Apply Deform Key,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Shape/Deform Keys/Link Deform with Orientation...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Shape/Deform Keys/Link Deform with...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Shape/Deform Keys/Save Deform Key,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Shape/Modulate Shape Key with Weight Map,Blender command equivalent,Assign an existing vertex group as the active relative shape key mask; topology unchanged.
+Animate/Deform/Shape/Preferences...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Deform/Shape/Replace Shape Key,Blender command equivalent,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Select Shape Key,Blender command equivalent,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Shape Manager...,Blender command equivalent,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Store Shape Key,Blender command equivalent,Blender relative shape keys; no mixer clips
+Animate/Deform/Shape/Store and Apply Shape Key,Blender command equivalent,Blender relative shape keys; no mixer clips
+Animate/Tools/Devices/Disable All Devices,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Devices/Enable All Devices,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Devices/Manage Device Drivers,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Devices/Start Capture,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Devices/Stop Capture,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Import/Export/Export Action,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Import/Export/Export Mixer,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Import/Export/Import Action,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Import/Export/Import Mixer (replace),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Import/Export/Import Referenced Action,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/MOTOR/Load Motion,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/MOTOR/Mocap to Rig,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/MOTOR/Rig to Rig,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/MOTOR/Save Motion,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/MOTOR/Tag Rig,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Plot/All Transformations,Blender command equivalent,Bake selected object transforms to a new action; retain constraints
+Animate/Tools/Plot/Cache Manager...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Animate/Tools/Plot/Constrained Transforms,Blender command equivalent,Bake selected object transforms to a new action; retain constraints
+Animate/Tools/Plot/Curve,Blender command equivalent,"Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation."
+Animate/Tools/Plot/Keyable Parameters,Blender command equivalent,"Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation."
+Animate/Tools/Plot/Marked Parameters,Blender command equivalent,"Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation."
+Animate/Tools/Plot/Positions,Blender command equivalent,Bake selected object transforms to a new action; retain constraints
+Animate/Tools/Plot/Rotations,Blender command equivalent,Bake selected object transforms to a new action; retain constraints
+Animate/Tools/Plot/Shape,Blender command equivalent,"Sample bounded integer frames into a new action or world motion curve; preserve original actions, drivers and constraints. Shape plots key values, not evaluated vertex deformation."
+Animate/Tools/Plot/Shearing and SRT,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Attributes/Animation Cues,Blender command equivalent,Toggle the active Blender viewport overlay; native display semantics may differ
+Display/Attributes/Attachments (Annotation and Synoptic),Blender command equivalent,Toggle Blender annotations; Synoptic attachments are not implemented.
+Display/Attributes/Centers,Blender command equivalent,Toggle the active Blender viewport overlay; native display semantics may differ
+Display/Attributes/Cones,Blender command equivalent,Toggle selected Blender spot light cones; not the complete XSI cone attribute filter.
+Display/Attributes/Display/ICE Attributes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Attributes/Distance to Output Camera,Blender command equivalent,Toggle selected Blender camera distance limits; not distance labels on all scene objects.
+Display/Attributes/Invisible Components,Blender command equivalent,Toggle Blender retopology overlay for occluded edit geometry; not XSI hidden-component display.
+Display/Attributes/Knots,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Attributes/NURBS Boundaries,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Attributes/NURBS Hulls,Blender command equivalent,Toggle Blender viewport wire overlay; does not independently filter NURBS hulls.
+Display/Attributes/Name,Blender command equivalent,Toggle the named Blender visibility property on selected objects
+Display/Attributes/Normals,Blender command equivalent,Toggle the active Blender viewport overlay; native display semantics may differ
+Display/Attributes/Points,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Attributes/PolyMesh Boundaries and Hard Edges,Blender command equivalent,Toggle the active Blender viewport overlay; native display semantics may differ
+Display/Attributes/PolyMesh Hulls,Blender command equivalent,Toggle the active Blender viewport overlay; native display semantics may differ
+Display/Attributes/Polygon Normals,Blender command equivalent,Toggle the active Blender viewport overlay; native display semantics may differ
+Display/Attributes/Relations,Blender command equivalent,Toggle the active Blender viewport overlay; native display semantics may differ
+Display/Attributes/Sampled Points,Blender command equivalent,Toggle Blender edit-mode element indices; not XSI sampled-point markers.
+Display/Attributes/Subdivision Surfaces,Blender command equivalent,Toggle viewport evaluation of selected objects' subdivision modifiers; differs from XSI surface display attributes.
+Display/Attributes/Unselected Clusters (except Sample),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Attributes/Unselected Tag Points,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Attributes/User Keywords,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Attributes/Weight Maps,Blender command equivalent,Toggle the active Blender viewport overlay; native display semantics may differ
+Display/Attributes/Weight Points,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Attributes/XRay Surfaces,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Display/Display Options (All Cameras),Blender command equivalent,Blender settings dialog for the current viewport only; does not edit all XSI camera properties
+Display/Frame All (All 3D Views),Blender command equivalent,openxsi.frame_all_views
+Display/Frame Rate (All Cameras),Blender command equivalent,Blender settings dialog for the current viewport only; does not edit all XSI camera properties
+Display/Frame Selection (All 3D Views),Blender command equivalent,openxsi.frame_all_views
+Display/Ghost/Unghost Selection,Blender command equivalent,Blender In Front visibility; not Softimage ghost material rendering
+Display/Grid (All Cameras),Blender command equivalent,openxsi.grid_all_views
+Display/Hide Texture Supports,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Hide Unselected Objects/Polygons,Blender command equivalent,openxsi.visibility
+Display/Hide and Deselect,Blender command equivalent,openxsi.visibility
+Display/Hide/Unhide Selection,Blender command equivalent,"Toggle Blender viewport hide on current selection; hidden objects are deselected, so use Undo or Outliner to reveal them"
+Display/Objects/3D Geometry,Blender display toggle,show_object_viewport_mesh
+Display/Objects/Cameras,Blender display toggle,show_object_viewport_camera
+Display/Objects/Chains,Blender display toggle,show_object_viewport_armature
+Display/Objects/Control Objects,Blender command equivalent,Toggle Blender Empty viewport filter; XSI control objects have additional types.
+Display/Objects/Curves,Blender display toggle,show_object_viewport_curve
+Display/Objects/Hair,Blender display toggle,show_object_viewport_curves
+Display/Objects/Implicit Geometry,Blender command equivalent,Toggle Blender metaball viewport filter; not XSI implicit geometry.
+Display/Objects/Instances,Blender command equivalent,Hide/reveal collection-instance objects in the current view layer.
+Display/Objects/Lattices,Blender display toggle,show_object_viewport_lattice
+Display/Objects/Lights,Blender display toggle,show_object_viewport_light
+Display/Objects/Nulls,Blender display toggle,show_object_viewport_empty
+Display/Objects/Texture Controls,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Objects/Transform Groups,Blender command equivalent,Hide/reveal OpenXSI transform-group nulls in the current view layer.
+Display/Reset (All 3D Views),Blender command equivalent,Restore saved Open XSI viewport and camera homes in all modeling views; exact native home definitions remain unverified
+Display/Show Texture Supports,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Unghost All Objects,Blender command equivalent,Clear Blender In Front on editable scene objects; does not remove XSI ghost materials
+Display/Unhide All Objects,Blender command equivalent,Blender reveal hidden objects
+Display/Unhide All Polygon Clusters,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Display/Unhide All Polygons,Blender command equivalent,Blender reveal mesh components
+Display/Visibility Options (All Cameras),Blender command equivalent,Blender settings dialog for the current viewport only; does not edit all XSI camera properties
+Edit/Add to Cluster,Blender command equivalent,"Point, edge and polygon membership stored as component attributes. Create uses selected components on each edited mesh; editing targets a chosen cluster on the active mesh. Native procedural cluster history is not implemented."
+Edit/Add to Group,Blender command equivalent,Add selection to a chosen Open XSI collection; retains other collection membership
+Edit/Copy,Blender command equivalent,Blender object clipboard; component and XSI scene clipboard formats are not supported.
+Edit/Create Cluster,Blender command equivalent,"Point, edge and polygon membership stored as component attributes. Create uses selected components on each edited mesh; editing targets a chosen cluster on the active mesh. Native procedural cluster history is not implemented."
+Edit/Create Cluster with Center,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Create Group,Blender command equivalent,"Named Blender collection; native selection-group display, filtering and membership rules differ"
+Edit/Create Non-Overlapping Cluster,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Create Transform Group,Blender command equivalent,Parent selection under a Blender Empty at bounding-box center; XSI model/hierarchy rules and hidden-null display differ
+Edit/Cut,Blender command equivalent,Blender object clipboard; component and XSI scene clipboard formats are not supported.
+Edit/Delete All,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Delete Selected,Blender command equivalent,openxsi.delete_selection
+Edit/Delete Selected Permanent,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Duplicate/Instantiate Options...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Duplicate/Instantiate/Clone Multiple,Blender command equivalent,Create offset Blender object copies; linked data for Clone/Instance. XSI operator propagation is not implemented.
+Edit/Duplicate/Instantiate/Clone Single,Blender command equivalent,Blender linked duplicate
+Edit/Duplicate/Instantiate/Clone Single without Options,Blender command equivalent,Blender linked duplicate
+Edit/Duplicate/Instantiate/Duplicate Multiple,Blender command equivalent,Create offset Blender object copies; linked data for Clone/Instance. XSI operator propagation is not implemented.
+Edit/Duplicate/Instantiate/Duplicate Single,Blender command equivalent,openxsi.duplicate
+Edit/Duplicate/Instantiate/Duplicate Single without Options,Blender command equivalent,openxsi.duplicate
+Edit/Duplicate/Instantiate/Duplicate Symmetry,Blender command equivalent,Duplicate selected objects and reflect world transforms about the global X plane; not XSI symmetry operators.
+Edit/Duplicate/Instantiate/Duplicate Tool,Blender command equivalent,openxsi.duplicate
+Edit/Duplicate/Instantiate/Duplicate Using Geometry Approx. (Poly. Mesh only),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Duplicate/Instantiate/Duplicate/Instantiate Options...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Duplicate/Instantiate/Duplicate/Instantiate from Animation,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Duplicate/Instantiate/Instance Multiple,Blender command equivalent,Create offset Blender object copies; linked data for Clone/Instance. XSI operator propagation is not implemented.
+Edit/Duplicate/Instantiate/Instance Single without Options,Blender command equivalent,Blender linked duplicate
+Edit/Duplicate/Instantiate/Instantiate Single,Blender command equivalent,Blender linked duplicate
+Edit/Info Geometry...,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Edit/Info Scene...,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Edit/Info Selection...,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Edit/Model/Make Referenced Model Local,Blender command equivalent,"Make selected linked Blender objects, data and materials local; does not read XSI reference models"
+Edit/Model/New Model,Blender command equivalent,Create a Blender collection containing selected objects; not an XSI model namespace.
+Edit/Model/Update Referenced Model,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Operator/Add Input (Loft and Curves-to-Mesh only),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Operator/Freeze Generator & Delete Inputs,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Operator/Freeze Operator Stack,Blender command equivalent,Convert selected Blender mesh objects to evaluated mesh data; destructive and not XSI construction-region freezing
+Edit/Operator/Hide/Unhide Generator Inputs,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Operator/Remove Input (Loft and Curves-to-Mesh only),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Operator/Select Generator Inputs,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Operator/Substitute Input,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Edit/Paste,Blender command equivalent,Blender object clipboard; component and XSI scene clipboard formats are not supported.
+Edit/Redo,Blender command equivalent,ed.redo
+Edit/Remove Cluster,Blender command equivalent,"Point, edge and polygon membership stored as component attributes. Create uses selected components on each edited mesh; editing targets a chosen cluster on the active mesh. Native procedural cluster history is not implemented."
+Edit/Remove Group,Blender command equivalent,Delete an Open XSI collection while retaining objects and child collections
+Edit/Remove Transform Group,Blender command equivalent,"Remove selected transform-group Empty or selected children's group, preserving child world transforms"
+Edit/Remove from Cluster,Blender command equivalent,"Point, edge and polygon membership stored as component attributes. Create uses selected components on each edited mesh; editing targets a chosen cluster on the active mesh. Native procedural cluster history is not implemented."
+Edit/Remove from Group,Blender command equivalent,Remove collection membership while preserving scene objects
+Edit/Repeat,Blender command equivalent,screen.repeat_last
+Edit/Select All,Blender command equivalent,openxsi.select_all
+Edit/Undo,Blender command equivalent,ed.undo
+Face Robot/Enable Face Robot,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Face Robot/Face Robot Help...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Face Robot/Face Robot Layout,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Face Robot/Face Robot Wiki...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Face Robot/Softimage Layout,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Add-On/Edit...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Add-On/Install...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Add-On/Package Location...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Add-On/Package...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Add-On/UnInstall...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Alembic/Export Alembic...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Alembic/Import Alembic...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Crosswalk/Export FBX...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Crosswalk/Import FBX...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Exit,Blender command equivalent,wm.quit_blender
+File/Export/Export FBX...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Export/Export Redshift Proxy... [add-on],Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Export/IGES File...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Export/Model...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Export/Obj File...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Export/dotXSI...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/External Files...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/Acclaim File...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/Biovision File...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/EPS File...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/FaceRobot Shape Animation Rig,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/IGES File...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/Import FBX...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/Model...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/Obj File...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/Referenced Model...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Import/dotXSI...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Interaction Mode...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Keyboard Mapping...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Merge...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Migrate Preferences...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/New Project...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/New Scene,Blender command equivalent,wm.read_homefile
+File/Open...,Blender command equivalent,wm.open_mainfile
+File/Plug-in Manager...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Preferences...,Blender command equivalent,screen.userpref_show
+File/Project Manager...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Save,Blender command equivalent,wm.save_mainfile
+File/Save As...,Blender command equivalent,wm.save_as_mainfile
+File/Save Backup,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to 3ds Max/Update current 3ds Max scene,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to Maya/Add to current Maya scene,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to Maya/Preferences...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to Maya/Select previously sent objects,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to Maya/Send as new Maya scene,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to Maya/Update current Maya scene,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to Mudbox/Add to current Mudbox scene,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to Mudbox/Select previously sent objects,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to Mudbox/Send as new Mudbox scene,Reference only - disabled at this menu path,No action wired at this exact reference entry
+File/Send to Mudbox/Update current Mudbox scene,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Dynamics,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Forces/Attractor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Forces/Drag,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Forces/Eddy,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Forces/Fan,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Forces/Gravity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Forces/Toric,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Forces/Turbulence,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Forces/Vortex,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Forces/Wind,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Hair/From Curves,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Create/Hair/From Selection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Fix,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Render Hairs/10%,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Render Hairs/100% (Show All),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Render Hairs/25%,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Render Hairs/5%,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Render Hairs/50%,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Render Hairs/75%,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Render Hairs/80%,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Render Hairs/90%,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Render Hairs/Show Render Hairs,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Stretchy,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Display/Style,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Brush,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Clump,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Along Negative X Axis,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Along Negative Y Axis,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Along Negative Z Axis,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Along Normals,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Along X Axis,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Along Y Axis,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Along Z Axis,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Away from Camera View A,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Away from Camera View B,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Away from Camera View C,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Away from Camera View D,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Comb/Recomb,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Copy Style,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Cut,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Environment/Apply Force,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Environment/Set Obstacle,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Interpolation/Merge,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Interpolation/Shatter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Interpolation/Split,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Length/Attenuate,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Length/Pop Selected Hairs,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Length/Pop Zero Hairs,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Length/Resample Stretched Hairs,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Puff/Puff Roots,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Puff/Stand On End,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Rotate/Around Cursor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Rotate/Around Root,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Rotate/Around Tip,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Scale,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Shader,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Surf Lock/Lock,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Surf Lock/Unlock,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Hair/Modify/Transfer Map,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/1-Minute Startup Movies,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/About Autodesk Softimage...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Communities/AREA Discussion Forums,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Communities/AREA Product Community,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Communities/Facebook,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Customer Involvement Program...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Desktop Analytics...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Learning Path,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Resources and Tools/Mental Ray Help,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Resources and Tools/Syflex Help,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Services and Support,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Softimage Help,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Softimage Home Page,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Softimage Learning Channel,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Softimage SDK Help,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Softimage Wiki,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/Try Other Autodesk Products,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Help/What's New,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Blender/Geometry Nodes/New Geometry Tree,Blender command equivalent,Passthrough geometry node group on active mesh
+ICE/Blender/Geometry Nodes/Open ICE Tree / Geometry Nodes,Blender command equivalent,Blender Geometry Nodes; cannot load XSI ICE compounds
+ICE/Blender/Geometry Nodes/Simulation Zone Template,Blender command equivalent,Geometry state feedback only; no force or collision solver
+ICE/Blender/Geometry Nodes/Static Point Scatter,Blender command equivalent,Static scatter with small sphere instances; not particle emission
+ICE/CrowdFX/Actors/Edit/Inspect Actor Proxies...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Actors/Get Actor/Default Pedestrian,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Actors/Get Actor/Get From Scene,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Actors/Get Actor/Import Model,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Add Emitter(s) From Selection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Add Goal,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Add Path,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Add Terrain,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Draw Directional Emitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Create/Draw Wall,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Select Current Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Set As Current Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Show/Hide Emitters,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Show/Hide PolyMesh Copies,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Edit/Show/Hide Walls,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Export/Export Crowd as FBX (Geometry Pointcache),Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Export/Export Crowd as FBX (Null Rig and Geometry),Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Crowd/Export/Export Crowd as FBX (Null Rig),Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Create/New Basic Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Create/New Crowd with Collision Avoidance,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Create/New Pedestrian Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Create/New Stadium Crowd,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Collision Avoidance...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Crowd Simulation Tree,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Emitter...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Init. Animations...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Inspect Init. Collision Avoidance...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/CrowdFX/Simulation/Edit/Select Crowd Simulation Tree,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Create/Bend,Blender command equivalent,Blender Simple Deform modifier
+ICE/Deform/Create/Deform by Curve,Blender command equivalent,Blender Curve modifier; not an ICE compound
+ICE/Deform/Create/Deformer Template,Blender command equivalent,New Geometry Nodes modifier; no ICE compound compatibility
+ICE/Deform/Create/Lagoa Fluid Shaper,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Create/Sculpt,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Create/Smooth,Blender command equivalent,Blender Smooth modifier; not an ICE compound
+ICE/Deform/Create/Subframe Deformation,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Create/Transform Mesh,Blender command equivalent,New Geometry Nodes modifier; no ICE compound compatibility
+ICE/Deform/Create/Turbulize Mesh,Blender command equivalent,New Geometry Nodes modifier; no ICE compound compatibility
+ICE/Deform/Simulate/Footprints,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Simulate/Lagoa Cloth Mesh,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Deform/Simulate/Syflex Cloth,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Kinematics/Constrain/Look At,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Constrain/Orientation,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Constrain/Pose,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Constrain/Position,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Constrain/Turret,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Kinematics/Constrain/to Closest Surface,Blender command equivalent,Blender object constraint; named target required
+ICE/Kinematics/Effects/Remove Particles Constraint,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Kinematics/Effects/Transform Objects by Particles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Advect Points,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Delete by Density,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Density Color Gradient,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Duplicate and Stretch,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Point Duplicator,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Cached Sim Post Effect/Velocity Color Gradient,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Color From Gradient Data,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Substep Data to Strands,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Lagoa Particles/Transform Constraint,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Add Curl Noise,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Align on Velocity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Align to Camera,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Control Instance Animation,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Delete At Age Limit,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Kill Particles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Modify Color,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Modify Color at Age Limit,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Roll Particles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Spawn Trails,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Spin Particles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Add State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Distance to Surface Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Every Nth Particle Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Inside Geometry Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle Age Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle ID Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle Position Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle Reached Age Limit Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Particle Velocity Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Random Probability Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Visibility From Camera Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/State Machine/Weightmap Value Trigger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Stick to Location,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Particles/Turbulize Velocity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Strands/Align To Particle Trajectory,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Strands/Constrain Strand Length,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/After Emission/Strands/Generate Strand Trails,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Lagoa Particles/Add Passive Body,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Lagoa Particles/Remove Passive Body,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Lagoa Particles/Set Collision Data,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Align to Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Bounce off Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Delete by Volume,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Delete on Collision,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Flow along Curve,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Flow around Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Slide on Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Spawn on Collision,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Particles/Stick to Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Strands/Add Geometry,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Capsule,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Mesh,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Plane,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Self,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Collision/Syflex/Add Collide Sphere,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Jello,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Mesh Advection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Pouring Liquid,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Sticky Paste,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Surface Tension,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Throw Breakable Structure,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Throw Elastic Clusters,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Lagoa Particles/Volume Emission,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Basic Emission,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Basic Fire,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Blast,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Bubbles,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Cigarette Smoke,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Falling Leaves,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Rigid Bodies,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Splash from Surface Collision,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Particles/Trail at Surface Intersection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Polygonizer/Lagoa Fluid Shaper,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Polygonizer/Surface from Point Cloud,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Strands/Dynamic Strands,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Strands/Growing Strands,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Create/Strands/Strands Trails,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Lagoa Particles/Inspect Air Density...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Lagoa Particles/Inspect Gravity...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Coagulate,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Drag,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Gravity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Neighboring,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Null Controller,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Point,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Particles/Wind,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Strands/Drag,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Strands/Gravity,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Syflex/Damp Air,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Syflex/Nail Null,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Syflex/Volume,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Force/Syflex/Wind,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Lagoa Particles/Lagoa Flexible Structure,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Lagoa Particles/Lagoa Inelastic,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Lagoa Particles/Lagoa Mesh Hanging,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Lagoa Particles/Lagoa Simulate Mesh,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Asteroid Impacts,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Candle,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Cigarette,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Layered Fumes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Particle Spawning Fireworks,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Model Library/Polymesh to Dust,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Strands/Dynamic Hair,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Strands/Particle Strands Fish,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Model Library/Strands/Particle Strands Seaweed,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Lagoa Particles/Color Gradient Axis,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Lagoa Particles/Color Gradient XYZ,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Lagoa Particles/Lagoa Resolution to Substeps,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Emit from Weightmap,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Limit Time Range,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Offset Emitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Color,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Direction,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Mass,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Size,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Randomize Speed,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Set Age Limit,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Particles/Use Instance Geometry,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Bend,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Create Strands,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Curl,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Segment Size Mode,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/On Emission/Strands/Turbulize,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Cache Manager...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Inspect Emitter...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Inspect Environment,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Inspect Simulation Node...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Inspect Simulation Root...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Load Cache from Selection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Remove Initial State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Save Cache on Selection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+ICE/Particles/Simulation/Set Initial State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Material/Ambient Occlusion,Blender command equivalent,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Anisotropic,Blender command equivalent,Blender shader approximation; not the original XSI shader
+Material/Architectural,Blender command equivalent,Blender shader approximation; not the original XSI shader
+Material/Assign Material,Blender command equivalent,Active object material slots; unassign clears all slots
+Material/Blinn,Blender command equivalent,Blender shader approximation; not the original XSI shader
+Material/Car Paint,Blender command equivalent,Blender shader approximation; not the original XSI shader
+Material/Constant,Blender command equivalent,Blender shader approximation; not the original XSI shader
+Material/Cook-Torrance,Blender command equivalent,Blender shader approximation; not the original XSI shader
+Material/ICE Particle Volume,Blender command equivalent,Blender shader approximation; not the original XSI shader
+Material/Lambert,Blender command equivalent,Blender shader approximation; not the original XSI shader
+Material/Make Material Local,Blender command equivalent,Active object material slots; unassign clears all slots
+Material/More...,Blender command equivalent,Open Blender Shader Editor; not the XSI shader browser.
+Material/Phong,Blender command equivalent,Compact Phong inspector; editable Blender shader counterpart
+Material/Strauss,Blender command equivalent,Blender shader approximation; not the original XSI shader
+Material/Toon Host,Blender command equivalent,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint,Blender command equivalent,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint Ambient,Blender command equivalent,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint Highlight,Blender command equivalent,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint Rimlight,Blender command equivalent,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint Rounded,Blender command equivalent,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/Toon Paint and Host,Blender command equivalent,Blender node material; illumination and compositing differ from the native mental ray shader.
+Material/UnAssign Material,Blender command equivalent,Active object material slots; unassign clears all slots
+Model/Create/Curve/Blend,Blender command equivalent,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Curve/Draw Cubic by Bezier-Knot Points,Blender command equivalent,Creates an editable Blender starter curve; native interactive drawing and knot semantics differ
+Model/Create/Curve/Draw Cubic by CVs,Blender command equivalent,Creates an editable Blender starter curve; native interactive drawing and knot semantics differ
+Model/Create/Curve/Draw Cubic by Knot Points,Blender command equivalent,Creates an editable Blender starter curve; native interactive drawing and knot semantics differ
+Model/Create/Curve/Draw Linear,Blender command equivalent,Creates an editable Blender starter curve; native interactive drawing and knot semantics differ
+Model/Create/Curve/Extract Segment,Blender command equivalent,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Curve/Extract from Edges,Blender command equivalent,"Copy each selected mesh edge into a separate linear spline; source mesh retained, connected spline reconstruction is not implemented"
+Model/Create/Curve/Extract from Subcurves,Blender command equivalent,Separate selected Blender control points into a new curve object
+Model/Create/Curve/Extract from Surface,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Create/Curve/Fillet Intersection,Blender command equivalent,Two straight two-point Poly curves only; sampled fillet arc
+Model/Create/Curve/Fit on Curve,Blender command equivalent,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Curve/Intersect Surfaces,Blender command equivalent,Intersect evaluated triangle meshes from two mesh/surface objects. Creates static poly-curve segments. Coplanar overlap regions and isolated touching points are not curves.
+Model/Create/Curve/Merge,Blender command equivalent,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Curve/Sketch,Blender command equivalent,Blender spline workflow; native knot and continuity semantics differ.
+Model/Create/Model/New Empty Referenced Model,Blender command equivalent,Create an unloaded Blender collection-instance placeholder with a .blend source path.
+Model/Create/Model/New Model,Blender command equivalent,Create a Blender collection containing selected objects; not an XSI model namespace.
+Model/Create/Model/New Referenced Model,Blender command equivalent,Link a collection from a Blender .blend file; not XSI .emdl referencing.
+Model/Create/Model/OpenXSI Modeling Tools/Construction Options/Inspect Construction Settings,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Construction Options/Load Construction Preset,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Construction Options/Rebuild Dependencies,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Construction Options/Rebuild from Sources,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Construction Options/Reset Construction Defaults,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Construction Options/Save Construction Preset,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Construction Options/Surface Fit Quality Report,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Construction Options/Surface Intersection Report,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Construction Options/Validate Construction Sources,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Construction/Select Construction Sources,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Align Curve Directions,Blender command equivalent,Create sampled curve copies with direction matched to the active curve tangent.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Arc Length Attribute,Blender command equivalent,Create a sampled edge mesh with cumulative world-space arc length on points.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Copy Splines Separately,Blender command equivalent,"Copy each selected active curve spline into a separate object, retaining source and control data."
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Curvature Attribute,Blender command equivalent,Create a sampled edge mesh with discrete turning-angle per unit arc length on points.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Extend Both Ends,Blender command equivalent,Extend a sampled open curve along its endpoint tangents.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Mark Curve Endpoints,Blender command equivalent,Create two named world-space empty markers at evaluated curve endpoints.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Measure Curve Length,Blender command equivalent,Report evaluated sampled world-space length without changing source geometry.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Offset in Plane,Blender command equivalent,Offset an open sampled curve in the plane perpendicular to the selected axis; source must be planar.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Project onto Mesh,Blender command equivalent,Project sampled active curve points to the nearest point on the other selected mesh.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Resample by Arc Length,Blender command equivalent,Create a uniformly spaced sampled poly curve; sources retained.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Ribbon from Curve,Blender command equivalent,Create a constant-width sampled ribbon using the selected up axis; rejects parallel tangent/up directions.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Sample Points,Blender command equivalent,Create a vertex-only mesh sampled uniformly along the active curve.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Simplify by Deviation,Blender command equivalent,Create a poly curve simplified by world-space Ramer-Douglas-Peucker tolerance.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Smooth with Fixed Ends,Blender command equivalent,Create a Laplacian-smoothed sampled curve with fixed open endpoints.
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Tangent Lines,Blender command equivalent,"Create a wire mesh displaying sampled normalized tangent vectors, scaled by Amount."
+Model/Create/Model/OpenXSI Modeling Tools/Curves/Transport Frame Lines,Blender command equivalent,Create wire axes from a parallel-transport frame along the sampled open curve.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Attributes/Corner Angle Attribute,Blender command equivalent,Store world-space polygon interior corner angles in a corner float attribute.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Attributes/Distance from Boundary,Blender command equivalent,Store shortest edge-path world-space distance to any boundary vertex; unreachable vertices use -1.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Attributes/Edge Length Attribute,Blender command equivalent,Store world-space edge lengths in an edge float attribute.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Attributes/Face Area Attribute,Blender command equivalent,Store world-space evaluated original-face areas in a face float attribute; modifiers excluded.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Attributes/Face Planarity Attribute,Blender command equivalent,Store maximum world-space vertex distance from each polygon plane.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Attributes/Island ID Attribute,Blender command equivalent,Store connected vertex-island indices in a point integer attribute.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Attributes/Vertex Valence Attribute,Blender command equivalent,Store original incident-edge counts in a point integer attribute.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Checks/Mesh Quality Report,Blender command equivalent,"Report topology counts, area, boundary and nonmanifold edges; no geometry changes."
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Checks/Select Boundary Edges,Blender command equivalent,Select boundary edges on the active original mesh and enter Edit mode.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Checks/Select Coincident Vertices,Blender command equivalent,Select original vertices with another vertex within world-space Tolerance; no welding.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Checks/Select Isolated Vertices,Blender command equivalent,Select original vertices without incident edges and enter Edit mode.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Checks/Select Nonmanifold Edges,Blender command equivalent,Select edges with other than two incident faces on the original mesh and enter Edit mode.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Checks/Select Sharp Edges,Blender command equivalent,Select original edges exceeding the chosen dihedral angle.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Checks/Select Skinny Triangles,Blender command equivalent,Select triangular faces whose normalized area quality is below Tolerance (0–1).
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Checks/Select Small Faces,Blender command equivalent,Select original faces whose world-space area is at most Tolerance.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Output/Boundary Curves,Blender command equivalent,Copy each closed or open mesh boundary chain into poly curves; branch vertices are rejected.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Output/Closed Volume Centroid,Blender command equivalent,Create a world-space centroid marker from signed tetrahedral volumes of a closed manifold mesh.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Output/Copy Mesh Islands,Blender command equivalent,Create one mesh per evaluated vertex-connected island; source retained; attributes excluded.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Output/Evaluated Bounds,Blender command equivalent,Create a world-axis aligned wire bounding box around evaluated mesh geometry.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Output/Face Center Points,Blender command equivalent,Create a point mesh at world-space evaluated face centers.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Output/Face Normal Lines,Blender command equivalent,Create wire lines from evaluated face centers along world-space face normals.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Output/Sharp Edge Wires,Blender command equivalent,Create a wire mesh from evaluated edges exceeding the chosen dihedral angle.
+Model/Create/Model/OpenXSI Modeling Tools/Mesh Output/Vertex Normal Lines,Blender command equivalent,Create wire lines along world-space evaluated vertex normals.
+Model/Create/Model/OpenXSI Modeling Tools/Surfaces/Surface Control Cage,Blender command equivalent,Create a wire mesh from surface control rows and columns in world coordinates.
+Model/Create/Model/OpenXSI Modeling Tools/Surfaces/Surface Corner Markers,Blender command equivalent,Create named empties at four control-grid corners per NURBS patch.
+Model/Create/Model/OpenXSI Modeling Tools/Surfaces/Surface Patch Bounds,Blender command equivalent,Create world-axis aligned wire bounding boxes of each patch control grid.
+Model/Create/Model/OpenXSI Modeling Tools/Surfaces/Surface Patch Report,Blender command equivalent,"Report NURBS patch dimensions, degrees and cyclic flags; no geometry changes."
+Model/Create/Model/OpenXSI Modeling Tools/Surfaces/U Control Curves,Blender command equivalent,"Copy NURBS surface control rows as poly curves; these are control rows, not evaluated isocurves."
+Model/Create/Model/OpenXSI Modeling Tools/Surfaces/V Control Curves,Blender command equivalent,"Copy NURBS surface control columns as poly curves; these are control columns, not evaluated isocurves."
+Model/Create/Poly. Mesh/Birail,Blender command equivalent,Sampled polygon guided extrusion: active open profile plus two open rails. Endpoint pairing uses proximity; sources retained. No native NURBS history or isoline picking.
+Model/Create/Poly. Mesh/Blend,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Poly. Mesh/Boolean/Difference,Blender command equivalent,New mesh result with explicit operand order; base snapshot and live cutter; inputs retained
+Model/Create/Poly. Mesh/Boolean/Intersection,Blender command equivalent,New mesh result with explicit operand order; base snapshot and live cutter; inputs retained
+Model/Create/Poly. Mesh/Boolean/Union,Blender command equivalent,New mesh result with explicit operand order; base snapshot and live cutter; inputs retained
+Model/Create/Poly. Mesh/Curve Net,Blender command equivalent,"Gordon interpolation of a regular open-curve network; polygon output, sources retained. Requires 2–8 curves in each family with matching uniformly spaced crossings."
+Model/Create/Poly. Mesh/Curves To Mesh,Blender command equivalent,Blender Convert active curve to Mesh
+Model/Create/Poly. Mesh/Extract Polygons (delete),Blender command equivalent,Blender Separate Selection
+Model/Create/Poly. Mesh/Extract Polygons (keep),Blender command equivalent,Blender Duplicate and Separate faces
+Model/Create/Poly. Mesh/Extrusion - 2 Profiles,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Extrusion Along Axis,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Extrusion Along Curve,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Four-Sided,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Poly. Mesh/Loft,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Merge,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Nurbs To Mesh,Blender command equivalent,Blender Convert active surface to Mesh
+Model/Create/Poly. Mesh/Polygonizer,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Poly. Mesh/Revolution Around Axis,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Poly. Mesh/Revolution Around Curve,Blender command equivalent,Static polygon revolution: active profile points rotate around their nearest sampled axis segment. Full 360 degrees; sources retained. Native curved-axis parameterization is not established.
+Model/Create/Poly. Mesh/Subdivision,Blender command equivalent,Blender Catmull-Clark modifier
+Model/Create/Skeleton/2D Chain,Blender command equivalent,"Create a straight editable Blender bone chain. Native planar drawing, spine/tail rigs, effectors and XSI solvers are not reconstructed."
+Model/Create/Skeleton/3D Chain,Blender command equivalent,"Create a straight editable Blender bone chain. Native planar drawing, spine/tail rigs, effectors and XSI solvers are not reconstructed."
+Model/Create/Skeleton/Add Bone to Chain,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Align Root to First Bone,Blender command equivalent,Align root-bone roll toward its first child in Blender; independent XSI chain-root transforms differ.
+Model/Create/Skeleton/Align Root to First Bone When Drawing,Blender command equivalent,Toggle aligned root-null creation for new OpenXSI chains; Blender interactive Extrude drawing does not use this setting.
+Model/Create/Skeleton/Apply Skeleton Pose,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Break Chain at Bone,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Chain Preferred Axis,Blender command equivalent,Reset selected Blender edit-bone rolls to zero; this is not the native IK preferred-axis setting.
+Model/Create/Skeleton/Chain Up-Vector,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Create Chain from Curve,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Create Control Splines,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Create Spine,Blender command equivalent,"Create a straight editable Blender bone chain. Native planar drawing, spine/tail rigs, effectors and XSI solvers are not reconstructed."
+Model/Create/Skeleton/Create Tail,Blender command equivalent,"Create a straight editable Blender bone chain. Native planar drawing, spine/tail rigs, effectors and XSI solvers are not reconstructed."
+Model/Create/Skeleton/Draw Bones,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Duplicate Symmetry,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Inspect Chain Properties...,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Key All Bone Rotations,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Move Joint/Branch,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Remove Neutral Pose,Blender command equivalent,Restore original rest coordinates saved by OpenXSI Set Neutral Pose; does not decode an XSI neutral pose.
+Model/Create/Skeleton/Reset Bone to Preferred Rotation,Blender command equivalent,Zero selected Blender pose-bone rotations; native preferred rotations are not imported.
+Model/Create/Skeleton/SI|3D Skeleton Drawing,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Set Maximum Rotation Limit,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Set Minimum Rotation Limit,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Skeleton/Set Neutral Pose,Blender command equivalent,"Write a Blender rest pose for selected bones, retaining the original rest coordinates for restoration; not XSI neutral transforms."
+Model/Create/Skeleton/Store Skeleton Pose,Blender command equivalent,"Blender armature workflow; XSI chain solver, effectors and SI|3D drawing semantics differ."
+Model/Create/Surf. Mesh/Assemble,Blender command equivalent,Join Blender surface objects as separate editable NURBS patches; no edge welding or continuity solving.
+Model/Create/Surf. Mesh/Birail,Blender command equivalent,Sampled polygon guided extrusion: active open profile plus two open rails. Endpoint pairing uses proximity; sources retained. No native NURBS history or isoline picking.
+Model/Create/Surf. Mesh/Blend,Blender command equivalent,"Create a bicubic patch between selected 4-point boundaries, matching their endpoint rows and adjacent control-row tangents. Sources retained; not general native surface blending."
+Model/Create/Surf. Mesh/Continuity Manager,Blender command equivalent,Measure boundary gaps and tangent angles for two bicubic patches; optionally align active boundary and tangent row. No native operator history.
+Model/Create/Surf. Mesh/Curve Net,Blender command equivalent,"Sampled polygon output from a regular open-curve network; native NURBS history, isoline picking and general nonuniform crossings are not reproduced."
+Model/Create/Surf. Mesh/Extrusion - 2 Profiles,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Surf. Mesh/Extrusion Along Axis,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Surf. Mesh/Extrusion Along Curve,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Surf. Mesh/Fillet Intersection,Blender command equivalent,Planar surfaces only; sampled polygon strip
+Model/Create/Surf. Mesh/Fit,Blender command equivalent,Fit a clamped bicubic 4x4 NURBS patch to sampled mesh/surface heights along the selected axis. Requires a rectangular single-valued height field; no overhangs.
+Model/Create/Surf. Mesh/Four-Sided,Blender command equivalent,OpenXSI construction refinement; see CONSTRUCTION-REFINEMENTS.md for scope and limits.
+Model/Create/Surf. Mesh/Loft,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Surf. Mesh/Merge,Blender command equivalent,Join Blender surface patches into one editable surface object; native boundary merging is not reproduced.
+Model/Create/Surf. Mesh/Revolution Around Axis,Blender command equivalent,"Polygon construction from sampled Blender curves; source curves are retained. This produces polygon geometry, not an XSI NURBS surface."
+Model/Create/Surf. Mesh/Revolution Around Curve,Blender command equivalent,Static polygon revolution: active profile points rotate around their nearest sampled axis segment. Full 360 degrees; sources retained. Native curved-axis parameterization is not established.
+Model/Create/Surf. Mesh/Snap Boundary,Blender command equivalent,Align matching control rows on two editable bicubic 4x4 patches. Active patch moves; target stays fixed. Static counterpart without native persistent constraints.
+Model/Create/Text/Curves,Blender command equivalent,"Create editable Blender curve outlines from font text; native text fonts, tessellation and history differ."
+Model/Create/Text/Planar Mesh,Blender command equivalent,Create Blender font text and convert to polygon mesh; native text tessellation differs.
+Model/Create/Text/Solid Mesh,Blender command equivalent,Create Blender font text and convert to polygon mesh; native text tessellation differs.
+Model/Get/Primitive/Annotation,Blender command equivalent,Editable Blender text object at the cursor; not the native XSI annotation property.
+Model/Get/Primitive/Camera/More...,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Model/Get/Primitive/Camera/Orthographic,Blender command equivalent,Create a Blender camera with specified projection/lens; native XSI camera presets and framing differ
+Model/Get/Primitive/Camera/Perspective,Blender command equivalent,Camera with Interest
+Model/Get/Primitive/Camera/Stereo,Blender command equivalent,Create a Blender camera configured for stereo multiview; native stereo rig controls differ.
+Model/Get/Primitive/Camera/Telephoto,Blender command equivalent,Create a Blender camera with specified projection/lens; native XSI camera presets and framing differ
+Model/Get/Primitive/Camera/Wide Angle,Blender command equivalent,Create a Blender camera with specified projection/lens; native XSI camera presets and framing differ
+Model/Get/Primitive/Control Object/Attractor,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Drag,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Eddy,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Fan,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Gravity,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Toric,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Turbulence,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Volume Deform,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Vortex,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Wave,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Control Object/Wind,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Curve/Arc,Blender command equivalent,Create an editable Blender curve primitive; construction and parameterization differ from XSI
+Model/Get/Primitive/Curve/Blender Tools/Bezier Circle (Blender),Blender command equivalent,curve.primitive_bezier_circle_add
+Model/Get/Primitive/Curve/Blender Tools/Bezier Curve (Blender),Blender command equivalent,curve.primitive_bezier_curve_add
+Model/Get/Primitive/Curve/Blender Tools/NURBS Circle (Blender),Blender command equivalent,curve.primitive_nurbs_circle_add
+Model/Get/Primitive/Curve/Blender Tools/NURBS Curve (Blender),Blender command equivalent,curve.primitive_nurbs_curve_add
+Model/Get/Primitive/Curve/Circle,Blender command equivalent,Blender NURBS Circle
+Model/Get/Primitive/Curve/Spiral,Blender command equivalent,Create an editable Blender curve primitive; construction and parameterization differ from XSI
+Model/Get/Primitive/Curve/Square,Blender command equivalent,Create an editable Blender curve primitive; construction and parameterization differ from XSI
+Model/Get/Primitive/Geometry Shader Primitive,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Implicit/Arc,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Bone,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Model/Get/Primitive/Implicit/Circle,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Cone,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Cube,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Cylinder,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Disc,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Grid,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Sphere,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Spiral,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Square,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Implicit/Torus,Blender command equivalent,"Non-rendering Blender wire helper from a native factory conversion. Static creation snapshot; native implicit parameter editor/history, native glyphs, constraints and conversion semantics are not reconstructed."
+Model/Get/Primitive/Lattice,Blender command equivalent,Fit and connect a subdivided lattice to selected geometry
+Model/Get/Primitive/Light/Associate Light,Blender command equivalent,Set a Blender light-link receiver collection from selected geometry; differs from XSI light association.
+Model/Get/Primitive/Light/Flat,Blender command equivalent,Blender Area Light
+Model/Get/Primitive/Light/Infinite,Blender command equivalent,Blender Sun
+Model/Get/Primitive/Light/Light Box,Blender command equivalent,Create six inward-facing Blender area lights around the cursor; not the native light-box rig.
+Model/Get/Primitive/Light/Light Rig from Image,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Light/More...,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Model/Get/Primitive/Light/Neon,Blender command equivalent,"Blender rectangular area light, not the native Softimage light primitive"
+Model/Get/Primitive/Light/Point,Blender command equivalent,object.light_add
+Model/Get/Primitive/Light/Spot,Blender command equivalent,object.light_add
+Model/Get/Primitive/Model/Biped - Box,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Biped - Rig,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Model/Biped - SI|3D Skeleton,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Model/Biped - Skeleton,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Model/Body - Man,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Body - Woman,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Character - Man,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Face - Man,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Face - Woman,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Bull,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Car,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Fish,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Horse,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Lizard,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - Male,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Mesh - T_rex,Blender command equivalent,"Import polygon geometry evaluated by installed Softimage, with Y-up converted to Blender Z-up. Rigging, UVs, shaders, animation and native operator history are not converted."
+Model/Get/Primitive/Model/Quadruped - Rig,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Model/Skeleton - Man - Basic,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Model/Skeleton - Man - Complete,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Model/Skeleton - Woman - Basic,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Model/Skeleton - Woman - Complete,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Null,Blender command equivalent,Blender Empty
+Model/Get/Primitive/Point Cloud/Cone,Blender command equivalent,"Create a Blender Point Cloud with the recorded native default point positions. Native implicit parameters, ICE trees and construction history are not reconstructed."
+Model/Get/Primitive/Point Cloud/Cube,Blender command equivalent,"Create a Blender Point Cloud with the recorded native default point positions. Native implicit parameters, ICE trees and construction history are not reconstructed."
+Model/Get/Primitive/Point Cloud/Cylinder,Blender command equivalent,"Create a Blender Point Cloud with the recorded native default point positions. Native implicit parameters, ICE trees and construction history are not reconstructed."
+Model/Get/Primitive/Point Cloud/Disc,Blender command equivalent,"Create a Blender Point Cloud with the recorded native default point positions. Native implicit parameters, ICE trees and construction history are not reconstructed."
+Model/Get/Primitive/Point Cloud/Empty,Blender command equivalent,"Create a Blender Point Cloud with the recorded native default point positions. Native implicit parameters, ICE trees and construction history are not reconstructed."
+Model/Get/Primitive/Point Cloud/Grid,Blender command equivalent,"Create a Blender Point Cloud with the recorded native default point positions. Native implicit parameters, ICE trees and construction history are not reconstructed."
+Model/Get/Primitive/Point Cloud/Sphere,Blender command equivalent,"Create a Blender Point Cloud with the recorded native default point positions. Native implicit parameters, ICE trees and construction history are not reconstructed."
+Model/Get/Primitive/Point Cloud/Torus,Blender command equivalent,"Create a Blender Point Cloud with the recorded native default point positions. Native implicit parameters, ICE trees and construction history are not reconstructed."
+Model/Get/Primitive/Polygon Mesh/Cone...,Blender command equivalent,openxsi.primitive_parameters
+Model/Get/Primitive/Polygon Mesh/Cube...,Blender command equivalent,openxsi.primitive_parameters
+Model/Get/Primitive/Polygon Mesh/Cylinder...,Blender command equivalent,openxsi.primitive_parameters
+Model/Get/Primitive/Polygon Mesh/Disc...,Blender command equivalent,openxsi.primitive_parameters
+Model/Get/Primitive/Polygon Mesh/Dodecahedron...,Blender command equivalent,"Native mesh, no add-on required"
+Model/Get/Primitive/Polygon Mesh/Empty,Blender command equivalent,openxsi.empty_mesh
+Model/Get/Primitive/Polygon Mesh/Grid...,Blender command equivalent,openxsi.primitive_parameters
+Model/Get/Primitive/Polygon Mesh/Icosahedron...,Blender command equivalent,"Native mesh, no add-on required"
+Model/Get/Primitive/Polygon Mesh/Octahedron...,Blender command equivalent,"Native mesh, no add-on required"
+Model/Get/Primitive/Polygon Mesh/Rhombicosidodecahedron...,Blender command equivalent,"Native mesh, no add-on required"
+Model/Get/Primitive/Polygon Mesh/Soccer Ball,Blender command equivalent,"Native mesh, no add-on required"
+Model/Get/Primitive/Polygon Mesh/Sphere...,Blender command equivalent,openxsi.sphere_parameters
+Model/Get/Primitive/Polygon Mesh/Tetrahedron...,Blender command equivalent,"Native mesh, no add-on required"
+Model/Get/Primitive/Polygon Mesh/Torus...,Blender command equivalent,openxsi.primitive_parameters
+Model/Get/Primitive/Stand-in,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Get/Primitive/Surface/Cone,Blender command equivalent,"Editable Blender NURBS surface patches; axes, topology and seams differ from native XSI primitives."
+Model/Get/Primitive/Surface/Cube,Blender command equivalent,"Editable Blender NURBS surface patches; axes, topology and seams differ from native XSI primitives."
+Model/Get/Primitive/Surface/Cylinder,Blender command equivalent,surface.primitive_nurbs_surface_cylinder_add
+Model/Get/Primitive/Surface/Disc,Blender command equivalent,"Editable Blender NURBS surface patches; axes, topology and seams differ from native XSI primitives."
+Model/Get/Primitive/Surface/Grid,Blender command equivalent,surface.primitive_nurbs_surface_surface_add
+Model/Get/Primitive/Surface/Sphere,Blender command equivalent,surface.primitive_nurbs_surface_sphere_add
+Model/Get/Primitive/Surface/Torus,Blender command equivalent,surface.primitive_nurbs_surface_torus_add
+Model/Modify/Component/Attach/Detach Volume Deform,Blender command equivalent,"Blender lattice deformation of the active object, not an XSI component-volume operator."
+Model/Modify/Component/Inspect Volume Deform...,Blender command equivalent,"Blender lattice deformation of the active object, not an XSI component-volume operator."
+Model/Modify/Component/Mark Hard Edge/Vertex,Blender command equivalent,Mark selected Blender edges sharp; native hard-vertex behavior is not implemented
+Model/Modify/Component/Move Point Tool,Blender command equivalent,transform.translate
+Model/Modify/Component/Proportional,Blender command equivalent,Toggle Blender proportional editing; native falloff and interaction differ
+Model/Modify/Component/Proportional Setup...,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Model/Modify/Component/Relative Mode,Blender command equivalent,Toggle zero-based translation offsets in the OpenXSI component-position fields. Native rotate/scale relative modes are not reproduced.
+Model/Modify/Component/Set Edge/Vertex Crease Value,Blender command equivalent,"Set Blender crease_edge and crease_vert attributes on selected mesh components, range zero to one"
+Model/Modify/Component/Set User Normals/Auto,Blender command equivalent,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Set User Normals/Average,Blender command equivalent,"Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack"
+Model/Modify/Component/Set User Normals/Copy,Blender command equivalent,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Set User Normals/Invert,Blender command equivalent,"Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack"
+Model/Modify/Component/Set User Normals/Normalize,Blender command equivalent,"Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack"
+Model/Modify/Component/Set User Normals/Paste,Blender command equivalent,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Set User Normals/Polygon,Blender command equivalent,"Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack"
+Model/Modify/Component/Set User Normals/Reset,Blender command equivalent,"Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack"
+Model/Modify/Component/Set User Normals/Set Value...,Blender command equivalent,"Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack"
+Model/Modify/Component/Set User Normals/Settings...,Blender command equivalent,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Set User Normals/User,Blender command equivalent,Blender custom corner normals; copied normals require identical corner topology.
+Model/Modify/Component/Set User Normals/Vertex,Blender command equivalent,"Blender custom corner normals on selected vertices (all in Object mode); not native normal-editor parity; vertex selection only, object-space unit vectors, no distance-threshold merging or native normal stack"
+Model/Modify/Component/Tweak Component Tool,Blender command equivalent,Blender Move
+Model/Modify/Component/Tweak User Normals Tool,Blender command equivalent,Use Blender custom-normal rotation on selected edit-mesh normals.
+Model/Modify/Component/View Plane Pivot Transform Tool,Blender command equivalent,Activate Blender move with View orientation and 3D Cursor pivot; native pivot interaction differs.
+Model/Modify/Component/View Plane Proportional Transform Tool,Blender command equivalent,Blender move tool with View orientation and proportional editing
+Model/Modify/Component/Volume Deform Setup...,Blender command equivalent,"Blender lattice deformation of the active object, not an XSI component-volume operator."
+Model/Modify/Curve/Add-Point Tool by Bezier-Knot Points,Blender command equivalent,"Blender selected control-point extrusion, not native XSI add-point interaction"
+Model/Modify/Curve/Add-Point Tool by CVs,Blender command equivalent,Blender Extrude selected endpoints
+Model/Modify/Curve/Add-Point Tool by Knot Points,Blender command equivalent,"Blender selected control-point extrusion, not native XSI add-point interaction"
+Model/Modify/Curve/Align Bezier Handles,Blender command equivalent,Blender Aligned handles
+Model/Modify/Curve/Align Bezier Handles Back to Forward,Blender command equivalent,"Align opposite selected Bezier handles, retaining their lengths; native knot handling is unverified"
+Model/Modify/Curve/Align Bezier Handles Forward to Back,Blender command equivalent,"Align opposite selected Bezier handles, retaining their lengths; native knot handling is unverified"
+Model/Modify/Curve/Clean,Blender command equivalent,Reduce selected Bezier control points using Blender decimation at 0.5; not native curve cleanup tolerances
+Model/Modify/Curve/Delete Point Tool,Blender command equivalent,Blender Delete selection menu
+Model/Modify/Curve/Insert Bezier-Knot,Blender command equivalent,Blender Subdivide selected segments
+Model/Modify/Curve/Insert Knot,Blender command equivalent,Blender Subdivide selected segments
+Model/Modify/Curve/Inverse,Blender command equivalent,curve.switch_direction
+Model/Modify/Curve/Make Bezier-Knots Corners,Blender command equivalent,Blender Vector handles
+Model/Modify/Curve/Make Knot Segments Linear,Blender command equivalent,Blender Vector handles on Bezier curves
+Model/Modify/Curve/Make Knots Bezier,Blender command equivalent,Blender Convert selected splines to Bezier
+Model/Modify/Curve/Make Knots Non-Bezier,Blender command equivalent,Blender Convert selected splines to NURBS
+Model/Modify/Curve/Open/Close,Blender command equivalent,curve.cyclic_toggle
+Model/Modify/Curve/Raise Degree,Blender command equivalent,"Raise Blender NURBS order by one, maximum six; shape preservation is not guaranteed"
+Model/Modify/Curve/Remove Knots,Blender command equivalent,Blender Dissolve selected points
+Model/Modify/Curve/Reparameterize,Blender command equivalent,Blender NURBS/spline edit; no native XSI knot-vector equivalence is claimed.
+Model/Modify/Curve/Set Knots Multiplicity,Blender command equivalent,Blender NURBS/spline edit; no native XSI knot-vector equivalence is claimed.
+Model/Modify/Curve/Shift U,Blender command equivalent,Blender NURBS/spline edit; no native XSI knot-vector equivalence is claimed.
+Model/Modify/Curve/Stitch,Blender command equivalent,Blender Make Segment between selected spline endpoints; not native tolerance stitching
+Model/Modify/Curve/Tweak Curve,Blender command equivalent,Blender Move selected points
+Model/Modify/Deform/Bend,Blender command equivalent,Blender Simple Deform modifier
+Model/Modify/Deform/Bulge,Blender command equivalent,"Editable Blender modifier; parameters, axes and evaluation differ from XSI"
+Model/Modify/Deform/Cluster Center,Blender command equivalent,Create a Blender Hook and control null for selected vertices; not an XSI cluster-center property.
+Model/Modify/Deform/Fold,Blender command equivalent,Blender Simple Deform bend; not the XSI fold operator.
+Model/Modify/Deform/Footprints (ICE),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Modify/Deform/Push,Blender command equivalent,Blender Shrink/Fatten selected mesh components
+Model/Modify/Deform/Quick Stretch,Blender command equivalent,"Editable Blender modifier; parameters, axes and evaluation differ from XSI"
+Model/Modify/Deform/Randomize,Blender command equivalent,transform.vertex_random
+Model/Modify/Deform/Relax,Blender command equivalent,Blender Smooth selected vertices
+Model/Modify/Deform/Shape Jitter,Blender command equivalent,Seeded displacement of selected Blender mesh vertices; not the native ICE compound.
+Model/Modify/Deform/Shear,Blender command equivalent,transform.shear
+Model/Modify/Deform/Shrink Wrap,Blender command equivalent,"Editable Blender modifier; parameters, axes and evaluation differ from XSI"
+Model/Modify/Deform/Smooth,Blender command equivalent,mesh.vertices_smooth
+Model/Modify/Deform/Taper,Blender command equivalent,Blender Simple Deform modifier
+Model/Modify/Deform/Twist,Blender command equivalent,Blender Simple Deform modifier
+Model/Modify/Deform/Wave,Blender command equivalent,"Editable Blender modifier; parameters, axes and evaluation differ from XSI"
+Model/Modify/Deform/by Cage,Blender command equivalent,Blender deform modifier with selected target; Mesh/Surface Deform are bound in the current rest pose.
+Model/Modify/Deform/by Curve,Blender command equivalent,"Editable Blender modifier; parameters, axes and evaluation differ from XSI"
+Model/Modify/Deform/by Lattice,Blender command equivalent,"Editable Blender modifier; parameters, axes and evaluation differ from XSI"
+Model/Modify/Deform/by Spine,Blender command equivalent,Blender deform modifier with selected target; Mesh/Surface Deform are bound in the current rest pose.
+Model/Modify/Deform/by Surface,Blender command equivalent,Blender deform modifier with selected target; Mesh/Surface Deform are bound in the current rest pose.
+Model/Modify/Deform/by Volume,Blender command equivalent,Create/toggle a Blender lattice deformer for the active object; native volume-deform evaluation differs.
+Model/Modify/Model/Add Empty Delta,Blender command equivalent,Store an instance transform snapshot as an OpenXSI JSON record; not an XSI model delta.
+Model/Modify/Model/Advanced/Commit To Reference,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Modify/Model/Convert To Reference...,Blender command equivalent,Write selected objects to a new .blend collection library and instance it. Refuses to overwrite existing files.
+Model/Modify/Model/Export Delta,Blender command equivalent,Export an OpenXSI instance-transform JSON snapshot to a new JSON file; not native XSI delta data.
+Model/Modify/Model/Import Delta,Blender command equivalent,Apply an OpenXSI instance-transform JSON snapshot; does not read XSI .delta files.
+Model/Modify/Model/Make Referenced Model Local,Blender command equivalent,Append a local copy of the selected instance collection from its Blender source library.
+Model/Modify/Model/Set Resolution/First Resolution,Blender command equivalent,Restore the offloaded Blender collection instance; native multiple-resolution semantics differ.
+Model/Modify/Model/Set Resolution/OffLoaded,Blender command equivalent,Unload the selected Blender collection instance while retaining its source library path.
+Model/Modify/Model/Set Resolution/Second Resolution,Blender command equivalent,Choose and instance a Blender collection as resolution two; not an XSI external model resolution.
+Model/Modify/Model/Set Resolution/Third Resolution,Blender command equivalent,Choose and instance a Blender collection as resolution three; not an XSI external model resolution.
+Model/Modify/Model/Update Referenced Model,Blender command equivalent,Reload the selected instance collection's Blender library; affects all users of that library.
+Model/Modify/Poly. Mesh/Add Edge Tool,Blender command equivalent,Connect selected vertices
+Model/Modify/Poly. Mesh/Add Smooth Edge Loop Tool,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Add Vertex Tool,Blender command equivalent,Add a point at the scene 3D cursor
+Model/Modify/Poly. Mesh/Add/Edit Polygon Tool,Blender command equivalent,Blender Poly Build tool
+Model/Modify/Poly. Mesh/Apply Slice Between Two Vertices,Blender command equivalent,Connect selected vertices through faces
+Model/Modify/Poly. Mesh/Apply Thickness,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Bevel Components,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Boolean/Difference,Blender command equivalent,Editable Boolean modifiers on active mesh; operands retained
+Model/Modify/Poly. Mesh/Boolean/Intersection,Blender command equivalent,Editable Boolean modifiers on active mesh; operands retained
+Model/Modify/Poly. Mesh/Boolean/Union,Blender command equivalent,Editable Boolean modifiers on active mesh; operands retained
+Model/Modify/Poly. Mesh/Bridge Boundary Points/Edges,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Bridge Polygons,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Cap Hole,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Collapse Components,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Delete Components,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Dice Polygons,Blender command equivalent,Grid subdivision of selected components
+Model/Modify/Poly. Mesh/Disconnect Components,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Dissolve Components,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Dissolve and Clean Adjacent Vertices,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Duplicate Polygons,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Duplicate Polygons Along Curve,Blender command equivalent,Face-patch copies along one curve; no banking
+Model/Modify/Poly. Mesh/Extrude Along Axis,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Extrude Along Curve,Blender command equivalent,Translate extrusion steps along one curve; no banking
+Model/Modify/Poly. Mesh/Extrude Along Normal,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Filter Edges,Blender command equivalent,"Select edges by boundary, length or adjacent-face count"
+Model/Modify/Poly. Mesh/Filter Points,Blender command equivalent,"Select points by boundary, position length or valence"
+Model/Modify/Poly. Mesh/Filter Polygons,Blender command equivalent,"Select polygons by boundary, area or side count"
+Model/Modify/Poly. Mesh/Inset Polygons,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Invert Polygons,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Knife Tool,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Local Subdivision Refinement,Blender command equivalent,Subdivide selected components
+Model/Modify/Poly. Mesh/Offset Polygons Contour,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Polygon Reduction,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Quadrangulate,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Slice Polygons,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Spin Edges,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Split Edge Tool,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Split Edges (with split control),Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Split Polygon Tool,Blender command equivalent,Blender Knife tool
+Model/Modify/Poly. Mesh/Subdivide Polygons/Edges,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Symmetrize Polygons,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Triangulate,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Turn Polygon Internal Edges,Blender command equivalent,Alternate triangulation; creates triangle faces
+Model/Modify/Poly. Mesh/Weld Boundary Points/Edges,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Weld Point Tool,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Poly. Mesh/Weld Points To Target,Blender command equivalent,openxsi.polygon_command
+Model/Modify/Surf. Mesh/Clean,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Modify/Surf. Mesh/Delete Trim,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Modify/Surf. Mesh/Extend to Curve,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Modify/Surf. Mesh/Insert Knot Curve,Blender command equivalent,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Invert Normals,Blender command equivalent,curve.switch_direction
+Model/Modify/Surf. Mesh/Open/Close,Blender command equivalent,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Remove Knot,Blender command equivalent,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Reparameterize,Blender command equivalent,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Shift UV,Blender command equivalent,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Snip,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Model/Modify/Surf. Mesh/Stitch,Blender command equivalent,"Copy two bicubic patches, align their chosen boundaries and join them into one Surface object. Patches retain separate coincident control points; not a welded native patch."
+Model/Modify/Surf. Mesh/Swap UV,Blender command equivalent,"Blender NURBS control-grid operation; knot placement, shape preservation and trimming semantics differ from XSI."
+Model/Modify/Surf. Mesh/Trim by Projection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Property/Annotation,Blender command equivalent,Text object used as a scene label; not the native Annotation property/editor
+Property/Attribute Display,Blender command equivalent,Inspect active Blender viewport overlays; not XSI attribute display properties.
+Property/Binormal,Blender command equivalent,Explicit Blender data operation; native XSI property schema and operator history are not reproduced.
+Property/Color At Vertices Map,Blender command equivalent,Creates a Blender corner color attribute; XSI map projection semantics are not reproduced
+Property/CustomColor,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Property/Delete Override,Blender command equivalent,Restore the display properties stored by OpenXSI Override; not native XSI override removal.
+Property/Display,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Property/GATOR,Blender command equivalent,"Add a Blender Data Transfer modifier for custom normals only; UVs, weights, shapes and XSI GATOR matching are not transferred."
+Property/Geometry Approximation,Blender command equivalent,Blender subdivision modifier; not the complete XSI Geometry Approximation property
+Property/Map Paint Tools/Brush Properties...,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Property/Map Paint Tools/Paint Push Tool,Blender command equivalent,Enter Blender Sculpt mode using the current Blender brush. Native push-paint maps and brush properties differ.
+Property/Map Paint Tools/Paint Tool,Blender command equivalent,Enter Blender Weight Paint for the active vertex group. XSI weight-map paint semantics and brush settings differ.
+Property/Map Paint Tools/Paint Vertex Color Tool,Blender command equivalent,Enter Blender Vertex Paint for the active corner color attribute. Native CAV/brush semantics differ.
+Property/Override,Blender command equivalent,"Store and temporarily override Blender object color, display type and render visibility; not an XSI parameter override set."
+Property/Point Oven Morph Property,Blender command equivalent,Read an MDD vertex cache through Blender Mesh Cache; point count and order must match. This does not load the Point Oven plug-in.
+Property/Polygon Cluster Visibility,Blender command equivalent,Hide selected edit-mesh faces in Blender; native polygon-cluster visibility properties differ.
+Property/Render Map,Blender command equivalent,Edit Blender bake settings; does not run a bake or reproduce XSI render maps.
+Property/Static KineState,Blender command equivalent,Inspect delta transforms and transform locks; not XSI Static KineState evaluation.
+Property/Store in Override/Geometry Approximation,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Property/Store in Override/Materials,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Property/Store in Override/Selected Properties,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Property/Store in Override/Visibility,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Property/Symmetry Map,Blender command equivalent,Explicit Blender data operation; native XSI property schema and operator history are not reproduced.
+Property/Synoptic,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Property/Tangent,Blender command equivalent,Explicit Blender data operation; native XSI property schema and operator history are not reproduced.
+Property/TextProp,Blender command equivalent,Explicit Blender data operation; native XSI property schema and operator history are not reproduced.
+Property/Texture Map/Camera,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Map/Cubic,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Map/Cylindrical,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Map/Spatial,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Map/Spherical,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Map/Texture Map,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Map/UV,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Map/XY,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Map/XZ,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Map/YZ,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Projection/Camera Projection,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Projection/Connect to Projection,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Property/Texture Projection/Connect to Support,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Property/Texture Projection/Constrain Support to Bounding Box,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Property/Texture Projection/Contour Stretch UVs,Blender command equivalent,"Evaluated OpenXSI counterpart; see DEFERRED-OPERATIONS-0.401.md for supported cases, native evidence and remaining differences."
+Property/Texture Projection/Create New Projection...,Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Texture Projection/Cubic,Blender command equivalent,"Native-derived static object-relative projection on a new UV/UVW layer. Preserves existing maps; no native support, history or property editor."
+Property/Texture Projection/Cylindrical,Blender command equivalent,"Native-derived static object-relative projection on a new UV/UVW layer. Preserves existing maps; no native support, history or property editor."
+Property/Texture Projection/Planar XY,Blender command equivalent,"Native-derived static object-relative projection on a new UV/UVW layer. Preserves existing maps; no native support, history or property editor."
+Property/Texture Projection/Planar XZ,Blender command equivalent,"Native-derived static object-relative projection on a new UV/UVW layer. Preserves existing maps; no native support, history or property editor."
+Property/Texture Projection/Planar YZ,Blender command equivalent,"Native-derived static object-relative projection on a new UV/UVW layer. Preserves existing maps; no native support, history or property editor."
+Property/Texture Projection/Spatial,Blender command equivalent,"Native-derived static object-relative projection on a new UV/UVW layer. Preserves existing maps; no native support, history or property editor."
+Property/Texture Projection/Spherical,Blender command equivalent,"Native-derived static object-relative projection on a new UV/UVW layer. Preserves existing maps; no native support, history or property editor."
+Property/Texture Projection/UV,Blender command equivalent,"Native-derived static object-relative projection on a new UV/UVW layer. Preserves existing maps; no native support, history or property editor."
+Property/Texture Projection/Unique UVs (polymesh),Blender command equivalent,"Working image-lookup node group / static UV workflow. Preserves authored materials. Still-image polygon scope; native clip editor, mappable ICE/hair parameters, support history and exact PPG remain incomplete."
+Property/Transform Setup,Blender command equivalent,Blender workflow equivalent; exact Softimage behavior remains unverified
+Property/Ultimapper,Blender command equivalent,Open Blender bake settings. Does not launch a bake or reconstruct XSI Ultimapper.
+Property/User Data Map/Edit User Data Value,Blender command equivalent,"Typed sparse per-point data on vertex-group clusters. OpenXSI storage; native binary format, non-point clusters and picking sessions differ."
+Property/User Data Map/New Template,Blender command equivalent,"Typed sparse per-point data on vertex-group clusters. OpenXSI storage; native binary format, non-point clusters and picking sessions differ."
+Property/User Data Map/New Template Parameter,Blender command equivalent,"Typed sparse per-point data on vertex-group clusters. OpenXSI storage; native binary format, non-point clusters and picking sessions differ."
+Property/User Data Map/New Templated Data Map,Blender command equivalent,"Typed sparse per-point data on vertex-group clusters. OpenXSI storage; native binary format, non-point clusters and picking sessions differ."
+Property/User Data Map/Set User Data Value,Blender command equivalent,"Typed sparse per-point data on vertex-group clusters. OpenXSI storage; native binary format, non-point clusters and picking sessions differ."
+Property/Weight Map,Blender command equivalent,"Blender vertex group weights, not an XSI weight-map property"
+Render/Get/Clip/Create Clip from File...,Blender command equivalent,Blender image datablock / Render Result; no XSI clip objects
+Render/Get/Clip/Create Clip from Source/Blender equivalents/Load Image...,Blender command equivalent,Load Blender image datablock; no XSI source/clip relationship
+Render/Get/Clip/Create Clip from Source/XSI source/clip system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Clip/Create Source from File...,Blender command equivalent,Blender image datablock / Render Result; no XSI clip objects
+Render/Get/Clip/Delete Unused Image Sources,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Clip/Delete Unused Image Sources and Clips,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Bump Map/Blender equivalents/Bump Node,Blender command equivalent,Unconnected Blender shader node; connect it in Shader Editor
+Render/Get/Shader/Bump Map/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Contour/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor; this does not implement the XSI shader slot
+Render/Get/Shader/Contour/XSI shader system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Displacement/Blender equivalents/Displacement Node,Blender command equivalent,Unconnected Blender shader node; connect it in Shader Editor
+Render/Get/Shader/Displacement/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Environment/Blender equivalents/World Options...,Blender command equivalent,Blender world settings
+Render/Get/Shader/Lightmap/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor; this does not implement the XSI shader slot
+Render/Get/Shader/Lightmap/XSI shader system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Material/Blender equivalents/Material Options...,Blender command equivalent,Active Blender material
+Render/Get/Shader/Photon (=)/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor; this does not implement the XSI shader slot
+Render/Get/Shader/Photon (=)/XSI shader system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Photon Volume/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor; this does not implement the XSI shader slot
+Render/Get/Shader/Photon Volume/XSI shader system unavailable,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Shadow (=)/Blender equivalents/Light Path Node,Blender command equivalent,Unconnected Blender shader node; connect it in Shader Editor
+Render/Get/Shader/Shadow (=)/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Surface (=)/Ambient Occlusion,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Anisotropic,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Architectural (multi-output),Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Blinn,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Clips/Blender equivalents/Image Texture...,Blender command equivalent,Add an image texture node; connect it in Shader Editor
+Render/Get/Shader/Surface (=)/Clips/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Surface (=)/Constant,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Cook Torrance,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Disconnect,Blender command equivalent,"Disconnect active Blender material Surface output links, retaining shader nodes; shared materials affect every user."
+Render/Get/Shader/Surface (=)/Edit,Blender command equivalent,Inspect active Blender material surface parameters; not the XSI shader PPG.
+Render/Get/Shader/Surface (=)/Edit Conversions,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Insert/Blender equivalents/Image Texture...,Blender command equivalent,Add an image texture node; connect it in Shader Editor
+Render/Get/Shader/Surface (=)/Insert/Blender equivalents/Shader Editor,Blender command equivalent,openxsi.display
+Render/Get/Shader/Surface (=)/Lambert,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Material (mia),Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/More...,Blender command equivalent,Blender Shader Editor
+Render/Get/Shader/Surface (=)/Phong,Blender command equivalent,Compact Phong inspector; editable Blender shader counterpart
+Render/Get/Shader/Surface (=)/Sources/Blender equivalents/Image Texture...,Blender command equivalent,Image texture node; connect in Shader Editor
+Render/Get/Shader/Surface (=)/Strauss,Blender command equivalent,New Blender material approximation replaces active material
+Render/Get/Shader/Surface (=)/Toon Host,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint Ambient,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint Highlight,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint RimLight,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint Rounded,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Surface (=)/Toon Paint and Host,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Get/Shader/Volume/Blender equivalents/Principled Volume,Blender command equivalent,New Blender volume material
+Render/Get/Texture/Blender equivalents/Load Image Texture...,Blender command equivalent,Image Texture node; connect in Shader Editor
+Render/Modify/Ambience,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Modify/Materials,Blender command equivalent,Material Manager: shelf and real Blender shader editor
+Render/Modify/Projection/Blender equivalents/UV Editor,Blender command equivalent,Blender UV Editor
+Render/Modify/Shader,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Modify/Texture/Blender equivalents/Shader Editor,Blender command equivalent,Blender Shader Editor
+Render/Pass/Edit/Delete Current Pass,Blender command equivalent,Delete current View Layer; keep at least one
+Render/Pass/Edit/Duplicate Current Pass,Blender command equivalent,Copy current Blender View Layer
+Render/Pass/Edit/Edit Current Pass,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Pass/Edit/Initialize Sky Shader,Blender command equivalent,Enable Blender World nodes; no XSI sky shader
+Render/Pass/Edit/New Pass/Ambient,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Ambient/Diffuse,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Based on Layers,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Caustics,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Depth,Blender command equivalent,Copy View Layer and enable Z output
+Render/Pass/Edit/New Pass/Diffuse,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Empty,Blender command equivalent,"Blender empty View Layer, not an XSI render pass"
+Render/Pass/Edit/New Pass/Global Illumination,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Glow,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Highlight,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Image Based Lighting,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Isolate Matte,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Lens Flare,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/More...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/RGBA Matte,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Reflection,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Refraction,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Selective Shadow,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Shadow,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/Toon,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Edit/New Pass/Volumic,Blender command equivalent,New Blender View Layer with these render outputs enabled; not an XSI pass shader or composited pass
+Render/Pass/Edit/New Pass/White Matte,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Pass/Partition/Add to Partition,Blender command equivalent,Blender collections; not exclusive per-pass partitions
+Render/Pass/Partition/New Partition,Blender command equivalent,Blender collections; not exclusive per-pass partitions
+Render/Pass/Partition/Remove from Partition,Blender command equivalent,Blender collections; not exclusive per-pass partitions
+Render/Render/Export/All Passes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Export/Current Pass,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Export/Selected Object...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Export/Selected Passes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Preview,Blender command equivalent,Rendered viewport preview; not the XSI shaderball preview
+Render/Render/Regions/Active Viewport Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Regions/All Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Regions/Display/Alpha,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/Alpha-Blended RGB,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/Blue,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/Green,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/RGB Only,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Display/Red,Blender command equivalent,Set display channels in an existing Blender Render Result image editor; does not create an XSI render region.
+Render/Render/Regions/Hide/Unhide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Refresh,Blender command equivalent,Render current View Layer and frame
+"Render/Render/Regions/Refresh Mode/Camera, Time and Region State",Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Refresh Mode/Interactive,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Refresh Mode/Manual,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Copy/Active Viewport to All Viewports,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Copy/Active Viewport to Current Pass,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Copy/Active Viewport to Global Renderer,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Copy/Current Pass to Active Viewport,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Regions/Region Tool,Blender command equivalent,Blender camera render border
+Render/Render/Regions/Save Region Image As...,Blender command equivalent,Blender image datablock / Render Result; no XSI clip objects
+Render/Render/Regions/Track Selection,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Render/All Passes,Blender command equivalent,Render Blender camera using current/all enabled View Layers
+Render/Render/Render/Copy Render Options...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Render/Current Frame,Blender command equivalent,Render Blender camera using current/all enabled View Layers
+Render/Render/Render/Current Frame (All Passes),Blender command equivalent,Render Blender camera using current/all enabled View Layers
+Render/Render/Render/Current Pass,Blender command equivalent,Render Blender camera using current/all enabled View Layers
+Render/Render/Render/KA_BatchMaker,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Render/Render/Render/Pass Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Render/Render Manager...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Render/Renderer Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Render/Scene Options...,Blender command equivalent,Blender settings popup; not an XSI property editor
+Render/Render/Render/Selected Passes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Cloth/From Selection,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Create/Cloth/Local Cloth Cluster,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Active Rigid Body,Blender command equivalent,Add/configure active mesh rigid body
+Simulate/Create/Rigid Body/Compound Rigid Body,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Environment,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Create/Rigid Body/Multi Constraint Tool/Ball and Socket,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Multi Constraint Tool/Fixed,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Multi Constraint Tool/Hinge,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Multi Constraint Tool/Slider,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Multi Constraint Tool/Spring,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Create/Rigid Body/Passive Rigid Body,Blender command equivalent,Add/configure active mesh rigid body
+Simulate/Create/Rigid Body/Rigid Constraint/Ball and Socket,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Rigid Body/Rigid Constraint/Fixed,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Rigid Body/Rigid Constraint/Hinge,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Rigid Body/Rigid Constraint/Slider,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Rigid Body/Rigid Constraint/Spring,Blender command equivalent,Two selected mesh rigid bodies; pivot at 3D cursor
+Simulate/Create/Soft Body/From Selection,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Get/Force/Attractor,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Drag,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Eddy,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Fan,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Gravity,Blender command equivalent,Scene gravity used by Blender physics; not an XSI force object
+Simulate/Get/Force/Toric,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Get/Force/Turbulence,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Vortex,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Get/Force/Wind,Blender command equivalent,Blender field equivalent; not an identical XSI force
+Simulate/Modify/Cloth/Apply Force,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Cloth/Blender Options/Physics Options...,Blender command equivalent,Live Blender physics settings
+Simulate/Modify/Cloth/Disconnect Obstacle/Force/Emitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Cloth/Set Obstacle,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Modify/Deform/Bend,Blender command equivalent,Blender Simple Deform modifier
+Simulate/Modify/Deform/Bulge,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Cluster Center,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Fold,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Footprints (ice),Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Push,Blender command equivalent,Blender Shrink/Fatten selected mesh components
+Simulate/Modify/Deform/Quick Stretch,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Randomize,Blender command equivalent,Blender selected-component transform
+Simulate/Modify/Deform/Relax,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/Shape Jitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/Shear,Blender command equivalent,Blender selected-component transform
+Simulate/Modify/Deform/Shrink Wrap,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/Smooth,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/Taper,Blender command equivalent,Blender Simple Deform modifier
+Simulate/Modify/Deform/Twist,Blender command equivalent,Blender Simple Deform modifier
+Simulate/Modify/Deform/Wave,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/by Cage,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/by Curve,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/by Lattice,Blender command equivalent,Editable Blender modifier; cage requires Bind
+Simulate/Modify/Deform/by Spine,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/by Surface,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Deform/by Volume,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Rigid Body/Add Compound Shape...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Rigid Body/Edit Rigid Body...,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Modify/Rigid Body/Edit Simulation Properties...,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Modify/Rigid Body/Remove Rigid Body,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+Simulate/Modify/Rigid Body/Set Initial State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Rigid Body/Use Animation as Initial State,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Shader,Blender command equivalent,Active Blender material options
+Simulate/Modify/Soft Body/Apply Force,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Soft Body/Blender Options/Physics Options...,Blender command equivalent,Live Blender physics settings
+Simulate/Modify/Soft Body/Disconnect Obstacle/Force/Emitter,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Simulate/Modify/Soft Body/Set Obstacle,Blender command equivalent,Blender rigid-body world or physics modifier on active mesh
+View/Animation/Animation Editor,Blender command equivalent,Blender Graph Editor
+View/Animation/Animation Layer Manager,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Animation/Animation Mixer,Blender command equivalent,Blender NLA Editor
+View/Animation/Cache Manager,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/Animation/Camera Sequencer Editor,Blender command equivalent,"Blender Video Sequencer, not XSI camera cuts"
+View/Animation/DopeSheet,Blender command equivalent,Blender Dope Sheet
+View/Animation/Expression Editor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Animation/Keyable Parameters Editor,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/Animation/Keying Panel,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/Animation/Lip Sync,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Animation/Parameter Connection Editor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Animation/Shape Manager,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/Animation/Weight Editor,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/Animation/Weight Paint Panel,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Compositing/Fx Color Selector,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Compositing/Fx Operator Selector,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Compositing/Fx Paint Brush List,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Compositing/Fx Tree,Blender command equivalent,Blender Compositor
+View/Compositing/Fx Viewer,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Customize Toolbars...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/General/Audio Output Monitor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/General/Browser,Blender command equivalent,Blender File Browser
+View/General/Custom Display Host,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/General/Explorer,Blender command equivalent,Alias for the custom XSI Explorer tree and preview
+View/General/External Files Manager,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/General/Mini Transform Panel,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/General/Netview,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/General/Object View,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/General/Preset Manager,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/General/Scene Debugger,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/General/Scene Layer Manager,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/General/Scene Search,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/General/Schematic,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/General/SpreadSheet,Blender command equivalent,Blender Spreadsheet
+View/General/Synoptic Editor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/General/XSI Explorer,Blender command equivalent,Embedded property hierarchy and area-local Blender preview
+View/ICE/ICE Attribute Editor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/ICE/ICE Compound Version Manager,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/ICE/ICE Tree,Blender command equivalent,Blender Geometry Nodes; no ICE compatibility
+View/Layouts/1024 x 768,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Autohide,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Camera Sequencer,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Compositing,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Default,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Dual,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Edit Current Layout,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Exit Layout Editing,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Face Robot,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Save Layouts,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Layouts/Tools Development Environment,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Manage...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/New Custom Relational View,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/New Custom Shelf...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/New Custom Toolbar...,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Hide All,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/MCP,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Main Shelf,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Module Menu,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Panel Switcher,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Playback,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Restore Default,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Send To,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Show All,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Timeline,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Optional Panels/Timerange,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Rendering/Texturing/Copy Render Options,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Rendering/Texturing/Image Clip Viewer,Blender command equivalent,Blender Image Editor
+View/Rendering/Texturing/Material Manager,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/Rendering/Texturing/Material Panel,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/Rendering/Texturing/Render Manager,Blender command equivalent,Bounded Blender inspector; not a full reconstruction of the named XSI editor
+View/Rendering/Texturing/Render Preview,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Rendering/Texturing/Render Tree,Blender command equivalent,Blender Shader Editor
+View/Rendering/Texturing/Shader Code Editor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Rendering/Texturing/Shader Version Manager,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Rendering/Texturing/Shaderball Viewer,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Rendering/Texturing/Texture Editor,Blender command equivalent,Blender UV Editor
+View/Rendering/Texturing/Texture Layer Editor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Scripting/Plugin Manager,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Scripting/SDK Explorer,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Scripting/Script Editor,Blender command equivalent,Blender Text Editor
+View/Scripting/Scripted Operator Editor,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Scripting/Text Editor,Blender command equivalent,Blender Text Editor
+View/Toolbars/Camera Sequencer Playcontrols,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Toolbars/Camera Sequencer Tools,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Toolbars/Main Shelf,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Toolbars/Palettes,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Toolbars/Panel Switcher,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Toolbars/Scripts,Reference only - disabled at this menu path,No action wired at this exact reference entry
+View/Toolbars/Syflex,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Window/Close All,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Window/Minimize All,Reference only - disabled at this menu path,No action wired at this exact reference entry
+Window/Restore All,Reference only - disabled at this menu path,No action wired at this exact reference entry

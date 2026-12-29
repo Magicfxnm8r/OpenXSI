@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deprecated Redshift Shaders &amp; Migration — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Materials, Shaders &amp; Redshift &rsaquo; <strong>Deprecated Redshift Shaders &amp; Migration</strong></span>
+    <a href="../index.html#redshift-deprecated" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Deprecated Redshift Shaders &amp; Migration</h1>
+  <p>Based directly on the official <strong>Redshift 3.0.67 for Softimage</strong> documentation, three legacy shaders are deprecated. OpenXSI continues to <strong>import and translate them automatically</strong> when opening older Softimage <code>.scn</code> scenes, while guiding new work toward the current 3.0.67 replacements.</p>
+
+<div class="callout deprecated">
+  <div class="callout-title">Deprecated: Redshift Architectural (Architectural.html)</div>
+  <strong>Official Notice:</strong> <em>"THIS SHADER IS DEPRECATED!! PLEASE USE THE REDSHIFT MATERIAL SHADER INSTEAD!"</em><br>
+  <strong>OpenXSI Behavior:</strong> Legacy <code>.scn</code> materials using <code>Redshift_Architectural</code> are still translated in full (including its 7-tab Softimage PPG, diffuse/reflection/refraction/BRDF/translucency/cutout/bump/displacement). For new materials, use <code>Redshift_StandardMaterial</code> or <code>Redshift_Material</code>.
+</div>
+
+<div class="callout deprecated">
+  <div class="callout-title">Deprecated: Matte Shadow Catcher Shader (Matte+Shadow+Catcher.html)</div>
+  <strong>Official Notice:</strong> <em>"THIS SHADER IS DEPRECATED!! PLEASE USE THE REDSHIFT MATTE OBJECT PROPERTIES INSTEAD!"</em><br>
+  <strong>OpenXSI Behavior:</strong> Legacy <code>Matte Shadow Catcher</code> materials are automatically migrated onto object-level <a href="redshift-matte.html"><code>Redshift_Matte_Parameters</code></a> and Cycles Shadow Catcher during import. For new setups, apply Matte Parameters to objects or pass partitions directly.
+</div>
+
+<div class="callout deprecated">
+  <div class="callout-title">Deprecated: Redshift Normal Map Shader (Normal+Map.html)</div>
+  <strong>Official Notice:</strong> <em>"THIS SHADER IS DEPRECATED. PLEASE USE THE BUMP MAP SHADER INSTEAD."</em><br>
+  <strong>OpenXSI Behavior:</strong> Use <code>Redshift_BumpMap</code> with <code>Input Map Type</code> set to <code>Tangent-Space Normal (2)</code> or <code>Object-Space Normal (1)</code>. Legacy <code>NormalMap</code> nodes found in older <code>.scn</code> scenes are still converted automatically to <code>ShaderNodeNormalMap</code>.
+</div>
+  <div class="pager"><a href="redshift-utilities.html">&larr; Redshift Utility &amp; Texture Shaders</a><a href="image-clips.html">Image Clips, .pic Files &amp; Color Profiles &rarr;</a></div>
+</body>
+</html>

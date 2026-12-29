@@ -1,0 +1,336 @@
+{
+  "Drag": {
+    "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DForceDrag.spdl",
+    "sha256": "192fa067ecb2c944fd8884cb0850fcce74207695a0f63c7ada2f3c2534cf4c4d",
+    "fields": {
+      "mute": {
+        "label": "Mute",
+        "items": []
+      },
+      "ampl": {
+        "label": "Amplitude",
+        "items": []
+      },
+      "assume_area": {
+        "label": "Assume Size",
+        "items": []
+      },
+      "area_radius": {
+        "label": "Radius",
+        "items": []
+      },
+      "flow_type": {
+        "label": "Flow Type",
+        "items": [
+          [
+            "0",
+            "Laminar"
+          ],
+          [
+            "1",
+            "Turbulent"
+          ]
+        ]
+      }
+    }
+  },
+  "Eddy": {
+    "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DForceEddy2.spdl",
+    "sha256": "2d02fb47d0e9dbd66071754fc79bac8b32c8814ca2c9cdf764eed6cea88c9598",
+    "fields": {
+      "mute": {
+        "label": "Mute",
+        "items": []
+      },
+      "tangential_component": {
+        "label": "Tangential Component",
+        "items": []
+      },
+      "flow_viscosity": {
+        "label": "Flow Viscosity",
+        "items": []
+      },
+      "use_size": {
+        "label": "Use Size",
+        "items": []
+      },
+      "radial_component": {
+        "label": "Radial Component",
+        "items": []
+      },
+      "axial_component": {
+        "label": "Axial Component",
+        "items": []
+      },
+      "radius": {
+        "label": "Radius",
+        "items": []
+      },
+      "range": {
+        "label": "Drop Length",
+        "items": []
+      },
+      "radial_decay": {
+        "label": "Radial Decay",
+        "items": []
+      },
+      "axial_decay": {
+        "label": "Axial Decay",
+        "items": []
+      }
+    }
+  },
+  "Fan": {
+    "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DForceFan2.spdl",
+    "sha256": "5afaeca0d9e70bf8f234278c3ef9b545845696c1c336af3f54942e949bfae754",
+    "fields": {
+      "mute": {
+        "label": "Mute",
+        "items": []
+      },
+      "velocity": {
+        "label": "Velocity",
+        "items": []
+      },
+      "flow_viscosity": {
+        "label": "Flow Viscosity",
+        "items": []
+      },
+      "use_size": {
+        "label": "Use Size",
+        "items": []
+      },
+      "radius": {
+        "label": "Radius",
+        "items": []
+      },
+      "range": {
+        "label": "Drop Length",
+        "items": []
+      },
+      "radial_decay": {
+        "label": "Radial Decay",
+        "items": []
+      },
+      "axial_decay": {
+        "label": "Axial Decay",
+        "items": []
+      }
+    }
+  },
+  "Gravity": {
+    "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DForceGravity.spdl",
+    "sha256": "d8afdb8a40c479443544edfb2807cd61cba636c67d4c70c6b122d3d27d9cec0a",
+    "fields": {
+      "mute": {
+        "label": "Mute",
+        "items": []
+      },
+      "ampl": {
+        "label": "Amplitude",
+        "items": []
+      }
+    }
+  },
+  "Toric": {
+    "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DForceToric2.spdl",
+    "sha256": "67b20815eaa64e830f244ad487bbe5b995de2343d46a73d99bc8c5137d5dbf70",
+    "fields": {
+      "mute": {
+        "label": "Mute",
+        "items": []
+      },
+      "flow_viscosity": {
+        "label": "Flow Viscosity",
+        "items": []
+      },
+      "use_size": {
+        "label": "Use Size",
+        "items": []
+      },
+      "tangential_component": {
+        "label": "Tangential Component",
+        "items": []
+      },
+      "radial_component": {
+        "label": "Radial Component",
+        "items": []
+      },
+      "axial_component": {
+        "label": "Axial Component",
+        "items": []
+      },
+      "main_radius": {
+        "label": "Main Radius",
+        "items": []
+      },
+      "section_radius": {
+        "label": "Cross Section",
+        "items": []
+      },
+      "extent": {
+        "label": "Extent",
+        "items": []
+      },
+      "decay": {
+        "label": "Decay",
+        "items": []
+      }
+    }
+  },
+  "Turbulence": {
+    "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DForceTurbulence2.spdl",
+    "sha256": "e3bf6f9f85fb2eb61b4ac7ecc28055e1a8c279844e12c9534815770749044a0b",
+    "fields": {
+      "mute": {
+        "label": "Mute",
+        "items": []
+      },
+      "ampl": {
+        "label": "Amplitude",
+        "items": []
+      },
+      "attenuation": {
+        "label": "Decay",
+        "items": []
+      },
+      "isofreq": {
+        "label": "All Frequencies",
+        "items": []
+      },
+      "freqx": {
+        "label": "Frequency X",
+        "items": []
+      },
+      "freqy": {
+        "label": "Frequency Y",
+        "items": []
+      },
+      "freqz": {
+        "label": "Frequency Z",
+        "items": []
+      },
+      "freqtime": {
+        "label": "Time frequency",
+        "items": []
+      },
+      "complexity": {
+        "label": "Turbulence Complexity",
+        "items": []
+      },
+      "noisetype": {
+        "label": "Noise Type",
+        "items": [
+          [
+            "0",
+            "Simplex"
+          ],
+          [
+            "1",
+            "Perlin"
+          ]
+        ]
+      },
+      "seed": {
+        "label": "Seed",
+        "items": []
+      }
+    }
+  },
+  "Wind": {
+    "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DForceWind2.spdl",
+    "sha256": "29434053055c0cb54e8e8bf585ddbf4d9d1f17971ded1e1b8c38be8125d168e1",
+    "fields": {
+      "mute": {
+        "label": "Mute",
+        "items": []
+      },
+      "flow_viscosity": {
+        "label": "Flow Viscosity",
+        "items": []
+      },
+      "use_size": {
+        "label": "Use Size",
+        "items": []
+      },
+      "velocity": {
+        "label": "Wind Velocity",
+        "items": []
+      }
+    }
+  },
+  "Wave": {
+    "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DWave.spdl",
+    "sha256": "e6d02b8bec3d19639cf9ec4d54ed116573edf1cd8ea93191f2e56abad852f1c8",
+    "fields": {
+      "type": {
+        "label": "Type",
+        "items": [
+          [
+            "0",
+            "Circular"
+          ],
+          [
+            "1",
+            "Planar"
+          ],
+          [
+            "2",
+            "Spherical"
+          ]
+        ]
+      },
+      "vel": {
+        "label": "Velocity",
+        "items": []
+      },
+      "acc": {
+        "label": "Acceleration",
+        "items": []
+      },
+      "vert_start": {
+        "label": "Start",
+        "items": []
+      },
+      "vert_end": {
+        "label": "End",
+        "items": []
+      },
+      "period": {
+        "label": "Period in Space",
+        "items": []
+      },
+      "time_period": {
+        "label": "Period in Time",
+        "items": []
+      },
+      "dir": {
+        "label": "Displacement Direction",
+        "items": [
+          [
+            "0",
+            "Up"
+          ],
+          [
+            "1",
+            "Direction"
+          ],
+          [
+            "2",
+            "Normal"
+          ]
+        ]
+      }
+    }
+  },
+  "Volume Deform": {
+    "source": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DPropVolumeOp.spdl",
+    "sha256": "4a96b4f98c2a7791b0f2d578562ba4cff5e106edf360418600486fb73765d374",
+    "fields": {
+      "radius": {
+        "label": "Radius",
+        "items": []
+      }
+    }
+  }
+}

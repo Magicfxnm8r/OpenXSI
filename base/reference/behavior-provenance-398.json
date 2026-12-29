@@ -1,0 +1,20 @@
+{
+  "native_version": "13.2.163.0",
+  "sources": [
+    {
+      "path": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\keymaps\\Softimage.xsikm",
+      "sha256": "37302bae1975035de964fdfc6d20f7563a33d554067b93a7bb9308c5a1b6870d"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\ToggleVisibility.html",
+      "sha256": "d697a99a8ce6526c29cf9bc6406dcaeb9704eb2ec8eabae7b99d5631ade6781c"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\view_viewing_ShowingandHidingSpecificObjects.htm",
+      "sha256": "b5fe596a5eba9a351a9b1ef4efc0a5f5f91354b877ede1f59b8bd797b18fa754"
+    }
+  ],
+  "native_case": "Sphere selected; viewport visibility true -> false -> true; selection retains sphere; render visibility stays true",
+  "visual_source": "User native Explorer screenshot b1f0000f; original small vector glyphs reconstructed from that reference, no Autodesk bitmap assets redistributed",
+  "limits": "One native object-toggle case; no full selection/pass/override or native Phong render parity"
+}

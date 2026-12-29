@@ -1,0 +1,28 @@
+# User Data Map operations — 0.392
+
+Five commands from the 51-operation queue now have bounded working counterparts under Model > Get > Property > User Data Map: New Template, New Template Parameter, New Templated Data Map, Set User Data Value and Edit User Data Value. Forty-six operations from that queue remain disabled. This is one real release, not 51 artificial builds.
+
+## Use
+
+1. Select an editable object in Object mode and choose New Template. New Template Parameter adds Float, Integer, Boolean or String fields. Without a template it creates CustomPset automatically. Names receive numeric suffixes on duplicates. Numeric fields use hard ranges and optional UI slider ranges.
+2. On a polygon mesh with a nonempty vertex-group point cluster, choose New Templated Data Map. Select an existing nonempty template, a name and a point cluster. A template can live on another object. The new map initially contains no initialized component records.
+3. Enter mesh Edit mode and select vertices inside the cluster. Choose Set or Edit User Data Value, and choose the map if several cover that selection. Unset components show template defaults without being initialized. The first selected point, in ascending Blender index order, supplies a complete record. OK writes all fields to every selected point; Cancel writes nothing. This overwrites the other selected points' complete records, as documented by Softimage.
+4. Successful component writes return to Object mode so Blender's global Undo can restore these object-level records. The form states this explicitly. Undo/Redo is tested there. Re-enter Edit mode to edit another component selection. Cancel preserves Edit mode. This mode transition differs from Softimage and is not presented as native parity.
+
+## Preservation and bounded implementation
+
+Templates are real typed object custom-property groups plus a JSON schema. Maps store sparse typed records, UUID template references and captured cluster membership/topology in OpenXSI JSON on their object. Save/reopen retains records and Unicode strings. Vertex movement and template-owner renaming retain access. Template structure is locked once referenced, following the native warning against schema changes. Missing templates preserve records but block inspection; changed topology, cluster membership or cluster names block editing rather than silently reassign data. Restoring the captured structure restores access.
+
+Only point clusters represented by existing vertex groups are supported. Edge, polygon, sample, NURBS and native binary-blob maps, binary interchange, arbitrary custom types, native picking sessions and ICE integration remain unfinished. This build supports 24 scalar fields per template, strings up to 65,536 characters and 16 MiB of new record data per write. Parameter names use ASCII identifiers up to 40 characters. Templates must have at least one field to create a map. Native empty-template behavior and general parameter-set editing are not fully reconstructed. Component data is not animated. Shift+P is not newly bound.
+
+Changes validate before record writes; commit failures roll back this tool's metadata and typed properties. Unrelated object data is left alone. Renaming a vertex group currently blocks access because this build has no stable group UUID. Topology checks compare indexed connectivity, not geometric correspondence after arbitrary index-preserving edits. Other editing tools do not automatically propagate or interpolate records. Unsupported menu entries remain grey.
+
+## Evidence and tests
+
+The installed Softimage 2015 SP2 API produced a fresh cube fixture with cluster points 0, 2 and 5, four scalar types, empty initial entries, two distinct populated entries and one untouched point. A scripted complete-record multi-write reproduces the documented first-component rule. This is a native API observation plus documented interaction behavior, not a native dialog event test. The successful probe, result and source fingerprints are retained under reference/. Failed exploratory probes remain outside the release and are not counted as successful evidence. The dedicated worker closed after atomic export.
+
+33 data/preservation checks pass, including native fixture replay, range/type rejection, rollback, cross-object templates, topology/membership guards and save/reopen. Fifteen self-closing desktop checks pass using real keyboard/mouse events in all five custom forms, actual toolbar-command dispatch, Cancel, Set/Edit and Undo/Redo. Ten inherited suites pass: menu_batch, modeling_completion, modeling_behavior, polygon_primitives, sphere_parity, workflow_states, submenus, primitive_behavior, projection_native and projection_behavior. The new userdata suite is an eleventh passing suite in the regression runner.
+
+The compact forms share the reviewed native-style primitive palette and controls and use native documented field labels. Rendered Blender forms were inspected. No fresh side-by-side native PPG screenshot was captured, so appearance remains unverified. Existing native menu-template provenance is retained; this is not a fresh capture of plug-in-expanded native menus. No route is fully native-certified.
+
+The native Modeling/shared-property catalog has 397 leaves: 330 bounded counterparts, 67 disabled. Six Boolean aliases and 55 supplemental tools stay separate. The requested queue now has 46 remaining: Extract from Surface (1), Control Object (11), Implicit (12), Brush Properties (1), Store in Override (4), Texture Map (10), Texture Projection (7). All earlier builds are preserved. Blender 5.2 remains the runtime and the 5.3 planning note is retained.

@@ -1,0 +1,15 @@
+# OpenXSI 0.421 — live proportional influence display
+
+With a mesh in Point/Edit mode, turn on Prop and right-click it to edit MoveProportional settings. Distance Limit changes the radius, Falloff Profile selects the displacement profile, Consider Neighborhood uses edge-distance connectivity, and Projected from View uses projected distance. The right-click menu also offers Open MoveProportional for a compact popup containing the same controls.
+
+The previous red-only preview is replaced by a blue-to-purple-to-red influence display. Zero influence is blue, increasing influence becomes purple and red, and selected anchor points remain blue, following the supplied capture. Hidden points are omitted. The read-only overlay does not recolor mesh data or materials. A refresh timer redraws views while Prop is enabled, so settings edited in the popup update visible point colors without confirming the popup. Explorer viewports are excluded.
+
+Eleven focused checks compare predicted preview weights against actual numeric proportional translations for Smooth, Linear, Sphere, Root, Sharp, Constant and Inverse Square. They also check color endpoints/intermediate values, selected anchors and expanded radius. Random continues to show its influence envelope rather than pretending to preview exact random displacement. Seven regression suites pass, including proportional movement, preview distances/connectivity/projection, Y-up coordinates, construction modes, visibility and keyboard mapping.
+
+A dedicated self-closing Blender desktop fixture enabled Prop on a selected sphere point, captured radius 3 and 6, opened the settings popup and actually right-clicked the Prop button. The sphere gradient, popup and actual right-click menu captures were inspected. This is Blender runtime and visual evidence, not a fresh native Softimage replay.
+
+## Remaining native differences
+
+This improves the existing proportional editing counterpart; it does not finish the entire native MoveProportional editor. Softimage's editable profile graph, independent Falloff Bias, Global/Local reference choice, separate neighborhood-with-Euclidean-distance option, NURBS U/V surface limits, Move Point Tool Tagged Points Only and editable previous proportional operators are not implemented here. The settings explicitly identify the missing curve/Bias support. The right-click UI retains Blender's standard context commands before the custom settings, and the compact popup is not the native floating PPG. Object/lattice/curve influence-color previews and exact native modal preview behavior are not certified. Active mesh preview and deterministic numeric translation were checked; no full native parity is claimed.
+
+The installed Softimage 2015 guide and user screenshot support the workflow specification. Source paths/hashes are retained in reference/prop-421.json. Earlier releases are preserved. Use **Launch-OpenXSI.cmd**; Blender 5.2 remains the baseline and previous deferred features remain deferred.

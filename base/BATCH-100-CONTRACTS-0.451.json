@@ -1,0 +1,702 @@
+[
+  {
+    "path": "Animate/Actions/Apply/Paste Action...",
+    "contract": "Creates a real NLA clip for a compatible stored action with a chosen start and time scale",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. One object/active action slot, 1\u2013256 numeric components, at most512sampleframes/100000component-samples. Numeric RNA driver sampling is supported; native expressions, action source types, mixer reconnect/retarget rules and all-source semantics are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Actions/Apply/Reconnect Animation Mixer",
+    "contract": "Rebinds an owned action clip or recreates a missing owned NLA track using the retained action reference",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. One object/active action slot, 1\u2013256 numeric components, at most512sampleframes/100000component-samples. Numeric RNA driver sampling is supported; native expressions, action source types, mixer reconnect/retarget rules and all-source semantics are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Actions/Store/Animated Parameters - Fcurves & Expressions",
+    "contract": "Samples active-slot animated and driven numeric RNA channels into a separate action",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. One object/active action slot, 1\u2013256 numeric components, at most512sampleframes/100000component-samples. Numeric RNA driver sampling is supported; native expressions, action source types, mixer reconnect/retarget rules and all-source semantics are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Actions/Store/Character Key Set - Animation or Current Values",
+    "contract": "Copies matching selected character-set F-curves and captures other selected component values at the current frame",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. One object/active action slot, 1\u2013256 numeric components, at most512sampleframes/100000component-samples. Numeric RNA driver sampling is supported; native expressions, action source types, mixer reconnect/retarget rules and all-source semantics are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Actions/Store/Character Key Set - Current Values",
+    "contract": "Captures the chosen character-set numeric components as constant current-value keys",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. One object/active action slot, 1\u2013256 numeric components, at most512sampleframes/100000component-samples. Numeric RNA driver sampling is supported; native expressions, action source types, mixer reconnect/retarget rules and all-source semantics are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Actions/Store/Character Key Set - Fcurves",
+    "contract": "Copies only matching active-slot F-curves from the chosen character set",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. One object/active action slot, 1\u2013256 numeric components, at most512sampleframes/100000component-samples. Numeric RNA driver sampling is supported; native expressions, action source types, mixer reconnect/retarget rules and all-source semantics are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Actions/Store/Keyable Parameters - All Sources",
+    "contract": "Samples the explicit or stored keyable numeric component list into a separate action",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. One object/active action slot, 1\u2013256 numeric components, at most512sampleframes/100000component-samples. Numeric RNA driver sampling is supported; native expressions, action source types, mixer reconnect/retarget rules and all-source semantics are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Actions/Store/Marked Parameters - All Sources",
+    "contract": "Samples the explicit marked numeric component list into a separate action",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. One object/active action slot, 1\u2013256 numeric components, at most512sampleframes/100000component-samples. Numeric RNA driver sampling is supported; native expressions, action source types, mixer reconnect/retarget rules and all-source semantics are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Actions/Store/Transformations - All Sources",
+    "contract": "Samples object location, rotation representation and scale channels, including numeric driver values",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. One object/active action slot, 1\u2013256 numeric components, at most512sampleframes/100000component-samples. Numeric RNA driver sampling is supported; native expressions, action source types, mixer reconnect/retarget rules and all-source semantics are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Biped - Define Step Marks",
+    "contract": "Creates actual foot-position marker empties at sampled scene frames from tagged pose bones",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history. Position markers only, at most257frames; no native foot-contact detection or step solver.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Biped - Deform Motion",
+    "contract": "Copies the active action and offsets the tagged root bone location F-curves without editing the source action",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history. Root-location curve offset only; no native motion-deformation/retargeting engine.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Biped Dog Leg Guide",
+    "contract": "Creates editable procedural guide joints with an additional hock segment",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Biped Guide",
+    "contract": "Creates editable guide empties using 19 measured native biped control anchors, converted from native Y-up and scaled from nominal20units",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Biped Tags/Center of Gravity",
+    "contract": "Stores an existing pose-bone name as the managed center-of-gravity tag",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Biped Tags/Left Foot",
+    "contract": "Stores an existing pose-bone name as the managed left-foot tag",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Biped Tags/Right Foot",
+    "contract": "Stores an existing pose-bone name as the managed right-foot tag",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Constraints Outside Model Boundaries/Activate",
+    "contract": "Unmutes constraints whose targets are outside the active object hierarchy",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Constraints Outside Model Boundaries/Deactivate",
+    "contract": "Mutes constraints whose targets are outside the active object hierarchy",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Constraints Outside Model Boundaries/Remove",
+    "contract": "Removes constraints whose targets are outside the active object hierarchy",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Constraints Outside Model Boundaries/Select",
+    "contract": "Selects selectable external targets used by object or pose-bone constraints",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Hierarchy from Guide",
+    "contract": "Creates a real parented empty hierarchy from the managed guide, preserving world joint positions",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Quadruped Guide",
+    "contract": "Creates an editable procedural horizontal-spine four-leg guide",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Rig from Biped Dog Leg Guide",
+    "contract": "Converts a matching managed dog-leg guide into a real armature with bounded two-bone IK controls",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Rig from Biped Guide",
+    "contract": "Converts a matching managed biped guide into a real armature and four actual IK limb-control pairs",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Character/Rig from Quadruped Guide",
+    "contract": "Converts a matching managed quadruped guide into a real armature with actual foot IK controls",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Managed guides only, at most256joints. Basic biped19anchors and complete49anchors are measured subsets of the410-object native guide. Dog-leg/quadruped guides are procedural; bone layout, simple two-bone IK, poles and controls are not native rigs. Conversion is a current-frame snapshot, not live guide history.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Blend",
+    "contract": "Joins selected curve endpoints using the existing host Make Segment tool",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Draw Cubic by Knot Points",
+    "contract": "Creates the existing bounded editable cubic host spline",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Extract Segment",
+    "contract": "Separates selected spline points into actual curve geometry",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Extract from Edges",
+    "contract": "Extracts selected mesh edges into actual host curve geometry",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Extract from Subcurves",
+    "contract": "Separates selected spline geometry into another actual curve object",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Extract from Surface",
+    "contract": "Creates the existing retained NURBS isoparametric extraction link",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Fillet Intersection",
+    "contract": "Creates an analytic sampled fillet between two straight polygon-curve rays",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Fit on Curve",
+    "contract": "Fits a sampled editable NURBS curve to the source curve",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Intersect Surfaces",
+    "contract": "Creates retained sampled triangle-intersection curves from two bounded surfaces",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Merge",
+    "contract": "Joins selected curve data into the active curve object",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Curve/Sketch",
+    "contract": "Activates the actual host curve draw tool; real mouse strokes add curve points",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model curve implementation and its context restrictions. Native knot/continuity/drawing semantics differ; straight-ray fillets and bounded evaluated triangle intersections only.",
+    "evidence": "validation/batch-desktop-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Parameter/Custom Property Wizard",
+    "contract": "Creates a named typed object custom property: float, integer, boolean or text; existing property names are preserved",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Parameter/New DisplayInfo from Marked Parameters",
+    "contract": "Binds numeric RNA component paths to an actual editable sidebar panel and viewport value labels",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Skeleton/Align Root to First Bone",
+    "contract": "Aligns selected root-bone roll using the first child direction",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model armature workflow. Host bones/roll/Locked Track differ from XSI chains, roots, effectors, preferred axes and SI|3D interaction.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Skeleton/Align Root to First Bone When Drawing",
+    "contract": "Toggles the retained setting that creates a root helper aligned with newly created chains",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model armature workflow. Host bones/roll/Locked Track differ from XSI chains, roots, effectors, preferred axes and SI|3D interaction.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Skeleton/Chain Preferred Axis",
+    "contract": "Sets selected edit-bone roll to zero",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model armature workflow. Host bones/roll/Locked Track differ from XSI chains, roots, effectors, preferred axes and SI|3D interaction.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Skeleton/Chain Up-Vector",
+    "contract": "Creates actual Locked Track constraints and up-vector target empties",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model armature workflow. Host bones/roll/Locked Track differ from XSI chains, roots, effectors, preferred axes and SI|3D interaction.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Skeleton/Create Spine",
+    "contract": "Creates an editable straight host bone chain",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model armature workflow. Host bones/roll/Locked Track differ from XSI chains, roots, effectors, preferred axes and SI|3D interaction.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Skeleton/Create Tail",
+    "contract": "Creates an editable straight host bone chain",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model armature workflow. Host bones/roll/Locked Track differ from XSI chains, roots, effectors, preferred axes and SI|3D interaction.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Skeleton/Draw Bones",
+    "contract": "Activates the actual edit-armature extrusion tool",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model armature workflow. Host bones/roll/Locked Track differ from XSI chains, roots, effectors, preferred axes and SI|3D interaction.",
+    "evidence": "validation/batch-desktop-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Create/Skeleton/SI|3D Skeleton Drawing",
+    "contract": "Activates host armature extrusion as a bounded skeleton-drawing counterpart",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Reuses the existing Model armature workflow. Host bones/roll/Locked Track differ from XSI chains, roots, effectors, preferred axes and SI|3D interaction.",
+    "evidence": "validation/batch-desktop-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Deform/Bulge",
+    "contract": "Adds a relative shape-key radial bulge with a quadratic falloff along local Z",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Deform/Fold",
+    "contract": "Adds a relative shape-key hinge rotation above a chosen local Z pivot",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Deform/Footprints (ice)",
+    "contract": "Adds a relative shape-key Gaussian downward stamp around a chosen world-space marker",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Deform/Quick Stretch",
+    "contract": "Adds a relative shape-key local-Z stretch with compensating radial scale",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Deform/Shape Jitter",
+    "contract": "Adds a seeded relative shape-key displacement of mesh points",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Deform/by Spine",
+    "contract": "Adds a real Curve modifier with a selected independent curve target",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Deform/by Surface",
+    "contract": "Creates and binds a real Surface Deform modifier to an independent mesh target",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Deform/by Volume",
+    "contract": "Creates an owned editable 3x3x3 Lattice cage and actual Lattice modifier",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Envelope/Associate Bounding Volume/Exclusive",
+    "contract": "Assigns inside-volume points exclusively to the chosen unlocked influence group",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Vertex-group/host-armature operations only. Volume masks require static closed triangle meshes. Mirroring uses local-X geometry pairs and limited side-name conventions; moved/topology-changed templates and locked influences are refused. Set Reference Poses/Reset Actor store/restore pose bases, not native envelope bind matrices or IK-control transforms; animated armatures are preserved.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Envelope/Associate Bounding Volume/Inclusive",
+    "contract": "Adds the chosen unlocked influence group to inside-volume points while retaining other influences",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Vertex-group/host-armature operations only. Volume masks require static closed triangle meshes. Mirroring uses local-X geometry pairs and limited side-name conventions; moved/topology-changed templates and locked influences are refused. Set Reference Poses/Reset Actor store/restore pose bases, not native envelope bind matrices or IK-control transforms; animated armatures are preserved.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Envelope/Associate Bounding Volume/Limit",
+    "contract": "Removes the chosen influence outside the selected closed mesh volume",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Vertex-group/host-armature operations only. Volume masks require static closed triangle meshes. Mirroring uses local-X geometry pairs and limited side-name conventions; moved/topology-changed templates and locked influences are refused. Set Reference Poses/Reset Actor store/restore pose bases, not native envelope bind matrices or IK-control transforms; animated armatures are preserved.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Envelope/Create Symmetry Mapping Template",
+    "contract": "Stores mutual nearest mirrored-X point pairs with a geometry/topology fingerprint",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Vertex-group/host-armature operations only. Volume masks require static closed triangle meshes. Mirroring uses local-X geometry pairs and limited side-name conventions; moved/topology-changed templates and locked influences are refused. Set Reference Poses/Reset Actor store/restore pose bases, not native envelope bind matrices or IK-control transforms; animated armatures are preserved.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Envelope/Mirror Weights",
+    "contract": "Mirrors selected point weights using the verified pair map and .L/.R or _L/_R group-name remapping",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Vertex-group/host-armature operations only. Volume masks require static closed triangle meshes. Mirroring uses local-X geometry pairs and limited side-name conventions; moved/topology-changed templates and locked influences are refused. Set Reference Poses/Reset Actor store/restore pose bases, not native envelope bind matrices or IK-control transforms; animated armatures are preserved.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Envelope/Reassign Locally",
+    "contract": "Assigns selected points exclusively to one unlocked influence group",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Vertex-group/host-armature operations only. Volume masks require static closed triangle meshes. Mirroring uses local-X geometry pairs and limited side-name conventions; moved/topology-changed templates and locked influences are refused. Set Reference Poses/Reset Actor store/restore pose bases, not native envelope bind matrices or IK-control transforms; animated armatures are preserved.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Envelope/Remove Deformers",
+    "contract": "Removes explicitly named unlocked vertex influence groups while retaining other groups and the armature",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Vertex-group/host-armature operations only. Volume masks require static closed triangle meshes. Mirroring uses local-X geometry pairs and limited side-name conventions; moved/topology-changed templates and locked influences are refused. Set Reference Poses/Reset Actor store/restore pose bases, not native envelope bind matrices or IK-control transforms; animated armatures are preserved.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Envelope/Reset Actor",
+    "contract": "Restores stored pose-bone basis matrices or identity on an unanimated armature",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Vertex-group/host-armature operations only. Volume masks require static closed triangle meshes. Mirroring uses local-X geometry pairs and limited side-name conventions; moved/topology-changed templates and locked influences are refused. Set Reference Poses/Reset Actor store/restore pose bases, not native envelope bind matrices or IK-control transforms; animated armatures are preserved.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Envelope/Set Reference Poses",
+    "contract": "Captures pose-bone basis matrices for the bounded Reset Actor workflow",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Vertex-group/host-armature operations only. Volume masks require static closed triangle meshes. Mirroring uses local-X geometry pairs and limited side-name conventions; moved/topology-changed templates and locked influences are refused. Set Reference Poses/Reset Actor store/restore pose bases, not native envelope bind matrices or IK-control transforms; animated armatures are preserved.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Shape/Convert Shape Reference Mode...",
+    "contract": "Converts managed relative shape reference behavior to Local Relative tangent-frame transport, Object Relative fixed delta, or Absolute fixed object-space coordinates for subsequent Basis edits",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Managed reference modes support only ordinary unmodified meshes with relative keys, up to64keys/100000shape-points; changed topology/membership or authored key edits pause updates. Local mode uses a simple geometric tangent frame, not native reference-frame transport. There is no upstream native Modeling/Shape history or cluster mixer. Driver output is clamped to0\u20131.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Shape/Deform Keys/Apply Deform Key",
+    "contract": "Sets the chosen non-Basis relative shape weight to one",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Managed reference modes support only ordinary unmodified meshes with relative keys, up to64keys/100000shape-points; changed topology/membership or authored key edits pause updates. Local mode uses a simple geometric tangent frame, not native reference-frame transport. There is no upstream native Modeling/Shape history or cluster mixer. Driver output is clamped to0\u20131.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Shape/Deform Keys/Link Deform with Orientation...",
+    "contract": "Creates a real shape-value driver from a selected object or bone local rotation component",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Managed reference modes support only ordinary unmodified meshes with relative keys, up to64keys/100000shape-points; changed topology/membership or authored key edits pause updates. Local mode uses a simple geometric tangent frame, not native reference-frame transport. There is no upstream native Modeling/Shape history or cluster mixer. Driver output is clamped to0\u20131.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Shape/Deform Keys/Link Deform with...",
+    "contract": "Creates a real shape-value driver from one independent source numeric RNA component",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Managed reference modes support only ordinary unmodified meshes with relative keys, up to64keys/100000shape-points; changed topology/membership or authored key edits pause updates. Local mode uses a simple geometric tangent frame, not native reference-frame transport. There is no upstream native Modeling/Shape history or cluster mixer. Driver output is clamped to0\u20131.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Shape/Deform Keys/Save Deform Key",
+    "contract": "Captures the current mesh shape mix as a new relative key and enrolls the keys in the selected managed reference mode",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Managed reference modes support only ordinary unmodified meshes with relative keys, up to64keys/100000shape-points; changed topology/membership or authored key edits pause updates. Local mode uses a simple geometric tangent frame, not native reference-frame transport. There is no upstream native Modeling/Shape history or cluster mixer. Driver output is clamped to0\u20131.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Deform/Shape/Preferences...",
+    "contract": "Sets the default managed shape reference mode and host shape-edit/display preferences",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels. Managed reference modes support only ordinary unmodified meshes with relative keys, up to64keys/100000shape-points; changed topology/membership or authored key edits pause updates. Local mode uses a simple geometric tangent frame, not native reference-frame transport. There is no upstream native Modeling/Shape history or cluster mixer. Driver output is clamped to0\u20131.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Model/Get/Primitive/Model/Biped - Rig",
+    "contract": "Creates a procedural host biped IK rig",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. This does not import the native model asset. Biped anchors derive from measured native controls; female proportions are a procedural X-width variant. Native man/woman meshes, full rigs, naming, controllers, envelopes and SI|3D skeleton classes are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Model/Get/Primitive/Model/Biped - SI|3D Skeleton",
+    "contract": "Creates a procedural host biped armature skeleton",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. This does not import the native model asset. Biped anchors derive from measured native controls; female proportions are a procedural X-width variant. Native man/woman meshes, full rigs, naming, controllers, envelopes and SI|3D skeleton classes are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Model/Get/Primitive/Model/Biped - Skeleton",
+    "contract": "Creates a procedural host biped armature skeleton",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. This does not import the native model asset. Biped anchors derive from measured native controls; female proportions are a procedural X-width variant. Native man/woman meshes, full rigs, naming, controllers, envelopes and SI|3D skeleton classes are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Model/Get/Primitive/Model/Quadruped - Rig",
+    "contract": "Creates a procedural host quadruped IK rig",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. This does not import the native model asset. Biped anchors derive from measured native controls; female proportions are a procedural X-width variant. Native man/woman meshes, full rigs, naming, controllers, envelopes and SI|3D skeleton classes are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Model/Get/Primitive/Model/Skeleton - Man - Basic",
+    "contract": "Creates a procedural host biped armature skeleton",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. This does not import the native model asset. Biped anchors derive from measured native controls; female proportions are a procedural X-width variant. Native man/woman meshes, full rigs, naming, controllers, envelopes and SI|3D skeleton classes are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Model/Get/Primitive/Model/Skeleton - Man - Complete",
+    "contract": "Creates a procedural host biped armature skeleton with additional finger bones",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. This does not import the native model asset. Biped anchors derive from measured native controls; female proportions are a procedural X-width variant. Native man/woman meshes, full rigs, naming, controllers, envelopes and SI|3D skeleton classes are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Model/Get/Primitive/Model/Skeleton - Woman - Basic",
+    "contract": "Creates a procedural host biped armature skeleton",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. This does not import the native model asset. Biped anchors derive from measured native controls; female proportions are a procedural X-width variant. Native man/woman meshes, full rigs, naming, controllers, envelopes and SI|3D skeleton classes are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Model/Get/Primitive/Model/Skeleton - Woman - Complete",
+    "contract": "Creates a procedural host biped armature skeleton with additional finger bones",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. This does not import the native model asset. Biped anchors derive from measured native controls; female proportions are a procedural X-width variant. Native man/woman meshes, full rigs, naming, controllers, envelopes and SI|3D skeleton classes are not reproduced.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Deform/Bulge",
+    "contract": "Adds a relative shape-key radial bulge with a quadratic falloff along local Z",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Deform/Fold",
+    "contract": "Adds a relative shape-key hinge rotation above a chosen local Z pivot",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Deform/Footprints (ice)",
+    "contract": "Adds a relative shape-key Gaussian downward stamp around a chosen world-space marker",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Deform/Quick Stretch",
+    "contract": "Adds a relative shape-key local-Z stretch with compensating radial scale",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Deform/Shape Jitter",
+    "contract": "Adds a seeded relative shape-key displacement of mesh points",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Deform/by Spine",
+    "contract": "Adds a real Curve modifier with a selected independent curve target",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Deform/by Surface",
+    "contract": "Creates and binds a real Surface Deform modifier to an independent mesh target",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Deform/by Volume",
+    "contract": "Creates an owned editable 3x3x3 Lattice cage and actual Lattice modifier",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Ordinary unshared local mesh, at most65536points; no native ICE or deformation history. Bulge/Fold/Quick Stretch/Jitter/stamp are stored relative shape deltas. Bulge needs intermediate axial vertices. Surface Deform/Curve/Lattice use Blender binding and kernels.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Attributes/Display/ICE Attributes",
+    "contract": "Displays actual supported scalar/vector point-attribute values as viewport labels",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Attributes/Knots",
+    "contract": "Displays actual spline control-point indices in the viewport",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Attributes/Points",
+    "contract": "Displays actual mesh point indices in the viewport",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Attributes/Unselected Clusters (except Sample)",
+    "contract": "Displays names at unselected point/edge/face members of retained mesh-attribute clusters, excluding the active cluster",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Attributes/Unselected Tag Points",
+    "contract": "Displays unselected points from a chosen vertex group or managed tag membership",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Attributes/User Keywords",
+    "contract": "Stores optional object keyword text and displays existing visible-object keyword labels",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Attributes/Weight Points",
+    "contract": "Displays actual active vertex-group weights with value-dependent label colors",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Hide Texture Supports",
+    "contract": "Hides managed texture-support objects in the current view layer",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Objects/Texture Controls",
+    "contract": "Toggles managed texture-support object visibility in the current view layer",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Show Texture Supports",
+    "contract": "Unhides managed texture-support objects in the current view layer",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Display/Unhide All Polygon Clusters",
+    "contract": "Unhides actual polygon members of retained face-cluster attributes on eligible local meshes",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. Actual host viewport labels/visibility, at most4096labels from at most65536active-mesh points. Knots shows host control points; glyphs, native sampled attributes, tag semantics, cluster colors and scene-wide display behavior differ. Shared/linked meshes are preserved when unhiding clusters.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Tools/Import/Export/Export Action",
+    "contract": "Exports the active object action slot into non-overwriting OpenXSI JSON with numeric F-curves and key handles",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. OpenXSI JSON only, not native .eani/.emixer or cross-application action interchange. One object; compatible numeric paths; Constant/Linear/Bezier keys without F-curve modifiers. Mixer supports32tracks/128ordinaryclips; active object action, animated clip time/influence, transitions and modifier/easing data are excluded. Import Action stores a detached action; choose Paste Action to use it.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Tools/Import/Export/Export Mixer",
+    "contract": "Exports ordinary object NLA clip tracks into non-overwriting OpenXSI JSON with action curves, strip timing and blend settings",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. OpenXSI JSON only, not native .eani/.emixer or cross-application action interchange. One object; compatible numeric paths; Constant/Linear/Bezier keys without F-curve modifiers. Mixer supports32tracks/128ordinaryclips; active object action, animated clip time/influence, transitions and modifier/easing data are excluded. Import Action stores a detached action; choose Paste Action to use it.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Tools/Import/Export/Import Action",
+    "contract": "Validates OpenXSI action JSON against target numeric paths and creates a detached stored action",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. OpenXSI JSON only, not native .eani/.emixer or cross-application action interchange. One object; compatible numeric paths; Constant/Linear/Bezier keys without F-curve modifiers. Mixer supports32tracks/128ordinaryclips; active object action, animated clip time/influence, transitions and modifier/easing data are excluded. Import Action stores a detached action; choose Paste Action to use it.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  },
+  {
+    "path": "Animate/Tools/Import/Export/Import Mixer (replace)",
+    "contract": "Validates OpenXSI mixer JSON, creates replacement NLA tracks, then removes prior tracks only after successful construction",
+    "limits": "Host counterpart only. Native history, picking, solver behavior, defaults and complete UI are not certified. OpenXSI JSON only, not native .eani/.emixer or cross-application action interchange. One object; compatible numeric paths; Constant/Linear/Bezier keys without F-curve modifiers. Mixer supports32tracks/128ordinaryclips; active object action, animated clip time/influence, transitions and modifier/easing data are excluded. Import Action stores a detached action; choose Paste Action to use it.",
+    "evidence": "validation/batch-data-451.json",
+    "full_native_certified": false
+  }
+]

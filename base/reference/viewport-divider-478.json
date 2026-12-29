@@ -1,0 +1,31 @@
+{
+  "evidence_type": "user-reported gesture plus supplied native screenshots",
+  "software_title": "Autodesk Softimage 2015 SP2 (64-bit)",
+  "screenshots": [
+    {
+      "filename": "image(20261111-224418).png",
+      "library_file_id": "libfile_b208d057e46881918ed359c83a613ede"
+    },
+    {
+      "filename": "image(20261111-224605).png",
+      "library_file_id": "libfile_a01fec99364081919edee46ee23a7a23"
+    }
+  ],
+  "observed_in_screenshots": "four aligned views with different shared horizontal and vertical split positions; D is XSI Explorer",
+  "reported_by_Steve": "center and any internal border move all four views together",
+  "fresh_agent_native_capture": false,
+  "implementation_choices": [
+    "8 pixel grab band",
+    "120 by 100 pixel requested view minima plus host limits",
+    "relative pointer offset",
+    "Escape/right-click rollback",
+    "SCROLL_XY cursor"
+  ],
+  "unverified": [
+    "exact native hit region",
+    "native minimum sizes",
+    "native cancel behavior",
+    "native cursor",
+    "general workspace layout parity"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "native_version": "13.2.163.0",
+  "sources": [
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\ImportModel.html",
+      "sha256": "bc933226f2a2ee3454d12fcd1be8411a31ee1a4c29bdd3298cee5d9107c9f722"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\ApplyGenOp.html",
+      "sha256": "9fef97553504ede74b4de03688798399f285970b7429fcaa18bedde97243ea62"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\SIConvert.html",
+      "sha256": "6aef7de3c2651201bda5bedc18f0b6bdf0616945d9131b5b119686fca0e5acde"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_om\\X3DObject.AddNurbsCurve.html",
+      "sha256": "9a15afca617f0e859b4d4cd25fa1889ed235d3c7a198015846f0b68390d9680a"
+    }
+  ],
+  "menu_basis": "Inherited supplied Softimage menu catalog; Create/Poly. Mesh/Boolean cascade restored using the existing Boolean backend",
+  "observed_native_behavior": "Thirteen installed sample model files evaluated in separate Softimage batch scenes, then compared with Blender imports. No new manual native menu review.",
+  "limits": "Native sample geometry comparison does not establish parity for all mapped modeling tools. Advanced native operations remain disabled."
+}

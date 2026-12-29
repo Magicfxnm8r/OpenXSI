@@ -1,0 +1,36 @@
+{
+  "user_image": "user-sphere-comparison.png",
+  "software": "Softimage 2015 SP2 13.2.163.0",
+  "factory_definitions": [
+    {
+      "file": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\C3DSphere.spdl",
+      "sha256": "ac2fdc0a6969084481bfd44f6e5249394a63eba94abfd1694f004e8b99322bd9"
+    },
+    {
+      "file": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\c3dmesh.spdl",
+      "sha256": "739f773920eb3bb7e7b96944cfb97dad0a9b0d5df9c8af11a660cb1ca70fec0c"
+    },
+    {
+      "file": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\primsphereop.spdl",
+      "sha256": "a9581f5262e87fcbb9c2211d7cb4fb762fc33e485d4cfd94c4dd3a98bbea4f41"
+    },
+    {
+      "file": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\primrevolve2dop.spdl",
+      "sha256": "98f7013f2ae1972fd6de356ac1281dc6ab03530eb3d11dde459a1923a915c502"
+    },
+    {
+      "file": "C:\\Program Files\\Autodesk\\Softimage 2015 SP2\\Application\\spdl\\prim2dop.spdl",
+      "sha256": "7b5e5aefe4cb26ee5089a8f74f82b1c734dec3de33f898d7a41f61fbb2c66326"
+    }
+  ],
+  "native_observation": "native-sphere-386.json: eight evaluated base-sphere cases; owned native worker closed after atomic export",
+  "coordinate_conversion": "Native (x,y,z) -> Blender (x,-z,y)",
+  "legacy_schema": "Absent/1 preserves earlier sphere orientation; 2 is native-correct for new sphere objects",
+  "remaining": [
+    "Doo-Sabin and Loop subdivision evaluation",
+    "Exact toolbar icons, font metrics and OS chrome",
+    "UV index/layout parity",
+    "All animation, key-menu, preset, hierarchy and numeric-scrub interactions",
+    "Crossed/zero angle extents and extreme native tessellation ranges"
+  ]
+}

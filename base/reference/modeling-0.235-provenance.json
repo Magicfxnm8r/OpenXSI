@@ -1,0 +1,11 @@
+{
+  "reference_version": "Softimage 2015 SP2",
+  "reference_type": "Installed offline user guide; documented, not observed output",
+  "pages": [
+    "generating_PickingBoundariesUsingFourSided.htm",
+    "polys_BlendingandMergingPolygonMeshes.htm",
+    "propref_topogen_Polygonizer.htm"
+  ],
+  "runtime": "Blender 5.2.0 LTS",
+  "native_parity": false
+}

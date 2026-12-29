@@ -1,0 +1,1 @@
+{"states": [{"step": "before", "selection": ["sphere1"], "render": true, "viewport": true}, {"step": "hidden", "selection": ["sphere1"], "render": true, "viewport": false}, {"step": "restored", "selection": ["sphere1"], "render": true, "viewport": true}], "version": "13.2.163.0", "passed": true}

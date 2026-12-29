@@ -1,0 +1,21 @@
+{
+  "native_version": "13.2.163.0",
+  "sources": [
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\polys_PerformingBooleanOperationsonPolygonMeshes.htm",
+      "sha256": "79acb1bfd91899b3b49df9ac36761247100b637e1c738bb77511b2764f095206",
+      "evidence": "Installed offline documentation; not live geometry"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\curves_CreatingCurvesfromOtherObjects.htm",
+      "sha256": "711aca7c8bd3bc667fe28fa9b386de9498cda250ab17e430ab311c922201ca28",
+      "evidence": "Installed offline documentation; not live geometry"
+    },
+    {
+      "path": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\surfs_BuildingSurfaces.htm",
+      "sha256": "2fb341e199b31969fd29532ba1589b5057b07988b06300bd692cfa876e96e1af",
+      "evidence": "Installed offline documentation; not live geometry"
+    }
+  ],
+  "full_parity": false
+}

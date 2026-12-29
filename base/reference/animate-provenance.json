@@ -1,0 +1,111 @@
+{
+  "native_software": "Autodesk Softimage 2015 SP2 13.2.163.0",
+  "documentation": [
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\cusparams_CustomParameterSets.htm",
+      "sha256": "4b0c37dce5e1a088eab337c64ddd89ce2220918171d6cbfe1044c1e920582e95",
+      "title": " Custom Parameter Sets Custom Parameter Sets A custom parameter set, also known as"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\cusparams_CreatingProxyParameters.htm",
+      "sha256": "59673d8240d74995186ae1e93cf990bdcc3de6e954bfc2555f48be357d85b74c",
+      "title": " Proxy Parameters Proxy Parameters Proxy parameters are actually cloned parameters:"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\actions_ChoosingWhattoStoreinanAction.htm",
+      "sha256": "a4256797bbb9db3f4155b28babe638138d39a8d27c46099e38692612297e68c6",
+      "title": " Choosing What to Store in an Action Choosing What to Store in an Action Before you"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\actions_MappingConnectionswithTemplates.htm",
+      "sha256": "a49d5eaeeab0d0aadd11208d4ee87e7a75bab1c45d4af47b97c51c8d92283de9",
+      "title": " Connection Mapping Templates Connection Mapping Templates When you copy an action"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\skel_StoringaSkeletonPoseinanActionSource.htm",
+      "sha256": "5e3ef8335f9573eeba8e1fa65593d02f852a14c61d170483f9a97171f2d19e7e",
+      "title": " Storing a Skeleton Pose in an Action Source Storing a Skeleton Pose in an Action"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\skel_CreatingNeutralPosesforSkeletons.htm",
+      "sha256": "79decd1400bda06716ed23c1a90fd39e88e3cd0c5e651963f868cc5b4f8e5ba9",
+      "title": " Creating Neutral Poses for Skeletons Creating Neutral Poses for Skeletons When you're"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\skel_DuplicatingChainsinSymmetry.htm",
+      "sha256": "9f3e59dddb21c6d2051eb64339e355446c13749804cba1b6f6187095834c9a48",
+      "title": " Duplicating Chains in Symmetry Duplicating Chains in Symmetry When you are creating"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\skel_CreatingChains.htm",
+      "sha256": "252917e12e7129e57f51347353a280668ce09577aa0e5abbf9c6b9d55e6ed5aa",
+      "title": " Creating Chains Creating Chains While the process of creating a chain is very simple,"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\paths_SettingObjectsonTrajectories.htm",
+      "sha256": "95720534c12623bf88ceddb80be04df89132910c754b962182878b9eda53a099",
+      "title": " Setting Objects on Trajectories Setting Objects on Trajectories Trajectories are"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\paths_ModifyingthePathTiming.htm",
+      "sha256": "b5080c45b7bbefb18351dbd705699f97a2855d85f2a6e7bf37d5c839e65a8ba8",
+      "title": " Modifying the Path Timing Modifying the Path Timing After you've created path animation,"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\paths_CreatingaPathfromPathKeys.htm",
+      "sha256": "b0627c46b975fdd5db0c25e387ad5193d64c871010ec1f6995e5afe29be8ab9e",
+      "title": " Creating a Path from Path Keys Creating a Path from Path Keys You can define path"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\paths_ConvertinganObjectxd5sTranslationtoaPath.htm",
+      "sha256": "29432d68dd01e125ef447389e6490839f3411a349dbd29335f42134e742197ac",
+      "title": " Converting an Object's Translation to a Path Converting an Object's Translation"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\interface_SamplingandBracketingParameters.htm",
+      "sha256": "1df5f68c026af454868309403ad4801a1f1536b01a488cdafbfd025ce4f791cc",
+      "title": " Sampling and Bracketing Parameters Sampling and Bracketing Parameters Sampling parameters"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\ani_proc_PlottingAnimation.htm",
+      "sha256": "5d4ad7fcd19762a01f1bfb92713ddb2f96b96bba84bdb3b88c9f2855a8db6f80",
+      "title": " Plotting (Baking) Animation Plotting (Baking) Animation Plotting animation \"bakes\""
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\shape_anim_PlottingShapeAnimation.htm",
+      "sha256": "3178bd20f1d35663e1f75c172ac36874896ea853c30c0dc24113088ba689f4cd",
+      "title": " Plotting (Baking) Shape Animation Plotting (Baking) Shape Animation You can plot"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\shape_anim_PaintingShapesUsingWeightMaps.htm",
+      "sha256": "f54398e56712f1c3d935dda5e0384ed4f679be26ad14a6a2a3d54b1db45113df",
+      "title": " Painting Shapes Using Weight Maps Painting Shapes Using Weight Maps You can paint"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\userguide\\files\\att_env_ModifyingPointAssignmentUsingBoundingVolumes.htm",
+      "sha256": "e661f649eb0266ba442f18ed7bde3c7cc1a936dcefc7b3a1f9c6be2dfcc4551a",
+      "title": " Modifying Point Assignment Using Bounding Volumes Modifying Point Assignment Using"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\StoreAction.html",
+      "sha256": "68f01e8b802727e3ba992e48d1d54abece3b51747c5d86f74c4bff312cee316b",
+      "title": "StoreAction"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\SaveKey.html",
+      "sha256": "834696dd0a72866288146a490c5895d511ddc50fd96722daf3decddc0ee9a4a3",
+      "title": "SaveKey"
+    },
+    {
+      "file": "D:\\My Documents\\Softimage_Docs\\softimage_2015_offline_help_enu\\sdkguide\\si_cmds\\SetExpr.html",
+      "sha256": "588b9a4b231d9c022642af6f74338a458d5374041a31ac5c4f1b7cb248bc39d9",
+      "title": "SetExpr"
+    }
+  ],
+  "blender_api_primary_sources": [
+    "https://developer.blender.org/docs/release_notes/5.0/python_api/",
+    "https://developer.blender.org/docs/release_notes/4.4/upgrading/slotted_actions/"
+  ],
+  "native_observed": "native-animate-reference.json: scalar samples, action storage and affine expression only",
+  "implementation": "All other bounded behavior is an OpenXSI implementation choice; replacement fixtures are not native parity evidence."
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Construction History Operator Stack — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Modeling &amp; Construction History &rsaquo; <strong>Construction History Operator Stack</strong></span>
+    <a href="../index.html#construction-history" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Construction History Operator Stack</h1>
+  <p>Open the <strong>Construction History</strong> window via <code>View &gt; General &gt; Construction History</code> or <code>Edit &gt; Construction History...</code>.</p>
+<h2>Softimage's Four Construction Regions</h2>
+<p>Every modifier/operator on a mesh is grouped into Softimage's four ordered evaluation stages:</p>
+<ol>
+  <li><strong>Modeling</strong> — Base topology and procedural modeling operators (Subdivision, Mirror, Bevel, Solidify, Displace, Smooth).</li>
+  <li><strong>Shape Modeling</strong> — Pre-envelope morph/shape offsets evaluated before skeletal deformation.</li>
+  <li><strong>Animation</strong> — Deformers and skeletal envelopes (Armature, Lattice, Wave).</li>
+  <li><strong>Secondary Shape Modeling</strong> — Post-envelope corrective shapes evaluated on top of animation.</li>
+</ol>
+<h2>Stack Controls</h2>
+<ul>
+  <li>Switch the active Construction Mode at the top of the window (or in the main menu bar) — newly added operators are automatically tagged into that region.</li>
+  <li>Use per-operator buttons to toggle <strong>Viewport (<code>V</code>)</strong>, <strong>Render (<code>R</code>)</strong>, move <strong>Up/Down (<code>^</code>/<code>v</code>)</strong>, cycle <strong>Region (<code>Reg&gt;</code>)</strong>, <strong>Apply (<code>OK</code>)</strong>, or <strong>Delete (<code>X</code>)</strong>.</li>
+  <li>Click <strong><code>FreezeM</code></strong> to bake Modeling operators only, or <strong><code>Freeze</code></strong> to bake the entire stack.</li>
+</ul>
+  <div class="pager"><a href="modeling-workflow.html">&larr; Modeling Workflow, Primitives &amp; Freeze</a><a href="texture-editor.html">Texture Editor (Alt+7) &amp; UV Tools &rarr;</a></div>
+</body>
+</html>

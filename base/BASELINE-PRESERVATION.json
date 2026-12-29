@@ -1,0 +1,482 @@
+[
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\ANIMATE-GUIDE.md",
+    "sha256": "53f73f73595b769c4f34f894e0f8f569e83efc8d314e3df665ae3d4f457acb57"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\ANIMATE-MENU-COVERAGE.csv",
+    "sha256": "db149979f173b1f06e6f666788a42276c7ea5c7ea8b662db97171349794109b7"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\ANIMATE-MENU-GAPS.md",
+    "sha256": "1c6726afab07a277925d140c5ec423ab9b21fba28f819b8d525182eed1cc2caf"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\animate_tools.py",
+    "sha256": "aaaeab96d6edab216f3b5cda94830f7105ae894caaa86b325ef98d1ecfb421c3"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\ANIMATION-EDITOR-STATUS.md",
+    "sha256": "6559bac1722277cb07b81ae307f879363347d97a6ccc475e3ad0d123810c1488"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\animation_editor.py",
+    "sha256": "0554742f05e70ccfa40e2372150ca546a3ae0c70e81e7fb539357fafc4e09300"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\audit_menus.py",
+    "sha256": "527ce481a7878ef4c85a801d0e50b80cb910ced2558df96aa42908d3806aff76"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\BATCH-0.73-0.77.md",
+    "sha256": "f4ff7191b3cf053bc1364fe0408b1763f8a44bc45eef8628d786849d8a2a232e"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\BATCH-0.78-0.102.md",
+    "sha256": "8f94c1f28d3a6bc68aecf49236963ad9a3cdc0d7a6b24466c7f4a99375c384e9"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\blender_trial.py",
+    "sha256": "b8df3117e8ce880b6f04cb527dfa15a83ca7ce8699ab37d6879a88c36d85a0ac"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\bootstrap.py",
+    "sha256": "ccbaa60ec9da996798bd3700b565d7dd80050ea009683dd1d9119c4efe0e3180"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\BOTTOM-INTERFACE.md",
+    "sha256": "0cdd60ec276ba6cf665a00b8e014e75943ee658726cb409c02218f3eac345bbc"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\bottom_strip.py",
+    "sha256": "b55d7489d51e3e64370dac50c53bd58ff9fe3125059c99e52cef0425878f049e"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\CAMERA-MENU.md",
+    "sha256": "53a0086e291c4e60c8417cede0c596f18d328c05e8dd5d1c2ae400eb29b6e035"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\CAPABILITIES.md",
+    "sha256": "c4f2ba5dfeb68a77c4ccd1cf864f4b1bf7e191d6f6ab974ed022d057256c7df5"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\CHANGES.md",
+    "sha256": "e295ac954123286a32ecabd9a9066fe09224425e203f8871758f66307e5dca7d"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\CLEAN-VIEWPORTS.md",
+    "sha256": "9d2142d85792b845b1fa08f8624c0145213117346c5b9fd1d5147d45e740c6ae"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\demo_rotoscope.py",
+    "sha256": "ec946b6adc6ebb53bf123506388d209d9364ffa5a62894977a3cf3452cdf999f"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\desktop-results.json",
+    "sha256": "ce64efd6b60c1ad9b9c9f0fc62b399de553cd2866b35618d5dd88d9d2e3ffbca"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\desktop_check.py",
+    "sha256": "69b97d6f1782b6696db00625d91cfa03263b8f10739244e5f9d94ab7b8dae73a"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\EARLIER-FEATURES.md",
+    "sha256": "e85d875a90d1c45ea55a157692ac32de842daedca849f3f8adcff63ed186471c"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\fcurve_constraints.py",
+    "sha256": "d279e3d3ed2177b8bec6290805dea2c7167cf6e59b1916a648ca563044dc26df"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\fcurve_editor.py",
+    "sha256": "7a601209b5f7584d2b5f5b79df7dfbc89c0f61a9dd705a3af8463b5309d90944"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\fcurve_tools.py",
+    "sha256": "3ce7be1cfbf7e0111fc64f53ee41afbde34669dec4cfa522bfbe8fabca9a3d0f"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\Launch-Open-XSI-Blender.cmd",
+    "sha256": "f3f748aaba7ac730d3042aa282ab7b52843b7845878b18e1d7bdf5425571a4db"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\Launch-OpenXSI.cmd",
+    "sha256": "f3f748aaba7ac730d3042aa282ab7b52843b7845878b18e1d7bdf5425571a4db"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\layout_state.py",
+    "sha256": "ca71d99b243e115f25496c34d7235c0624e4e9f62ec6ea3abbd4b614f6a69883"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\LEFT-ARRANGEMENTS.md",
+    "sha256": "9e3f868da58a77a1d5664f630ace609eb9b1f7023d873b71be9b4b8cfba067ac"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\left_layouts.py",
+    "sha256": "8ca7824d41b02f0c6dc22c86a767d172d5b88f869fe5fad9133d4e9b33f98864"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\left_menu.py",
+    "sha256": "f67d243422750e4225b2da4eb6936de878f3891031c52c9b6d847449cfaa0a6e"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\localization-fixture.blend",
+    "sha256": "dea039a6ba45020ad3812469dd2f40f405aa718e73cc1fd68708c2c6d72057d4"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\manual_review25.py",
+    "sha256": "0a98a346bacbe618af34a9ba4cbcb454f611971e8150196efc7764a5f3285307"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\MENU-100-COMPARISON.md",
+    "sha256": "9314108f471ae5640e77542bbf724d5b3cc1d4ee5612a46da05a4a9a30231a8a"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\MENU-COVERAGE.csv",
+    "sha256": "a4e25dd8358792ef0485b7c389cac8592f3ad4604d55fda33e1ac70e5e3ee8e7"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\menu-equivalents-results.json",
+    "sha256": "4f494c59609a32ad71e6b8c98e3978d90b9caf5f55d7938a8bd838cb1c0dd0e7"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\menu-equivalents.json",
+    "sha256": "2bfb49df66aabe44be05fb2b9d2df7b83bc09e13d9002ceacad0d4a010bd1809"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\MENU-NOTES.md",
+    "sha256": "140e5af98bf9afa459f9925af7497ae7f3e1a6c8c872d78a35d8ea14f07b4de0"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\menu-reference-catalog.json",
+    "sha256": "8803de1bebe2d032ef066f37d36ef4e2f185e9c5d661bae2218bdc79344f067a"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\menu-test-results.json",
+    "sha256": "a123a4c56f18f777c0b7190cb511735e67fc3b09ffebbe8e9be624b5422ca5d2"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\menu25-review-session.blend",
+    "sha256": "f12885f5f439fed8f2793cd0f891b00059548aa22c6d0bd1da0fee87f516843f"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\menu_equivalents.py",
+    "sha256": "64ab1982898957ed5c3c3cb39f3ff243825656b799d9e7a424788ab30b92281f"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\menu_system.py",
+    "sha256": "13a060b1e27f58342df5ee6056736a8cf7757c6d89d6479c17db4fa1b1a68f81"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\menu_update_checks.py",
+    "sha256": "2fc20a0d5e201b25cd9dbff38477d65ef42e21d15f54a820caf957840455d199"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\modeling_tools.py",
+    "sha256": "213e595353917db636bc5de69fd2a240943cf5d57732cac7fed7faca3ee62980"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\navigation_widget.py",
+    "sha256": "fcb5c294d5c812b83994939989518253802d9c50ac54079627e92f91021c3ae2"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\openxsi_blender.py",
+    "sha256": "3ac0beee2dcb3103421c61971fc6b8c3d7b7fec64065d9b635ea0643b1305054"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\orbit_cursor.py",
+    "sha256": "2e7288856d0500135ee3fd84e6dd2be13e723c63d24a607b4195e7389b49bd16"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\playback_ui.py",
+    "sha256": "28928b2e935272303050e3a5c4087b97c0f6a666e4c5bf99bf9ca0e33b46e9b5"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\POLYGON-MESH-TOOLS.md",
+    "sha256": "be31bc32e0ab578817fbc8ccb1b22bac1b5d52cef56fd117995516ac4954c374"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\polygon_tools.py",
+    "sha256": "4b4b16b1c9b7409111b113ce99f2231b0b492d9250b325d7ecea8613322b5737"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\proportional_preview.py",
+    "sha256": "242598dd2d74b61f49ea24e0702934a078bc413c3ed86a24a0f4d0a0d9dfc927"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\quit_guard.py",
+    "sha256": "e92df4bfaeae6441bda951354ab729f55dca8c78bb49ba824f7d530fa4861fda"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\README.md",
+    "sha256": "05b5d877d2dc7219f5fd105ba83083fc918b9266aeec8f8e4a23bd9ac4b4d9f0"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\REFERENCE-CHECK.md",
+    "sha256": "26ebe3c8d4489f9d545e57002a8a3154f93adb4a944060898340a2f5a2c10738"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\RENDER-ICE-SIMULATE-GUIDE.md",
+    "sha256": "5c85e2c82376958f40df47f143492d78c86b8b8dff01cd4cded86ba4372ab097"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\RIGHT-PANEL.md",
+    "sha256": "c69cb41778fd7dec0a3aaa43b892a88b1a8f52e442d250ca45cc1e816274fd00"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\right_panel.py",
+    "sha256": "170ef0cd3d136c1eac20930e0a62d1c83ab201e200a66d2c4e8cb4f5dc2f89c8"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\rotoscope.py",
+    "sha256": "12bbe50394e23ca2b65ee182d2fad05c6466f5da1a26d01437642010ce4b60f9"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\SAMPLE-MENU.md",
+    "sha256": "676b8b76604dd9752842985f6f5fc4c0d81d988f8a653a730b14bdc87028c9e8"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\SCENE-EXPLORER.md",
+    "sha256": "bdd063ae26b8f781737edff0808b7965f9818cfa195c628e29cf9a2b97292ffa"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\scene_explorer.py",
+    "sha256": "c0a8ae71f85e81debf72f637eb1f68ced6641e852ee6d2a524beaeed04a32e11"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\SELECTION-STATES.md",
+    "sha256": "76eb625db1298775cd69a84017757a0d47606cdda992c5fb587ca24490ababba"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\SOFTIMAGE-MENU-GAPS.md",
+    "sha256": "7fbb8d0f7f784b343c14f22c24db537742f731a46208c252a995b56bec8563fb"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\space_select.py",
+    "sha256": "0d866dace520342612ab4fc18efd15c928ba61f2530e136f93d603696f204fed"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\SPHERE-PARAMETERS.md",
+    "sha256": "9e54c4fb0ec6bc7595297ba88d3eeddd014070c746d95074182961a4ce5369db"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\sphere_parameters.py",
+    "sha256": "0344dcc78c5c321c82952894696888c1643729925fe80b70b74f7b200fb8156d"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\sphere_window.py",
+    "sha256": "d2dab7de8ba20e541dd42a5ae06705b25c2da72538b966ebb31ccf70a2b8f01f"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\START-HERE.md",
+    "sha256": "3a626bc0eebcbe5efb3387ff38605041dace3acb64a9f1df86a0129f061f6a7d"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test-results.json",
+    "sha256": "41818e0123375931b771cd48c8049c4b1627784f83dbbf5d7971828a3bb65d97"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_animate.py",
+    "sha256": "7401d89213e01972c975ed1b9a1c1f1cf3b8fc9035ac717c664de1ddce3515f3"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_blender.py",
+    "sha256": "83a79e1414be80c6efdf7c012b9fd9525fe27f400f733befe9249ad527dc0b69"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_bottom_strip.py",
+    "sha256": "f6c5514fb598cd8318eb62552bb3224aaef5f01b2713585399e04c20536aadbc"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_camera_controls.py",
+    "sha256": "4437f55a81bb4114a2fc5910c3d0b9f2ae942a54a08cd77d531d240cfb9c3c6b"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_camera_layout.py",
+    "sha256": "0d44ae9e7cc8d8bd07e6b36353f0fb704ea0d3b79e6c043c8c82e66445d3befe"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_camera_menu.py",
+    "sha256": "a9fe166ae77032654e77eec3012f386d1a87521cb7bba61c74c4d36df81b8a09"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_camera_view.py",
+    "sha256": "81bbea7e481d2ad48c3ec2c389abf536f3fbe36f3071db3b6c073fc59336f0d2"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_clean_viewports.py",
+    "sha256": "d487a52921621cfe7c9dc4f237ca22282fce66834d311345931ba763d7d5f8a8"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_clean_viewports_window.py",
+    "sha256": "eca553e62b86b9c8735cedef934f72ed0f87279a5dd5bd8186cc0ef6cf8b4dac"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_component_coordinates.py",
+    "sha256": "261f21de3a7f615383d56a9458f931c7fdc3f00ec47b9cfefab1083c0c31f844"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_component_modes.py",
+    "sha256": "48c7ed59de447d18c159a696151b23f9fbdfd3f7c0b35c8728e028d03f004f56"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_cursor_gpu.py",
+    "sha256": "cfc4331882491c1afd99b9d90599aa887d6be64830d48dfbd82dcc8867d1e620"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_layout.py",
+    "sha256": "f5684090c62d5f9871dc76e0cb805437b16de758017d307d76840a63adc70a6e"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_left_layouts.py",
+    "sha256": "b5baeeef1465ed8ffd5e304b85a8d869429964e25f5bf8880b9a130a1601fe18"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_memory_mouse.py",
+    "sha256": "929d52d2beb3b753eb6b54e8d147a96d6d5c12d6c2614252cb0e19eb74d96143"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_menu_batch.py",
+    "sha256": "1dbda5bff5f5c3756347f07f6d92e7bae53ddb0cdccf2755b1d016d943f4dc56"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_menu_equivalents.py",
+    "sha256": "392a19080850f49b730c8aaa742bba97f5539be6a1dcebf3c7ea9c45560ff1bb"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_menu_options.py",
+    "sha256": "371e1be0180b379def34b1418a0942ad7f3583bec1e3f4cc79e520dbb3ca4a5a"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_modeling_tools.py",
+    "sha256": "a483bcf2c0d39be1f2fa9cbaac47799067d741d5e7cbd119de55a30b71eea403"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_navigation_widget.py",
+    "sha256": "d5ebd270084ea1c456702708c77675b24edbf3a9368a259e63eb1cd4ec5c0256"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_pending_selection_window.py",
+    "sha256": "3aabd18fccc48b7b2e918bb432915b961600532169fe88070dd5ac7a50765d81"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_polygon_primitives.py",
+    "sha256": "d33b45b957d7f50dd798a042d01c898054338a8924655262874c73ea55a03110"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_polygon_tools.py",
+    "sha256": "b454f64e66401fc54ac9b72949ae4063147142a8dbe30cd5f72dbc4455c8af31"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_polygon_tools_window.py",
+    "sha256": "4a6bdf9b157701e90893df2ff7ec920482754cdb627e434b42f9c5695dcef77d"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_proportional.py",
+    "sha256": "513506b117a3a90353336bfbfbbf1949747bb6673d26950722fed309943bdf1a"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_prop_preview.py",
+    "sha256": "470de8c4162b9ee91d63e5d05a65bdc068b6a4200433a2135ab318d37da60e94"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_right_compact.py",
+    "sha256": "7e1c4afb4cf4c98399b19d053e9c0a76f0bd2c0bdb29b130fdb5bc596ebd6c5e"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_right_host_window.py",
+    "sha256": "95846a3c7a9cabc72db07bd45bd144c78f2dbd31619039f818c1599e6f0857e1"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_right_panel.py",
+    "sha256": "82d840664425cb547232bdc1462de252b74e2d2757bbb8411c9223d54bd1fdf3"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_rotoscope.py",
+    "sha256": "7076a211ffa492f71276249bfc62798620c05775aa178d7140a6b9d34fa4c67f"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_rotoscope_gpu.py",
+    "sha256": "dc690e63ab6a98c89f2c80862cda5ae53e08c56bb0f471db10a9cccbc8beb3a8"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_selection_intent.py",
+    "sha256": "6eee82affcdbb4b1381f7b8b83f3f37bd28dde8494ef0a779a8ecb2b50b03409"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_selection_panel.py",
+    "sha256": "0fe5902ccf99e01fe97ee104d01b230f9417eed1c0350830e388918444d53a6c"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_sidebar_bindings.py",
+    "sha256": "c79b040dde11d6741d2790f6df877b0373273745567ec118d3494ab76a49f392"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_trial.py",
+    "sha256": "48002478709aae86ba4004a6bca1ecf973e34acf96e9516c05ef8e8cd24c1e32"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_usage_ready.py",
+    "sha256": "40c30f7fb511aec640ee2b7c89fa973dfbc2f76746f3bed512425b9db80306d4"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_viewport_contents.py",
+    "sha256": "e34dffe3946bd3da12c9a78c3bd62e126c366e80a419b17062da1a0dcbbda14c"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\test_workflows.py",
+    "sha256": "35d084554afd8e7d3444a62491ce67035ef20790acf4731ed690588ea820d1c4"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\TRANSFORM-AXES.md",
+    "sha256": "84b62118efdf97d1af6523447382b1be15cd526ecb9f0c173a348ddd406fd786"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\transform_panel.py",
+    "sha256": "d0fe96e769b6d321cc252a70575c16ed8069d15e4371d292fb26b97d13f46361"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\USAGE.md",
+    "sha256": "b56daf70d66b843d2ae8e4362c9bebbae373f1455c4fc0a01e2c7a5568e85000"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\VIEWPORT-HEADERS.md",
+    "sha256": "4cf82795248b8ff42a93fbc12dae8a7e996b0c40143edffe11fb05804a61a150"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\VIEWPORT-TRANSFORM-HANDLES.md",
+    "sha256": "fb6e3dd9848891f1cd05b2e8d1327142eb63030795519c7ac1bf485797625edd"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\viewport_menu.py",
+    "sha256": "596bfeed6dc6bbaae9750c68cce123e609696aede4308a940ca9971b2eb5315b"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\window_chrome.py",
+    "sha256": "e622f93c1bf36b356cf0a49077501134c421cc0d08cc14282b0f6ba67108ed37"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\WORKFLOW-MENU-COVERAGE.csv",
+    "sha256": "51374680f3afad563fa458efa5b13d80a33773928dc5382f259c73910a4321b5"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\WORKFLOW-MENU-GAPS.md",
+    "sha256": "29cbd77ffd59750f6dbf2df5f27f18ad8bb6e0b0e65e5eb2e7f2e2434588d95c"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\workflow-trial.blend",
+    "sha256": "aec8e77652db4aa746a235faeb4fa552301036e7c26d2ba60a481f28d890f501"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\workflow-trial.blend1",
+    "sha256": "23cf5ee34ad24ac5199a588878bd1b25c2325109131a8b9fdb32cb973b43c6a0"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\workflow_tools.py",
+    "sha256": "e1c94428f1ed0cb14b3c408ed98538d03d2fbe895333411251556635f389fcb4"
+  },
+  {
+    "path": "G:\\Open_XSI_Project\\blender\\open-xsi-blender\\xsi_layout.py",
+    "sha256": "740293e17b7f5f109f6604fb71fbf9c69165ba1b891a5467759f5346dfee9097"
+  }
+]

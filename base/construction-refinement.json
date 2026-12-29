@@ -1,0 +1,402 @@
+[
+  {
+    "id": "net_mesh",
+    "label": "Curve Net polygon construction",
+    "native": "Model/Create/Poly. Mesh/Curve Net",
+    "action": "NET",
+    "note": "Gordon interpolation of a regular open-curve network; polygon output, sources retained. Requires 2\u20138 curves in each family with matching uniformly spaced crossings.",
+    "version": 286
+  },
+  {
+    "id": "net_surface",
+    "label": "Curve Net surface-menu counterpart",
+    "native": "Model/Create/Surf. Mesh/Curve Net",
+    "action": "NET",
+    "note": "Sampled polygon output from a regular open-curve network; native NURBS history, isoline picking and general nonuniform crossings are not reproduced.",
+    "version": 287
+  },
+  {
+    "id": "intersect",
+    "label": "Intersect Surfaces curves",
+    "native": "Model/Create/Curve/Intersect Surfaces",
+    "action": "INTERSECT",
+    "note": "Intersect evaluated triangle meshes from two mesh/surface objects. Creates static poly-curve segments. Coplanar overlap regions and isolated touching points are not curves.",
+    "version": 288
+  },
+  {
+    "id": "snap",
+    "label": "Snap Surface Boundary",
+    "native": "Model/Create/Surf. Mesh/Snap Boundary",
+    "action": "SNAP",
+    "note": "Align matching control rows on two editable bicubic 4x4 patches. Active patch moves; target stays fixed. Static counterpart without native persistent constraints.",
+    "version": 289
+  },
+  {
+    "id": "fit",
+    "label": "Fit NURBS Surface",
+    "native": "Model/Create/Surf. Mesh/Fit",
+    "action": "FIT",
+    "note": "Fit a clamped bicubic 4x4 NURBS patch to sampled mesh/surface heights along the selected axis. Requires a rectangular single-valued height field; no overhangs.",
+    "version": 290
+  },
+  {
+    "id": "surface_blend",
+    "label": "Blend NURBS Surfaces",
+    "native": "Model/Create/Surf. Mesh/Blend",
+    "action": "SBLEND",
+    "note": "Create a bicubic patch between selected 4-point boundaries, matching their endpoint rows and adjacent control-row tangents. Sources retained; not general native surface blending.",
+    "version": 291
+  },
+  {
+    "id": "stitch",
+    "label": "Stitch Surface Copies",
+    "native": "Model/Modify/Surf. Mesh/Stitch",
+    "action": "STITCH",
+    "note": "Copy two bicubic patches, align their chosen boundaries and join them into one Surface object. Patches retain separate coincident control points; not a welded native patch.",
+    "version": 292
+  },
+  {
+    "id": "continuity",
+    "label": "Surface Continuity Manager",
+    "native": "Model/Create/Surf. Mesh/Continuity Manager",
+    "action": "CONTINUITY",
+    "note": "Measure boundary gaps and tangent angles for two bicubic patches; optionally align active boundary and tangent row. No native operator history.",
+    "version": 293
+  },
+  {
+    "id": "net_resolution",
+    "label": "Independent Curve Net U/V sampling",
+    "native": "",
+    "action": "NET",
+    "note": "Choose independent sampling counts in both directions.",
+    "version": 294
+  },
+  {
+    "id": "four_resolution",
+    "label": "Independent Four-Sided U/V sampling",
+    "native": "",
+    "action": "FOUR",
+    "note": "Choose independent sampling counts for a rectangular Coons grid.",
+    "version": 295
+  },
+  {
+    "id": "four_tolerance",
+    "label": "Four-Sided endpoint tolerance",
+    "native": "",
+    "action": "FOUR",
+    "note": "Set the world-space corner matching tolerance explicitly.",
+    "version": 296
+  },
+  {
+    "id": "four_uv",
+    "label": "Four-Sided UV coordinates",
+    "native": "",
+    "action": "FOUR",
+    "note": "Generate a regular 0\u20131 UV map on the new polygon patch.",
+    "version": 297
+  },
+  {
+    "id": "blend_rows",
+    "label": "Mesh Blend intermediate rows",
+    "native": "",
+    "action": "MBLEND",
+    "note": "Add adjustable intermediate rings between matched boundary loops.",
+    "version": 298
+  },
+  {
+    "id": "blend_twist",
+    "label": "Mesh Blend twist alignment",
+    "native": "",
+    "action": "MBLEND",
+    "note": "Offset the matched target boundary by a chosen number of vertices.",
+    "version": 299
+  },
+  {
+    "id": "blend_bulge",
+    "label": "Mesh Blend bridge bulge",
+    "native": "",
+    "action": "MBLEND",
+    "note": "Offset intermediate rings radially with a smooth endpoint-zero bulge.",
+    "version": 300
+  },
+  {
+    "id": "blend_validate",
+    "label": "Mesh Blend manifold validation",
+    "native": "",
+    "action": "MBLEND",
+    "note": "Reject a bridge that does not produce a closed manifold result; source objects remain.",
+    "version": 301
+  },
+  {
+    "id": "voxel_resolution",
+    "label": "Polygonizer target resolution",
+    "native": "",
+    "action": "VOXEL",
+    "note": "Choose voxel size automatically from the longest input bounding-box dimension.",
+    "version": 302
+  },
+  {
+    "id": "voxel_smooth",
+    "label": "Polygonizer surface smoothing",
+    "native": "",
+    "action": "VOXEL",
+    "note": "Optionally smooth the resulting mesh with bounded Laplacian iterations.",
+    "version": 303
+  },
+  {
+    "id": "voxel_islands",
+    "label": "Polygonizer small-island filtering",
+    "native": "",
+    "action": "VOXEL",
+    "note": "Discard generated vertex islands below a chosen size; reject an empty result.",
+    "version": 304
+  },
+  {
+    "id": "voxel_material",
+    "label": "Polygonizer active material transfer",
+    "native": "",
+    "action": "VOXEL",
+    "note": "Optionally assign the active input material to the generated mesh; UVs are not transferred.",
+    "version": 305
+  },
+  {
+    "id": "output_collection",
+    "label": "Construction output collection",
+    "native": "",
+    "action": "NET",
+    "note": "Choose an editable destination collection for generated outputs.",
+    "version": 306
+  },
+  {
+    "id": "output_name",
+    "label": "Construction output naming",
+    "native": "",
+    "action": "NET",
+    "note": "Choose a result name while preserving existing objects with Blender suffixes.",
+    "version": 307
+  },
+  {
+    "id": "hide_sources",
+    "label": "Hide sources after construction",
+    "native": "",
+    "action": "NET",
+    "note": "Hide source objects locally only after successful output generation.",
+    "version": 308
+  },
+  {
+    "id": "frame_output",
+    "label": "Frame construction outputs",
+    "native": "",
+    "action": "NET",
+    "note": "Optionally frame new geometry in all four modeling views.",
+    "version": 309
+  },
+  {
+    "id": "source_scope",
+    "label": "Accurate construction source records",
+    "native": "",
+    "action": "FIT",
+    "note": "Record the inputs actually used by a tool instead of unrelated selected objects.",
+    "version": 310
+  },
+  {
+    "id": "reveal_sources",
+    "label": "Reveal locally hidden construction sources",
+    "native": "",
+    "action": "REVEAL",
+    "note": "Select recorded sources and reveal local object hides; excluded/hidden collections are reported.",
+    "version": 311
+  },
+  {
+    "id": "settings",
+    "label": "Inspect stored construction settings",
+    "native": "",
+    "action": "SETTINGS",
+    "note": "Show the command and settings stored on the active new construction result.",
+    "version": 312
+  },
+  {
+    "id": "rebuild",
+    "label": "Rebuild from construction sources",
+    "native": "",
+    "action": "REBUILD",
+    "note": "Replace generated data from stored inputs/settings; source geometry stays unchanged. Manual edits to generated geometry are replaced.",
+    "version": 313
+  },
+  {
+    "id": "source_report",
+    "label": "Validate recorded construction sources",
+    "native": "",
+    "action": "SOURCE_REPORT",
+    "note": "Report missing, excluded and locally hidden recorded source objects.",
+    "version": 314
+  },
+  {
+    "id": "voxel_volume",
+    "label": "Polygonizer zero-volume rejection",
+    "native": "",
+    "action": "VOXEL",
+    "note": "Reject closed inputs with negligible signed volume before voxel remeshing.",
+    "version": 315
+  },
+  {
+    "id": "intersection_join",
+    "label": "Join intersection segments",
+    "native": "",
+    "action": "INTERSECT",
+    "note": "Weld segment endpoints and form connected curve chains within Tolerance.",
+    "version": 316
+  },
+  {
+    "id": "intersection_min",
+    "label": "Intersection minimum curve length",
+    "native": "",
+    "action": "INTERSECT",
+    "note": "Filter tiny intersection pieces below a chosen world-space length.",
+    "version": 317
+  },
+  {
+    "id": "intersection_report",
+    "label": "Surface Intersection Report",
+    "native": "",
+    "action": "INTERSECTION_REPORT",
+    "note": "Inspect segment, coplanar and touching counts without creating geometry.",
+    "version": 318
+  },
+  {
+    "id": "net_direction",
+    "label": "Curve Net automatic direction matching",
+    "native": "",
+    "action": "NET",
+    "note": "Orient family curves toward their first transverse boundary before evaluating crossings.",
+    "version": 319
+  },
+  {
+    "id": "net_order",
+    "label": "Curve Net spatial family ordering",
+    "native": "",
+    "action": "NET",
+    "note": "Optionally sort curves spatially within their chosen families.",
+    "version": 320
+  },
+  {
+    "id": "net_group",
+    "label": "Curve Net automatic family grouping",
+    "native": "",
+    "action": "NET",
+    "note": "Optionally group curves by their end-to-end direction relative to the active curve.",
+    "version": 321
+  },
+  {
+    "id": "fit_report",
+    "label": "Surface Fit Quality Report",
+    "native": "",
+    "action": "FIT_REPORT",
+    "note": "Report stored sampled fit error and sample count; not a global surface-error guarantee.",
+    "version": 322
+  },
+  {
+    "id": "snap_tangents",
+    "label": "Snap Boundary tangent matching",
+    "native": "",
+    "action": "SNAP",
+    "note": "Optionally align the neighboring control row as well as the boundary.",
+    "version": 323
+  },
+  {
+    "id": "surface_tension",
+    "label": "Surface Blend tension",
+    "native": "",
+    "action": "SBLEND",
+    "note": "Adjust the distance of the bridge interior control rows from its boundaries.",
+    "version": 324
+  },
+  {
+    "id": "boundary_auto",
+    "label": "Automatic surface boundary direction",
+    "native": "",
+    "action": "SNAP",
+    "note": "Optionally reverse the target control row to minimize endpoint correspondence distance.",
+    "version": 325
+  },
+  {
+    "id": "stitch_gap",
+    "label": "Stitch maximum boundary gap",
+    "native": "",
+    "action": "STITCH",
+    "note": "Reject stitching when the selected boundary gap exceeds the requested limit.",
+    "version": 326
+  },
+  {
+    "id": "surface_copy",
+    "label": "Modify a surface copy",
+    "native": "",
+    "action": "SNAP",
+    "note": "Optionally snap a copy, retaining the original active surface.",
+    "version": 327
+  },
+  {
+    "id": "remember",
+    "label": "Remember construction settings",
+    "native": "",
+    "action": "NET",
+    "note": "Remember successful settings in this scene for the next invocation of each construction tool.",
+    "version": 328
+  },
+  {
+    "id": "reset",
+    "label": "Reset saved construction settings",
+    "native": "",
+    "action": "RESET",
+    "note": "Clear remembered construction settings in the current scene.",
+    "version": 329
+  },
+  {
+    "id": "preset_save",
+    "label": "Save construction preset",
+    "native": "",
+    "action": "PRESET_SAVE",
+    "note": "Write stored result settings to a new OpenXSI JSON preset; existing files are preserved.",
+    "version": 330
+  },
+  {
+    "id": "preset_load",
+    "label": "Load construction preset",
+    "native": "",
+    "action": "PRESET_LOAD",
+    "note": "Validate a JSON construction preset and store its settings for the next tool invocation; no geometry runs automatically.",
+    "version": 331
+  },
+  {
+    "id": "keep_selection",
+    "label": "Keep sources selected with outputs",
+    "native": "",
+    "action": "NET",
+    "note": "Optionally retain source selection alongside the generated objects.",
+    "version": 332
+  },
+  {
+    "id": "source_origin",
+    "label": "Use active source transform for outputs",
+    "native": "",
+    "action": "NET",
+    "note": "Use the active source transform on outputs while preserving their world-space geometry.",
+    "version": 333
+  },
+  {
+    "id": "rebuild_materials",
+    "label": "Preserve material slots when rebuilding",
+    "native": "",
+    "action": "REBUILD",
+    "note": "Keep artist-edited output material slots while replacing generated geometry; per-face paint assignments are not preserved.",
+    "version": 334
+  },
+  {
+    "id": "rebuild_graph",
+    "label": "Rebuild construction dependencies",
+    "native": "",
+    "action": "REBUILD_GRAPH",
+    "note": "Rebuild stored upstream construction results in dependency order, with cycle detection and rollback on failure.",
+    "version": 335
+  }
+]

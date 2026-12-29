@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Project Manager &amp; Folder Structure — OpenXSI Documentation</title>
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body class="topic-page">
+  <div class="breadcrumb">
+    <span>OpenXSI Documentation &rsaquo; Getting Started &rsaquo; <strong>Project Manager &amp; Folder Structure</strong></span>
+    <a href="../index.html#project-manager" target="_top">Open with Navigation</a>
+  </div>
+  <h1>Project Manager &amp; Folder Structure</h1>
+  <p>OpenXSI preserves Softimage's classic project folder layout while integrating cleanly with <strong>Blender 5.3 Project Setup</strong> (<code>.blender_project/project.toml</code>).</p>
+<h2>Standard Softimage Project Directory Layout</h2>
+<table>
+  <tr><th>Subfolder</th><th>Purpose in OpenXSI</th></tr>
+  <tr><td><code>Scenes/</code></td><td>Converted <code>.blend</code> scenes and original Softimage <code>.scn</code> / <code>.scntoc</code> files.</td></tr>
+  <tr><td><code>Pictures/</code></td><td>Textures, image clips, rotoscopes (<code>.jpg</code>, <code>.png</code>, <code>.psd</code>, <code>.tga</code>, <code>.exr</code>, Softimage <code>.pic</code>).</td></tr>
+  <tr><td><code>Render_Pictures/</code></td><td>Default render output destination for both Preview saves and Pass renders.</td></tr>
+  <tr><td><code>Models/</code></td><td>Exported and reusable model assets.</td></tr>
+  <tr><td><code>Simulation/</code></td><td>Particle and ICE simulation caches.</td></tr>
+  <tr><td><code>Composites/</code></td><td>Compositing outputs and holdout/matte passes.</td></tr>
+</table>
+<h2>Automatic Project Detection</h2>
+<p>When you open or import a scene from a project folder not yet listed in Project Manager, OpenXSI prompts you to add that project to your project list (matching Softimage's behavior). Stale drive letters inside imported texture paths (for example <code>S:\PROJECT\Pictures\...</code> moved to <code>I:\XSI_DATABASES\PROJECT\Pictures\...</code>) are automatically relinked relative to the active project root.</p>
+  <div class="pager"><a href="installation.html">&larr; Installation, Distribution &amp; Licensing</a><a href="scn-import.html">Importing Softimage .scn Scenes &rarr;</a></div>
+</body>
+</html>

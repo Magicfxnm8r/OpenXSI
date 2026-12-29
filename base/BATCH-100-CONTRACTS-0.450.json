@@ -1,0 +1,840 @@
+[
+  {
+    "path": "ICE/Particles/After Emission/Particles/Add Curl Noise",
+    "contract": "Adds a deterministic analytic sinusoidal curl field to point velocity",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Align on Velocity",
+    "contract": "Sets instance Euler orientation with local Z following velocity",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Orientation\\Align on Velocity.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Align to Camera",
+    "contract": "Sets instance local Z toward the selected camera position",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Control Instance Animation",
+    "contract": "Creates up to 64 actual object-action NLA instances on particle carriers; strip start follows particle birth and strip scale controls time",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Object actions only, up to 64 instances; no independent armature/shape-key/material time. Original source visibility is retained.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Geometry Instancing\\Control Instance Animation.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Delete At Age Limit",
+    "contract": "Removes points after their age reaches the stored age limit",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Kill Particles",
+    "contract": "Removes all points or points in a chosen state",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Modify Color",
+    "contract": "Interpolates stored point color toward the chosen color",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Modify Color at Age Limit",
+    "contract": "Interpolates color according to age divided by age limit",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Roll Particles",
+    "contract": "Adds the chosen Euler angular rate each step",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Orientation\\Roll Particle.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Spawn Trails",
+    "contract": "Spawns bounded first-generation child particles every chosen frame interval",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Spawning\\Spawn Trails.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Spin Particles",
+    "contract": "Adds the chosen Euler angular rate each step",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Orientation\\Spin Particle.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Add State",
+    "contract": "Assigns an integer state to existing particles",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Distance to Surface Trigger",
+    "contract": "Transitions state when nearest triangle-surface distance is below threshold",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Every Nth Particle Trigger",
+    "contract": "Transitions particles whose stable ID is divisible by the interval",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Inside Geometry Trigger",
+    "contract": "Transitions particles inside a static closed mesh using odd ray intersections",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Particle Age Trigger",
+    "contract": "Transitions particles at or above an age threshold",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Particle ID Trigger",
+    "contract": "Transitions the chosen stable particle ID",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Particle Position Trigger",
+    "contract": "Transitions when the chosen host-space position component exceeds threshold",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Particle Reached Age Limit Trigger",
+    "contract": "Transitions particles at or above their age limit",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Particle Velocity Trigger",
+    "contract": "Transitions when speed exceeds threshold",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Random Probability Trigger",
+    "contract": "Applies deterministic per-frame seeded probability to state transition",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Visibility From Camera Trigger",
+    "contract": "Transitions particles inside the chosen camera frustum",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/State Machine/Weightmap Value Trigger",
+    "contract": "Transitions using the nearest target vertex group weight",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Nearest-vertex lookup; no native sampled-location interpolation.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Stick to Location",
+    "contract": "Keeps a particle at its stored emission origin and zeros velocity",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Surface Interaction\\Stick to Location.1.1.xsicompound",
+      "Particles\\Surface Interaction\\Stick To Location.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Particles/Turbulize Velocity",
+    "contract": "Adds a deterministic sinusoidal field to velocity",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Strands/Align To Particle Trajectory",
+    "contract": "Builds a curve through up to 32 recorded trajectory positions",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. A trajectory polyline counterpart; native strand alignment differs.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Strands/Constrain Strand Length",
+    "contract": "Rescales strand arc length to the chosen length",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Strands\\Constrain Strand Length.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/After Emission/Strands/Generate Strand Trails",
+    "contract": "Builds per-particle polygon trajectory curves",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Strands\\Generate Strand Trails.1.1.xsicompound",
+      "Particles\\Strands\\Generate Strand Trails.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Particles/Align to Surface",
+    "contract": "Orients instances to a contacted triangle normal",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Particles/Bounce off Surface",
+    "contract": "Uses swept segment collision and reflects incoming normal velocity with restitution",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Surface Interaction\\Bounce Off surface.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Particles/Delete by Volume",
+    "contract": "Deletes points inside a static closed target mesh",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Particles/Delete on Collision",
+    "contract": "Deletes points on a swept or radius contact with a static target mesh",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Particles/Flow along Curve",
+    "contract": "Sets tangent velocity and an attraction term toward the nearest polygon-curve segment",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Motion Control\\Flow Along Curve.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Particles/Flow around Surface",
+    "contract": "Projects contact velocity onto the surface tangent and adds outward acceleration",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Motion Control\\Flow Around Surface.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Particles/Slide on Surface",
+    "contract": "Removes contact-normal velocity and projects the point to the contact margin",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Surface Interaction\\Slide on Surface.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Particles/Spawn on Collision",
+    "contract": "Spawns a bounded reflected first-generation child on an incoming surface collision",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Spawning\\Spawn on Collision.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Particles/Stick to Surface",
+    "contract": "Pins a contacted point to the static surface and zeros velocity",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Surface Interaction\\Stick to Surface.1.1.xsicompound",
+      "Particles\\Surface Interaction\\Stick To Surface.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Collision/Strands/Add Geometry",
+    "contract": "Places shared mesh copies at strand tips with particle-size scaling",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Particles/Basic Emission",
+    "contract": "Emits seeded static triangle-area samples with normal velocity",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Particles/Basic Fire",
+    "contract": "Builds short-lived warm-colored point instances with upward acceleration and age color fading",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Instanced surfaces; no fluid, volume, shading or combustion solver.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Particles/Blast",
+    "contract": "Creates a single 64-point burst with seeded randomized directions and speeds",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Particles/Bubbles",
+    "contract": "Creates point instances with upward acceleration and curl motion",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Instanced surfaces; no fluid, volume, shading or combustion solver.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Particles/Cigarette Smoke",
+    "contract": "Creates gray point instances with upward acceleration and curl motion",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Instanced surfaces; no fluid, volume, shading or combustion solver.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Particles/Falling Leaves",
+    "contract": "Uses actual diamond leaf mesh instances, gravity, drag and Euler spin",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Particles/Rigid Bodies",
+    "contract": "Creates up to 16 actual Bullet sphere bodies and reads their evaluated poses into point attributes",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Fixed initial sphere burst, Bullet only; CPU operation stack is disabled.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Particles/Splash from Surface Collision",
+    "contract": "Creates an emitter with actual target bounce and collision child-spawn operations",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Particles/Trail at Surface Intersection",
+    "contract": "Emits at deduplicated static triangle-edge intersections and builds trajectory trails",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Strands/Dynamic Strands",
+    "contract": "Integrates bounded eight-segment fixed-root Verlet ropes with length constraints and gravity",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Strands/Growing Strands",
+    "contract": "Creates straight strands whose length grows with particle age",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Create/Strands/Strands Trails",
+    "contract": "Builds polygon strands through stored trajectory points",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Force/Particles/Coagulate",
+    "contract": "Attracts toward the mean of up to 64 nearby particles",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Force/Particles/Drag",
+    "contract": "Applies exponential velocity damping to points; strand variant damps strand extension",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Force/Particles/Gravity",
+    "contract": "Applies constant world acceleration divided by particle mass; strand variant adds age-squared deflection",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Force/Particles/Neighboring",
+    "contract": "Repels from the mean of up to 64 nearby particles",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Force/Particles/Null Controller",
+    "contract": "Accelerates particles toward a selected object position",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Force/Particles/Point",
+    "contract": "Applies a constant-magnitude attraction toward a selected target position",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Force/Particles/Wind",
+    "contract": "Applies the chosen constant acceleration vector divided by particle mass",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Force/Strands/Drag",
+    "contract": "Applies exponential velocity damping to points; strand variant damps strand extension",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Strand forces are procedural age-based deformation, not a native strand force solver.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Force/Strands/Gravity",
+    "contract": "Applies constant world acceleration divided by particle mass; strand variant adds age-squared deflection",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Strand forces are procedural age-based deformation, not a native strand force solver.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Emit from Weightmap",
+    "contract": "Uses emitter vertex-group triangle-average weights to choose birth triangles",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Triangle-average weighted sampling, not exact interpolated density.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Limit Time Range",
+    "contract": "Restricts births to an inclusive scene-frame range",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Offset Emitter",
+    "contract": "Adds the chosen world-space birth-position offset",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Randomize Color",
+    "contract": "Creates seeded random point colors bounded by chosen RGBA components",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Modifiers\\Randomize Color.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Randomize Direction",
+    "contract": "Perturbs and normalizes birth velocity direction with seeded noise",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Emission Control\\Randomize Direction.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Randomize Mass",
+    "contract": "Creates seeded positive birth masses up to the chosen limit",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Randomize Size",
+    "contract": "Creates seeded positive instance sizes up to the chosen limit",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Randomize Speed",
+    "contract": "Creates seeded birth speeds between zero and the chosen limit",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Set Age Limit",
+    "contract": "Stores the chosen positive lifetime on newly born points",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Particles/Use Instance Geometry",
+    "contract": "Uses an independent mesh or curve through Geometry Nodes object instances",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Strands/Bend",
+    "contract": "Applies quadratic strand displacement in the chosen direction",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Strands/Create Strands",
+    "contract": "Creates straight 16-segment polygon strands behind points",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [
+      "Particles\\Strands\\Create Strands.2.0.xsicompound",
+      "Particles\\Strands\\Create Strands.xsicompound"
+    ],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Strands/Curl",
+    "contract": "Applies a tapered sinusoidal curl to strand points",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Strands/Segment Size Mode",
+    "contract": "Controls the bounded polygon-strand segment count",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ. Segment-count control only; native length mode semantics differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/On Emission/Strands/Turbulize",
+    "contract": "Applies deterministic tapered sinusoidal displacement to strand points",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Simulation/Cache Manager...",
+    "contract": "Inspects operations and saves/loads a single-frame OpenXSI JSON point snapshot, or explicitly resets output",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Simulation/Inspect Emitter...",
+    "contract": "Edits retained rate, speed, lifetime and seed for the CPU emitter",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Simulation/Inspect Environment",
+    "contract": "Lists ordered operations and bound target objects",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Simulation/Inspect Simulation Node...",
+    "contract": "Lists the ordered host operation stack and can remove its last operation",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Simulation/Inspect Simulation Root...",
+    "contract": "Shows runtime counts and errors and offers explicit output reset",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Simulation/Load Cache from Selection",
+    "contract": "Loads a validated single-frame OpenXSI JSON snapshot into the selected cloud and pauses automatic replay",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Simulation/Remove Initial State",
+    "contract": "Removes the retained point initial-state snapshot",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Simulation/Save Cache on Selection",
+    "contract": "Saves a non-overwriting single-frame OpenXSI JSON snapshot",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Particles/Simulation/Set Initial State",
+    "contract": "Captures current point records as the replay starting state; rigid-body variant captures selected world matrices for frame-start restoration",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. CPU replay: static unmodified triangle references, identity cloud transform, at most 512 points, 64 operations and 256 frames; 32 trajectory samples. No native ICE graph/cache interchange. Bounds and representations differ.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Hair/Create/Dynamics",
+    "contract": "Integrates fixed-root guide Verlet dynamics with length constraints, gravity, supported field references and static triangle obstacles",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Managed polygon guides only; guide limits 2048 strands/65536 points. Interpolation adds nearest same-group midpoint render strands, not native density/interpolation. Dynamics supports static emitters and at most 256 replay frames; arbitrary host fields unsupported.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Hair/Modify/Brush",
+    "contract": "Deforms projected guide points from real viewport mouse strokes; Escape restores and Return commits",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Managed polygon guides only; guide limits 2048 strands/65536 points. Interpolation adds nearest same-group midpoint render strands, not native density/interpolation. Dynamics supports static emitters and at most 256 replay frames; arbitrary host fields unsupported.",
+    "evidence": "validation/batch-desktop-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Hair/Modify/Environment/Apply Force",
+    "contract": "Binds one host Wind, Force or Drag field consumed by guide dynamics",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Managed polygon guides only; guide limits 2048 strands/65536 points. Interpolation adds nearest same-group midpoint render strands, not native density/interpolation. Dynamics supports static emitters and at most 256 replay frames; arbitrary host fields unsupported.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Hair/Modify/Environment/Set Obstacle",
+    "contract": "Binds one static triangle-mesh obstacle consumed by guide dynamics",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Managed polygon guides only; guide limits 2048 strands/65536 points. Interpolation adds nearest same-group midpoint render strands, not native density/interpolation. Dynamics supports static emitters and at most 256 replay frames; arbitrary host fields unsupported.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Hair/Modify/Interpolation/Merge",
+    "contract": "Assigns selected guides to group zero and generates nearest compatible midpoint render strands",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Managed polygon guides only; guide limits 2048 strands/65536 points. Interpolation adds nearest same-group midpoint render strands, not native density/interpolation. Dynamics supports static emitters and at most 256 replay frames; arbitrary host fields unsupported.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Hair/Modify/Interpolation/Shatter",
+    "contract": "Assigns selected guides separate interpolation groups",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Managed polygon guides only; guide limits 2048 strands/65536 points. Interpolation adds nearest same-group midpoint render strands, not native density/interpolation. Dynamics supports static emitters and at most 256 replay frames; arbitrary host fields unsupported.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Hair/Modify/Interpolation/Split",
+    "contract": "Assigns selected guides to a new interpolation group",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Managed polygon guides only; guide limits 2048 strands/65536 points. Interpolation adds nearest same-group midpoint render strands, not native density/interpolation. Dynamics supports static emitters and at most 256 replay frames; arbitrary host fields unsupported.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Hair/Modify/Length/Resample Stretched Hairs",
+    "contract": "Reparameterizes selected guides by arc length, preserving point count",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Managed polygon guides only; guide limits 2048 strands/65536 points. Interpolation adds nearest same-group midpoint render strands, not native density/interpolation. Dynamics supports static emitters and at most 256 replay frames; arbitrary host fields unsupported.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Hair/Modify/Transfer Map",
+    "contract": "Transfers a source mesh vertex group to a new target-emitter vertex group by nearest world-space vertex",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Managed polygon guides only; guide limits 2048 strands/65536 points. Interpolation adds nearest same-group midpoint render strands, not native density/interpolation. Dynamics supports static emitters and at most 256 replay frames; arbitrary host fields unsupported. Vertex-group transfer only; it does not connect all native render-hair maps or automatically drive density/length.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Kinematics/Constrain/Turret",
+    "contract": "Adds an actual Locked Track constraint with host Z locked and local Y aimed at an independent target",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Kinematics/Effects/Remove Particles Constraint",
+    "contract": "Removes owned particle actor bindings while preserving their current transforms",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "ICE/Kinematics/Effects/Transform Objects by Particles",
+    "contract": "Binds selected unparented ordinary actors to stable particle IDs and updates actual transforms",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Get/Force/Toric",
+    "contract": "Creates a force-bearing torus mesh using a host surface force field",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Blender Bullet/Cloth/field semantics and engine defaults differ from Softimage.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Create/Cloth/Local Cloth Cluster",
+    "contract": "Creates a real Cloth modifier whose selected free vertices are excluded from its otherwise pinned vertex group",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Blender Bullet/Cloth/field semantics and engine defaults differ from Softimage.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Create/Rigid Body/Compound Rigid Body",
+    "contract": "Creates a real Bullet COMPOUND parent with convex-hull child rigid-body shapes while preserving world poses",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Blender Bullet/Cloth/field semantics and engine defaults differ from Softimage.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Rigid Body/Add Compound Shape...",
+    "contract": "Adds selected independent mesh bodies under the chosen COMPOUND target",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Blender Bullet/Cloth/field semantics and engine defaults differ from Softimage.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  },
+  {
+    "path": "Simulate/Modify/Rigid Body/Set Initial State",
+    "contract": "Captures current point records as the replay starting state; rigid-body variant captures selected world matrices for frame-start restoration",
+    "limits": "Host counterpart only; native defaults, units, history, graph execution, picking, UI and solver equivalence are unverified. Blender Bullet/Cloth/field semantics and engine defaults differ from Softimage.",
+    "evidence": "validation/batch-data-450.json",
+    "native_reference_candidates": [],
+    "full_native_certified": false
+  }
+]

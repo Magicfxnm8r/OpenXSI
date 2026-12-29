@@ -1,0 +1,21 @@
+# OpenXSI 0.437 — curve and surface primitive editors
+
+This batch adds persistent property editors for ten Get > Primitive commands: Curve Arc, Spiral and Square, and Surface Cube, Grid, Sphere, Cylinder, Cone, Disc and Torus. They use the shared compact native-derived editor, with Name, native parameter labels/defaults/ranges, geometry subdivisions, angular extents and closure fields where applicable. The surface commands create actual Blender NURBS Surface objects. Curve primitives and surfaces use Softimage Y-up coordinates through the existing adapter.
+
+Numeric fields support click-to-type and relative mouse dragging over the value bar. Drag updates are coalesced to the latest mouse position; release applies the final value, Escape restores the original value and local history. Parameter Undo/Redo, animation keys, presets, Explorer reopening, single automatic inspector replacement and save/reopen metadata are retained. Repeated rebuilds preserve object transforms, materials, selection and active object, release temporary data, and reject regeneration after authored control-point edits, shapes or weights.
+
+## Validation and remaining differences
+
+Fresh isolated Softimage 2015 SP2 workers (13.2.163.0) captured defaults/ranges and native geometry across default, dimension, subdivision, partial-angle and closure cases. Fifty comparisons pass within 0.00002 control-position units. Twenty-four additional low-subdivision comparisons pass, after equivalent periodic-cubic-to-Bezier conversion where Blender cannot store three-control periodic cubic NURBS. Six native invalid Arc/Spiral/Square subdivision inputs were recorded as native rejections and excluded from geometry comparisons. The corrected open-surface control radii differ from standalone Arc; Torus section profiles use the standalone arc interpolation. At least three angular sections are retained for round surfaces, matching the observed native behavior.
+
+289 automated desktop checks pass across 18 shared primitive kinds. There are also 50 new preservation checks, 20 animation/save-reopen checks, 54 history/Redo checks, 18 inherited Circle checks, 47 mesh preservation checks and 32 native mesh replay cases: 584 checks in total. Replacement screenshots were inspected. This is automated desktop evidence and native numeric fixture replay, not a manual live native UI comparison or full parity certification.
+
+Blender does not expose arbitrary repeated internal NURBS knots. Cube and capped surfaces use multiple clamped patches with duplicated seam controls, so native single-patch topology and control editing differ. Square uses vector Bezier spans at native control locations; native repeated-knot interpolation/editing is not reproduced. Three-control periodic dimensions use equivalent Bezier-span patches with a different editable representation. Full native construction history, UV behavior and all untested parameter combinations remain unverified. Previous mesh primitive limitations (Icosahedron frequency/method, Doo-Sabin/Loop, degenerate mesh Torus) remain. No route is fully native-certified.
+
+## Wider menu work remains open
+
+The 403-route Model/shared Material/Property audit is updated in MODEL-MENU-EDITOR-AUDIT-0.437.csv and validation/model-menu-editor-audit-437.json. Ten routes move into the dedicated persistent primitive editor family (21 routes now in that family). There are still 75 confirmed generic modeling-completion dialogs, 142 additional routes in generic-dialog operator families, and 19 unavailable routes. Other immediate tools, editor and file-browser families still need command-specific review. This release does not finish all Get/Create/Modify editors or all six interfaces.
+
+Continue with remaining Get primitive/helper/light/camera editors, then native Create curve/surface/mesh and Modify pages, using actual native controls and working live bindings. Fresh native Bend/Twist/Taper/Push/Smooth/Randomize parameter observations are retained for that next work; no new deformation editor is claimed here.
+
+Earlier builds are preserved. Extract the archive to a new folder and run Launch-OpenXSI.cmd. Blender 5.2 remains the runtime; .scn and Product Help remain deferred.

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "timed_out": false,
+  "cancelled": false,
+  "receipt_received": true,
+  "terminated_by_controller": true,
+  "pid": 20040,
+  "final_process_code": 1,
+  "elapsed_seconds": 75.478
+}
