@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenXSI — Autodesk Softimage 2015 SP2 Workflow for Blender 5.3</title>
+<meta name="description" content="OpenXSI brings the Autodesk Softimage 2015 SP2 interface, Material Manager, Redshift-to-Cycles shaders, Render Region, Animation Mixer, Shape Manager, and Construction History natively to free, open-source Blender 5.3.">
+<style>
+  :root {
+    --bg: #e9e7e3;
+    --surface: #ffffff;
+    --surface-alt: #f5f4f1;
+    --border: #c8c5bf;
+    --ink: #1d2228;
+    --muted: #4c5560;
+    --accent: #3d6d9e;
+    --accent-bright: #5ea3e0;
+    --hero-a: #252f3a;
+    --hero-b: #385573;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  .top-nav {
+    background: #232b34;
+    border-bottom: 1px solid #161b21;
+    padding: 12px 24px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .top-nav-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    color: #fff;
+    font-weight: 700;
+    font-size: 17px;
+    text-decoration: none;
+    letter-spacing: 0.2px;
+  }
+  .brand span { color: var(--accent-bright); font-weight: 600; font-size: 13px; margin-left: 6px; }
+  .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+  .nav-links a {
+    color: #d6e1ec;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+  .nav-links a:hover { color: #ffffff; text-decoration: underline; }
+  .wrap {
+    max-width: 1080px;
+    margin: 28px auto 48px;
+    padding: 0 20px;
+  }
+  .hero {
+    background: linear-gradient(135deg, var(--hero-a) 0%, var(--hero-b) 100%);
+    color: #fff;
+    padding: 40px 36px;
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(24, 34, 46, 0.18);
+    margin-bottom: 26px;
+  }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .badge {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .hero h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 38px); letter-spacing: -0.3px; }
+  .hero p { margin: 0 0 22px; color: #dce7f2; font-size: 16px; max-width: 780px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14.5px;
+    text-decoration: none;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .btn:hover { opacity: 0.93; transform: translateY(-1px); }
+  .btn-primary { background: var(--accent-bright); color: #0d1721; }
+  .btn-secondary { background: #ffffff; color: #1c2733; }
+  .btn-outline { background: transparent; color: #ffffff; border: 1.5px solid rgba(255,255,255,0.65); }
+  .section-title {
+    margin: 28px 0 14px;
+    font-size: 20px;
+    color: #243c54;
+    border-bottom: 2px solid #d2cfc9;
+    padding-bottom: 6px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 20px;
+  }
+  .card h3 { margin: 0 0 8px; color: #24405c; font-size: 16.5px; }
+  .card p, .card li { font-size: 14px; color: var(--muted); }
+  .card ul, .card ol { margin: 8px 0 0; padding-left: 20px; }
+  .card li { margin-bottom: 5px; }
+  .card a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  code {
+    background: #eceae5;
+    color: #1f2b38;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12.5px;
+    font-family: Consolas, "Cascadia Mono", monospace;
+  }
+  .hero code { background: rgba(255,255,255,0.18); color: #fff; }
+  .downloads-box {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-top: 16px;
+  }
+  .downloads-box table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .downloads-box th, .downloads-box td {
+    text-align: left;
+    padding: 9px 10px;
+    border-bottom: 1px solid #d9d6d0;
+  }
+  .downloads-box th { color: #26415c; font-weight: 700; }
+  .downloads-box tr:last-child td { border-bottom: none; }
+  .downloads-box a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .downloads-box a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #cbc8c2;
+    font-size: 13px;
+    color: #555f6a;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<nav class="top-nav">
+  <div class="top-nav-inner">
+    <a class="brand" href="./">OpenXSI <span>v0.647</span></a>
+    <div class="nav-links">
+      <a href="https://github.com/Magicfxnm8r/OpenXSI/releases/latest">Download</a>
+      <a href="./docs/index.html">Documentation</a>
+      <a href="https://github.com/Magicfxnm8r/OpenXSI">GitHub Repo</a>
+      <a href="https://github.com/Magicfxnm8r/OpenXSI/issues">Issues</a>
+      <a href="https://github.com/Magicfxnm8r/OpenXSI/discussions">Discussions</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="badges">
+      <span class="badge">Version 0.647</span>
+      <span class="badge">Blender 5.3 &bull; Cycles GPU</span>
+      <span class="badge">No Softimage / Redshift License Required</span>
+      <span class="badge">Open Source (GPL-3.0)</span>
+    </div>
+    <h1>OpenXSI for Blender 5.3</h1>
+    <p>An authentic Autodesk Softimage 2015 SP2 user interface, Material Manager, Redshift-to-Cycles shader suite, interactive Render Region (<code>Q</code>), Animation Mixer (<code>Alt+0</code>), Texture Editor (<code>Alt+7</code>), Shape Manager, and Construction History stack running natively on free, open-source Blender 5.3.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/Magicfxnm8r/OpenXSI/releases/latest/download/OpenXSI-0.647-Windows.zip">Download OpenXSI 0.647 (Windows ZIP)</a>
+      <a class="btn btn-secondary" href="./docs/index.html">Browse Online Documentation</a>
+      <a class="btn btn-outline" href="https://github.com/Magicfxnm8r/OpenXSI">Collaborate on GitHub</a>
+    </div>
+  </section>
+
+  <h2 class="section-title">Quick Start (Windows)</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>1. Install &amp; Launch</h3>
+      <ol>
+        <li>Install free <strong>Blender 5.3</strong> from <a href="https://www.blender.org/download/" target="_blank" rel="noopener">blender.org</a>.</li>
+        <li>Download and unzip <code>OpenXSI-0.647-Windows.zip</code> anywhere on your drive.</li>
+        <li>Double-click <code>Launch-OpenXSI.cmd</code> (runs in an isolated profile so your regular Blender setup stays untouched).</li>
+        <li>Click <strong>?</strong> in any menu or PPG—or run <code>Open-OpenXSI-Docs.cmd</code>—for built-in offline help.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>2. Standalone or Legacy XSI</h3>
+      <ul>
+        <li><strong>No License Needed:</strong> Works completely standalone on free Blender 5.3 + Cycles GPU with Softimage navigation (<code>O</code> orbit, <code>Z</code> pan/zoom), Material Manager, Render Region (<code>Q</code>), IK, and ICE / Geometry Nodes.</li>
+        <li><strong>Legacy Softimage Studios:</strong> If Softimage 2015 SP2 is installed locally, OpenXSI converts native <code>.scn</code> scenes, Redshift shaders, <code>.pic</code> clips, and Render Pass partition overrides automatically.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>3. Join the Collaboration</h3>
+      <p>OpenXSI is community-driven and licensed under <strong>GNU GPL v3.0</strong>. Softimage veterans and Blender developers are welcome:</p>
+      <ul>
+        <li><a href="https://github.com/Magicfxnm8r/OpenXSI/issues">Report bugs &amp; Softimage parity requests</a></li>
+        <li><a href="https://github.com/Magicfxnm8r/OpenXSI/discussions">Join community discussions &amp; share scenes</a></li>
+        <li><a href="https://github.com/Magicfxnm8r/OpenXSI/pulls">Submit pull requests</a> (<a href="https://github.com/Magicfxnm8r/OpenXSI/blob/main/CONTRIBUTING.md">Contributing Guide</a>)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="section-title">What’s Inside OpenXSI 0.647</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Softimage 2015 SP2 Interface</h3>
+      <p>4-view layout (<code>Top</code>, <code>Camera</code>, <code>Front</code>, <code>Right</code>), all 13 root menus, Softimage Eye visibility dropdown, hover ViewCube, MCP / KP/L panel, XSI Explorer (<code>8</code>), and Softimage-styled PPG property editors with navigation history.</p>
+    </div>
+    <div class="card">
+      <h3>Material Manager &amp; Redshift Shaders</h3>
+      <p>Cycles GPU-rendered Softimage apple shader balls, Material Library tabs, native <code>.pic</code> Image Clips, Render Tree authoring, and Redshift 3.0.67 shader PPGs (Standard Material, Redshift Material + 14 presets, Bump, Displacement, Matte Shadow Catcher).</p>
+    </div>
+    <div class="card">
+      <h3>Render Region, Editors &amp; History</h3>
+      <p>Interactive progressive Cycles GPU Render Region (<code>Q</code> / <code>Shift+Q</code>), Render Passes with partition overrides, Texture Editor (<code>Alt+7</code>), Animation Mixer (<code>Alt+0</code>), FCurve Editor, Shape Manager, and 4-region Construction History Stack.</p>
+    </div>
+  </div>
+
+  <h2 class="section-title">Release Downloads &amp; Verification</h2>
+  <div class="downloads-box">
+    <table>
+      <thead>
+        <tr>
+          <th>File</th>
+          <th>Description</th>
+          <th>SHA-256</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://github.com/Magicfxnm8r/OpenXSI/releases/download/v0.647/OpenXSI-0.647-Windows.zip">OpenXSI-0.647-Windows.zip</a></td>
+          <td>Complete portable OpenXSI 0.647 package + 35-page offline docs (6.77 MB)</td>
+          <td><code>91da9082ae8edde1167198355e0d03cecbe64ca783c0a2b9454ed605f84ccbd4</code></td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Magicfxnm8r/OpenXSI/releases/download/v0.647/OpenXSI-0.647-Docs.zip">OpenXSI-0.647-Docs.zip</a></td>
+          <td>Standalone offline HTML documentation bundle (55.7 KB)</td>
+          <td><code>a55bc7f07991e7aa6fae9fda6ee81ec1e5ff228fb0c8d107d65d2e112e38782f</code></td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Magicfxnm8r/OpenXSI/releases/download/v0.647/SHA256SUMS.txt">SHA256SUMS.txt</a></td>
+          <td>Checksums file for archive verification</td>
+          <td><a href="https://github.com/Magicfxnm8r/OpenXSI/releases/tag/v0.647">View Release v0.647</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    <div>OpenXSI 0.647 &bull; Licensed under <a href="https://github.com/Magicfxnm8r/OpenXSI/blob/main/LICENSE">GNU GPL v3.0</a></div>
+    <div><a href="./docs/index.html">Documentation</a> &bull; <a href="https://github.com/Magicfxnm8r/OpenXSI">Source Code</a> &bull; <a href="https://github.com/Magicfxnm8r/OpenXSI/releases">All Releases</a></div>
+  </footer>
+</main>
+</body>
+</html>
