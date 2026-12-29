@@ -2,6 +2,11 @@
 
 **An Autodesk Softimage 2015 SP2 user interface, workflow, and pipeline environment running natively on Blender 5.3 & Cycles GPU.**
 
+- **Website & Download Hub:** https://magicfxnm8r.github.io/OpenXSI/
+- **Direct Windows Download (`v0.647`):** https://github.com/Magicfxnm8r/OpenXSI/releases/latest/download/OpenXSI-0.647-Windows.zip
+- **Online Documentation:** https://magicfxnm8r.github.io/OpenXSI/docs/index.html
+- **Community Discussions:** https://github.com/Magicfxnm8r/OpenXSI/discussions
+
 > **No Softimage or Redshift 3D license required!** OpenXSI works completely standalone with free, open-source **Blender 5.3**. If you *do* have Softimage 2015 SP2 installed locally, OpenXSI also bridges directly into native `.scn` scenes.
 
 ---
@@ -24,11 +29,11 @@
 
 ## Quick Start (Windows)
 1. Install **Blender 5.3** from [blender.org/download](https://www.blender.org/download/).
-2. Unzip `OpenXSI-0.647-Windows.zip` anywhere on your drive (for example `C:\Tools\OpenXSI-0.647`).
+2. Download and unzip [`OpenXSI-0.647-Windows.zip`](https://github.com/Magicfxnm8r/OpenXSI/releases/latest/download/OpenXSI-0.647-Windows.zip) anywhere on your drive (for example `C:\Tools\OpenXSI-0.647`).
 3. Double-click **`Launch-OpenXSI.cmd`**.
    - OpenXSI runs in an isolated `--factory-startup` profile and **never overwrites** your regular Blender preferences.
-   - If Blender 5.3 is installed in a custom folder, set `OPENXSI_BLENDER=D:\Path\Tolender.exe` or edit `Launch-OpenXSI.cmd`.
-4. Double-click **`Open-OpenXSI-Docs.cmd`** (or open `docs/index.html`) to browse the offline user guide.
+   - If Blender 5.3 is installed in a custom folder, set `OPENXSI_BLENDER=D:\Path\To\blender.exe` or edit `Launch-OpenXSI.cmd`.
+4. Double-click **`Open-OpenXSI-Docs.cmd`** (or browse [online docs](https://magicfxnm8r.github.io/OpenXSI/docs/index.html)) to view the user guide.
 
 ---
 
