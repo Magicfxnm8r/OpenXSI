@@ -579,9 +579,10 @@ class OPENXSI_OT_display_ppg_modal(bpy.types.Operator):
                     elif key == 'HL_EL':
                         st_d['hl_elevation'] = val
                     elif key in {'FOG_R', 'FOG_G', 'FOG_B'}:
+                        import softimage_ppg as ppg
                         rgb = list(st_d.get('fog_color', (0.498, 0.498, 0.498)))
-                        rgb[{'FOG_R': 0, 'FOG_G': 1, 'FOG_B': 2}[key]] = val
-                        st_d['fog_color'] = tuple(rgb)
+                        ch_i = {'FOG_R': 0, 'FOG_G': 1, 'FOG_B': 2}[key]
+                        st_d['fog_color'] = tuple(ppg.apply_color_channel(rgb, 'FOG', ch_i, val))
                     t_area.tag_redraw()
                     win.screen.areas[0].tag_redraw()
                 return {'RUNNING_MODAL'}
@@ -596,6 +597,11 @@ class OPENXSI_OT_display_ppg_modal(bpy.types.Operator):
             if not hit:
                 return {'PASS_THROUGH'}
             kind, key, x0, y0, x1, y1, meta = hit
+            if kind == 'COLOR_MODE':
+                import softimage_ppg as ppg
+                ppg.cycle_color_mode(key)
+                win.screen.areas[0].tag_redraw()
+                return {'RUNNING_MODAL'}
             if kind == 'TAB':
                 context.scene.openxsi_camdisp_tab = key
             elif space is not None and t_area is not None:
@@ -621,9 +627,10 @@ class OPENXSI_OT_display_ppg_modal(bpy.types.Operator):
                     elif key == 'HL_EL':
                         st_d['hl_elevation'] = val
                     elif key in {'FOG_R', 'FOG_G', 'FOG_B'}:
+                        import softimage_ppg as ppg
                         rgb = list(st_d.get('fog_color', (0.498, 0.498, 0.498)))
-                        rgb[{'FOG_R': 0, 'FOG_G': 1, 'FOG_B': 2}[key]] = val
-                        st_d['fog_color'] = tuple(rgb)
+                        ch_i = {'FOG_R': 0, 'FOG_G': 1, 'FOG_B': 2}[key]
+                        st_d['fog_color'] = tuple(ppg.apply_color_channel(rgb, 'FOG', ch_i, val))
                     self.drag = (key, x0, x1, vmin, vmax)
                 elif kind == 'CHOICE' and key == 'XRAY_TYPE':
                     opts = ('Overlay', 'Screen', 'Transparent')

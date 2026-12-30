@@ -1651,8 +1651,8 @@ class OPENXSI_OT_shader_node_ppg_modal(bpy.types.Operator):
         mat = bpy.data.materials.get(sess['mat_name'])
         nt = mat.node_tree if (mat and mat.use_nodes) else None
 
+        import softimage_ppg as ppg
         if not self.drag:
-            import softimage_ppg as ppg
             ppg.update_pointer_state(self.win_ptr, area, HITS.get(self.win_ptr), event, same_window=(context.window == win))
         if context.window != win:
             return {'PASS_THROUGH'}
@@ -1731,11 +1731,12 @@ class OPENXSI_OT_shader_node_ppg_modal(bpy.types.Operator):
                             col = list(_rs_get(mat, rk, rp, [1.0, 1.0, 1.0]))
                             while len(col) < 3:
                                 col.append(1.0)
-                            if event.ctrl:
+                            kp = f'RSRGB:{rk}:{rp}'
+                            if event.ctrl and ppg.color_mode(kp) == 'RGB':
                                 delta = val - col[ch]
                                 col = [max(vmin, min(vmax, col[i] + delta)) for i in range(3)]
                             else:
-                                col[ch] = val
+                                col[:3] = list(ppg.apply_color_channel(col, kp, ch, val))
                             _rs_set(mat, rk, rp, col[:3], context.scene)
                         elif kind_d == 'SOCK' and nt is not None:
                             nd_nm, sid = key_d
@@ -1750,22 +1751,23 @@ class OPENXSI_OT_shader_node_ppg_modal(bpy.types.Operator):
                             sock = next((s for s in nd_t.inputs if s.identifier == sid), None) if nd_t else None
                             if sock and hasattr(sock, 'default_value'):
                                 col = list(sock.default_value)
-                                if event.ctrl:
+                                kp = f'RGB:{nd_nm}:{sid}'
+                                if event.ctrl and ppg.color_mode(kp) == 'RGB':
                                     delta = val - col[ch]
                                     for i in range(min(3, len(col))):
                                         col[i] = max(vmin, min(vmax, col[i] + delta))
                                 else:
-                                    col[ch] = val
+                                    col[:3] = list(ppg.apply_color_channel(col, kp, ch, val))
                                 sock.default_value = tuple(col)
                                 _notify_material_changed(context.scene, mat)
                         elif kind_d == 'MATDIFF':
                             col = list(mat.diffuse_color)
-                            if event.ctrl:
+                            if event.ctrl and ppg.color_mode('MATDIFF') == 'RGB':
                                 delta = val - col[key_d]
                                 for i in range(3):
                                     col[i] = max(0.0, min(1.0, col[i] + delta))
                             else:
-                                col[key_d] = val
+                                col[:3] = list(ppg.apply_color_channel(col, 'MATDIFF', key_d, val))
                             mat.diffuse_color = tuple(col)
                             _notify_material_changed(context.scene, mat)
                         elif kind_d == 'MATPROP':
@@ -1973,7 +1975,7 @@ class OPENXSI_OT_shader_node_ppg_modal(bpy.types.Operator):
                     col = list(_rs_get(mat, rk, rp, [1.0, 1.0, 1.0]))
                     while len(col) < 3:
                         col.append(1.0)
-                    col[ch_i] = val
+                    col[:3] = list(ppg.apply_color_channel(col, f'RSRGB:{rk}:{rp}', ch_i, val))
                     _rs_set(mat, rk, rp, col[:3], context.scene)
                     self.drag = ('RSRGB', (rk, rp, ch_i), x0, x1, vmin, vmax)
                 elif key.startswith('SOCK:') and nt is not None:
@@ -1992,14 +1994,14 @@ class OPENXSI_OT_shader_node_ppg_modal(bpy.types.Operator):
                     sock = next((s for s in nd_t.inputs if s.identifier == sid), None) if nd_t else None
                     if sock:
                         col = list(sock.default_value)
-                        col[ch_i] = val
+                        col[:3] = list(ppg.apply_color_channel(col, f'RGB:{nd_nm}:{sid}', ch_i, val))
                         sock.default_value = tuple(col)
                         _notify_material_changed(context.scene, mat)
                         self.drag = ('RGB', (nd_nm, sid, ch_i), x0, x1, vmin, vmax)
                 elif key.startswith('MATDIFF_'):
                     ch_i = {'R': 0, 'G': 1, 'B': 2}[key[8:]]
                     col = list(mat.diffuse_color)
-                    col[ch_i] = val
+                    col[:3] = list(ppg.apply_color_channel(col, 'MATDIFF', ch_i, val))
                     mat.diffuse_color = tuple(col)
                     _notify_material_changed(context.scene, mat)
                     self.drag = ('MATDIFF', ch_i, x0, x1, vmin, vmax)

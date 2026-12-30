@@ -320,7 +320,10 @@ class OPENXSI_OT_generic_ppg_modal(bpy.types.Operator):
             val = vmin + t * (vmax - vmin)
             sp, idx = self._find_prop(st, key)
             if sp is not None:
-                if idx is not None:
+                if idx is not None and key.startswith('COL_'):
+                    kp = key.rsplit('_', 1)[0]
+                    sp['value'][:3] = list(ppg.apply_color_channel(sp['value'][:3], kp, idx, val))
+                elif idx is not None:
                     sp['value'][idx] = val
                 else:
                     sp['value'] = int(round(val)) if sp['type'] == 'INT' else val
@@ -383,7 +386,10 @@ class OPENXSI_OT_generic_ppg_modal(bpy.types.Operator):
                 val = vmin + t * (vmax - vmin)
                 sp, idx = self._find_prop(st, key)
                 if sp is not None:
-                    if idx is not None:
+                    if idx is not None and key.startswith('COL_'):
+                        kp = key.rsplit('_', 1)[0]
+                        sp['value'][:3] = list(ppg.apply_color_channel(sp['value'][:3], kp, idx, val))
+                    elif idx is not None:
                         sp['value'][idx] = val
                     else:
                         sp['value'] = int(round(val)) if sp['type'] == 'INT' else val

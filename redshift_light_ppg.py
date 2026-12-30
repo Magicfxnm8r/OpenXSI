@@ -652,8 +652,9 @@ class OPENXSI_OT_rs_light_ppg_modal(bpy.types.Operator):
                         val = vmin + t * (vmax - vmin)
                         d_c = get_rs_light(obj)
                         if kind_d == 'COL':
+                            import softimage_ppg as ppg
                             ch_i = {'R': 0, 'G': 1, 'B': 2}[key_d]
-                            d_c['color'][ch_i] = round(val, 4)
+                            d_c['color'] = [round(c_v, 4) for c_v in ppg.apply_color_channel(d_c['color'], 'COL', ch_i, val)]
                         else:
                             d_c[key_d] = int(round(val)) if key_d in _INT_KEYS else round(val, 3)
                         apply_rs_light(context.scene, obj, d_c)
@@ -745,11 +746,13 @@ class OPENXSI_OT_rs_light_ppg_modal(bpy.types.Operator):
                 sess['edit_bounds'] = (vmin, vmax)
             elif kind == 'SLIDER':
                 if key.startswith('COL_'):
+                    import softimage_ppg as ppg
                     ch = key[4:]
                     vmin, vmax = meta
                     t = max(0.0, min(1.0, (event.mouse_region_x / p.s - x0) / max(1.0, x1 - x0)))
                     d_c = get_rs_light(obj)
-                    d_c['color'][{'R': 0, 'G': 1, 'B': 2}[ch]] = round(vmin + t * (vmax - vmin), 4)
+                    ch_i = {'R': 0, 'G': 1, 'B': 2}[ch]
+                    d_c['color'] = [round(c_v, 4) for c_v in ppg.apply_color_channel(d_c['color'], 'COL', ch_i, vmin + t * (vmax - vmin))]
                     apply_rs_light(context.scene, obj, d_c)
                     self.drag = ('COL', ch, x0, x1, vmin, vmax)
                 elif key.startswith('SLD:'):

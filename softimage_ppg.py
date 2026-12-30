@@ -1,4 +1,5 @@
 """Authentic Softimage 2015 SP2 PPG GPU-canvas toolkit (matches real Softimage captures)."""
+import colorsys
 import math
 import blf
 import bpy
@@ -41,6 +42,112 @@ COLORS = dict(
 _PREVIEW_SHADER = None
 _BTN_HOVER = {}    # win_ptr -> key
 _BTN_PRESSED = {}  # win_ptr -> key
+_COLOR_MODES = {}
+_COLOR_HUE_CACHE = {}
+COLOR_MODELS = ('RGB', 'HLS', 'HSV')
+
+
+def color_mode(key_prefix):
+    return _COLOR_MODES.get(key_prefix, 'RGB')
+
+
+def cycle_color_mode(key_prefix):
+    cur = _COLOR_MODES.get(key_prefix, 'RGB')
+    nxt = COLOR_MODELS[(COLOR_MODELS.index(cur) + 1) % len(COLOR_MODELS)]
+    _COLOR_MODES[key_prefix] = nxt
+    return nxt
+
+
+def rgb_to_model(rgb, mode='RGB', cache_key=None):
+    """Convert linear RGB (0..1) to (values, labels, ranges) for RGB, HLS, or HSV."""
+    r = float(rgb[0])
+    g = float(rgb[1])
+    b = float(rgb[2])
+    if mode == 'HLS':
+        rc, gc, bc = max(0.0, min(1.0, r)), max(0.0, min(1.0, g)), max(0.0, min(1.0, b))
+        h, l, s = colorsys.rgb_to_hls(rc, gc, bc)
+        cached = _COLOR_HUE_CACHE.get(cache_key) if cache_key else None
+        if s > 1e-6 and 1e-6 < l < 1.0 - 1e-6:
+            if cache_key:
+                _COLOR_HUE_CACHE[cache_key] = (h, s)
+        elif cached is not None:
+            h = cached[0]
+            if l <= 1e-6 or l >= 1.0 - 1e-6:
+                s = cached[1]
+        return (h * 360.0, l, s), ('H', 'L', 'S'), ((0.0, 360.0), (0.0, 1.0), (0.0, 1.0))
+    if mode == 'HSV':
+        rc, gc, bc = max(0.0, min(1.0, r)), max(0.0, min(1.0, g)), max(0.0, min(1.0, b))
+        h, s, v = colorsys.rgb_to_hsv(rc, gc, bc)
+        cached = _COLOR_HUE_CACHE.get(cache_key) if cache_key else None
+        if s > 1e-6 and v > 1e-6:
+            if cache_key:
+                _COLOR_HUE_CACHE[cache_key] = (h, s)
+        elif cached is not None:
+            h = cached[0]
+            if v <= 1e-6:
+                s = cached[1]
+        return (h * 360.0, s, v), ('H', 'S', 'V'), ((0.0, 360.0), (0.0, 1.0), (0.0, 1.0))
+    return (r, g, b), ('R', 'G', 'B'), ((0.0, 1.0), (0.0, 1.0), (0.0, 1.0))
+
+
+def model_to_rgb(vals, mode='RGB', cache_key=None):
+    """Convert (c0, c1, c2) in RGB, HLS (H 0..360, L 0..1, S 0..1), or HSV to (r, g, b)."""
+    c0, c1, c2 = float(vals[0]), float(vals[1]), float(vals[2])
+    if mode == 'HLS':
+        h = (c0 % 360.0) / 360.0
+        l = max(0.0, min(1.0, c1))
+        s = max(0.0, min(1.0, c2))
+        if cache_key:
+            _COLOR_HUE_CACHE[cache_key] = (h, s)
+        return colorsys.hls_to_rgb(h, l, s)
+    if mode == 'HSV':
+        h = (c0 % 360.0) / 360.0
+        s = max(0.0, min(1.0, c1))
+        v = max(0.0, min(1.0, c2))
+        if cache_key:
+            _COLOR_HUE_CACHE[cache_key] = (h, s)
+        return colorsys.hsv_to_rgb(h, s, v)
+    return (c0, c1, c2)
+
+
+def apply_color_channel(rgb, key_prefix, ch_idx, new_val):
+    """Update channel ch_idx (0, 1, or 2) in the widget's active RGB/HLS/HSV mode and return (r, g, b)."""
+    mode = color_mode(key_prefix)
+    vals, _lbls, ranges = rgb_to_model(rgb, mode, cache_key=key_prefix)
+    cur = list(vals)
+    lo, hi = ranges[ch_idx]
+    cur[ch_idx] = max(lo, min(hi, float(new_val))) if mode != 'RGB' else float(new_val)
+    return model_to_rgb(cur, mode, cache_key=key_prefix)
+
+
+def gradient_color(vals, mode, ch_idx, frac):
+    """Sample RGBA color along channel ch_idx gradient at normalized frac (0..1)."""
+    f = max(0.0, min(1.0, float(frac)))
+    if mode == 'HLS':
+        h_norm = (vals[0] % 360.0) / 360.0
+        l_val = max(0.0, min(1.0, vals[1]))
+        s_val = max(0.0, min(1.0, vals[2]))
+        if ch_idx == 0:
+            r, g, b = colorsys.hls_to_rgb(f, 0.5, 1.0)
+        elif ch_idx == 1:
+            r, g, b = colorsys.hls_to_rgb(h_norm, f, s_val)
+        else:
+            r, g, b = colorsys.hls_to_rgb(h_norm, max(0.08, min(0.92, l_val)), f)
+        return (r, g, b, 1.0)
+    if mode == 'HSV':
+        h_norm = (vals[0] % 360.0) / 360.0
+        s_val = max(0.0, min(1.0, vals[1]))
+        v_val = max(0.0, min(1.0, vals[2]))
+        if ch_idx == 0:
+            r, g, b = colorsys.hsv_to_rgb(f, 1.0, 1.0)
+        elif ch_idx == 1:
+            r, g, b = colorsys.hsv_to_rgb(h_norm, f, max(0.15, v_val))
+        else:
+            r, g, b = colorsys.hsv_to_rgb(h_norm, s_val, f)
+        return (r, g, b, 1.0)
+    c = [max(0.0, min(1.0, float(vals[0]))), max(0.0, min(1.0, float(vals[1]))), max(0.0, min(1.0, float(vals[2])))]
+    c[ch_idx] = f
+    return (c[0], c[1], c[2], 1.0)
 
 
 def update_pointer_state(win_ptr, area, painter, event, same_window=True):
@@ -73,6 +180,11 @@ def update_pointer_state(win_ptr, area, painter, event, same_window=True):
                 __import__('openxsi_docs').open_help(hit[1] or '', context=bpy.context)
             except Exception:
                 pass
+            return
+        if hit and hit[0] == 'COLOR_MODE':
+            cycle_color_mode(hit[1])
+            if area:
+                area.tag_redraw()
             return
         new_p = hit[1] if (hit and hit[0] == 'BTN') else None
         if new_p is not None and _BTN_PRESSED.get(win_ptr) != new_p:
@@ -670,7 +782,9 @@ class Painter:
             self.hits.append(('SLIDER', key, track_x, y, right, y + 17, (vmin, vmax)))
 
     def rgb_color(self, x, y, w, label, rgb, key_prefix='FOG', enabled=True):
-        """Softimage 2015 inline swatch + RGB badge + 3 component gradient sliders."""
+        """Softimage 2015 inline swatch + 3-way RGB/HLS/HSV toggle + 3 component gradient sliders."""
+        mode = color_mode(key_prefix)
+        vals, ch_labels, ranges = rgb_to_model(rgb, mode, cache_key=key_prefix)
         self.box(x, y + 4, 7, 7, COLORS['line'])
         self.box(x + 1, y + 5, 5, 5, COLORS['anim_dot'])
         self.text(x + 12, y + 2, label, size=10.5, color=COLORS['ink'] if enabled else COLORS['disabled'])
@@ -678,36 +792,37 @@ class Painter:
         lx_end = x + 12 + self._text_w(label, size=10.5) + 4
         if lx_end < sw_x - 4:
             self.dots(lx_end, sw_x - 3, y + 9)
-        self.border_round(sw_x, y, 22, 22, (rgb[0], rgb[1], rgb[2], 1.0), radius=2, border=COLORS['border_dark'])
+        sr, sg, sb = max(0.0, min(1.0, float(rgb[0]))), max(0.0, min(1.0, float(rgb[1]))), max(0.0, min(1.0, float(rgb[2])))
+        self.border_round(sw_x, y, 22, 22, (sr, sg, sb, 1.0), radius=2, border=COLORS['border_dark'])
         self.border_round(sw_x, y + 25, 22, 13, COLORS['btn'], radius=2, border=COLORS['line'])
-        self.text(sw_x + 2, y + 26, 'RGB', size=8.5, color=COLORS['ink'])
+        self.text(sw_x + 2, y + 26, mode, size=8.5, color=COLORS['ink'])
+        self.hits.append(('COLOR_MODE', key_prefix, sw_x, y + 25, sw_x + 22, y + 38, None))
         bx = sw_x + 28
         bw = max(90, (x + w) - bx)
-        grad_colors = (
-            ((0.0, rgb[1], rgb[2], 1.0), (1.0, rgb[1], rgb[2], 1.0)),
-            ((rgb[0], 0.0, rgb[2], 1.0), (rgb[0], 1.0, rgb[2], 1.0)),
-            ((rgb[0], rgb[1], 0.0, 1.0), (rgb[0], rgb[1], 1.0, 1.0)),
-        )
-        for i, ch in enumerate(('R', 'G', 'B')):
+        slot_codes = ('R', 'G', 'B')
+        for i in range(3):
+            ch = ch_labels[i]
+            vmin, vmax = ranges[i]
             ry = y + i * 13
             self.text(bx, ry + 1, ch, size=9.5, bold=True, color=COLORS['ink'] if enabled else COLORS['disabled'])
             vx = bx + 11
             self.box(vx, ry, bw - 11, 12, COLORS['border_dark'])
             self.box(vx + 1, ry + 1, 36, 10, COLORS['entry'])
-            self.text(vx + 3, ry + 1, f'{rgb[i]:.3f}', size=8.8, color=COLORS['ink'])
+            fmt_v = f'{vals[i]:.1f}' if (vmax > 1.5) else f'{vals[i]:.3f}'
+            self.text(vx + 3, ry + 1, fmt_v, size=8.8, color=COLORS['ink'])
             gx = vx + 38
             gw = max(30, (bx + bw) - gx - 1)
-            c0, c1 = grad_colors[i]
-            steps = 12
+            steps = 16
             sw_step = gw / steps
             for s_i in range(steps):
                 f = s_i / max(1, steps - 1)
-                col = tuple(c0[k] * (1 - f) + c1[k] * f for k in range(4))
+                col = gradient_color(vals, mode, i, f)
                 self.box(gx + s_i * sw_step, ry + 1, sw_step + 0.5, 10, col)
-            mx = gx + max(0.0, min(1.0, rgb[i])) * gw
+            span = max(1e-6, vmax - vmin)
+            mx = gx + max(0.0, min(1.0, (vals[i] - vmin) / span)) * gw
             self.poly([(mx - 2.5, ry + 11), (mx + 2.5, ry + 11), (mx, ry + 7)], COLORS['ink'])
             if enabled:
-                self.hits.append(('SLIDER', f'{key_prefix}_{ch}', gx, ry, gx + gw, ry + 12, (0.0, 1.0)))
+                self.hits.append(('SLIDER', f'{key_prefix}_{slot_codes[i]}', gx, ry, gx + gw, ry + 12, (vmin, vmax)))
 
     def image_preview(self, x, y, w, h, image):
         """Draw live aspect-fit rotoscope preview thumbnail matching Softimage Camera Rotoscopy."""
