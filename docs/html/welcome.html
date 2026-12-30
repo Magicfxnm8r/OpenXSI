@@ -11,25 +11,46 @@
     <a href="../index.html#welcome" target="_top">Open with Navigation</a>
   </div>
   <h1>Welcome to OpenXSI</h1>
-  <p><strong>OpenXSI 0.647</strong> is a complete Autodesk Softimage 2015 SP2 user interface, workflow, and pipeline environment running natively on top of <strong>Blender 5.3</strong> and <strong>Cycles GPU</strong>.</p>
-<!-- DOC_ILLUSTRATION_START -->
-<figure class="doc-figure">
+  <p><strong>OpenXSI</strong> is a complete Autodesk Softimage 2015 SP2 user interface, workflow, and pipeline environment running natively on top of <strong>Blender 5.3</strong> and <strong>Cycles GPU</strong>—and you can switch seamlessly between Blender and OpenXSI at any time while keeping the exact same live scene.</p>
+
+  <h2>Switching Between Blender and OpenXSI</h2>
+  <p>When you start OpenXSI via <code>Launch-OpenXSI.cmd</code>, Blender opens first with an <strong><code>OpenXSI</code></strong> toggle button in the upper-right corner of the top menu bar:</p>
+
+  <figure class="doc-figure">
+    <img src="../assets/images/blender-openxsi-switch.png" alt="Native Blender 5.3 top menu bar highlighting the OpenXSI button at the upper right">
+    <figcaption><strong>Step 1 — Entering OpenXSI from Blender:</strong> Click the <strong><code>OpenXSI</code></strong> button in the upper-right corner of Blender's top bar to switch into the 4-view Softimage 2015 SP2 workspace, theme, and Softimage keymap.</figcaption>
+  </figure>
+
+  <figure class="doc-figure">
+    <img src="../assets/images/openxsi-blender-switch.png" alt="OpenXSI top menu bar highlighting the Blender button at the upper right">
+    <figcaption><strong>Step 2 — Switching Back to Native Blender:</strong> Inside OpenXSI, the same upper-right button changes to <strong><code>Blender</code></strong>. Click it at any time to return to the native Blender workspace, theme, and Blender shortcuts.</figcaption>
+  </figure>
+
+  <ul>
+    <li><strong>Non-Destructive Live Switching:</strong> Both modes share the exact same open scene—all meshes, materials, lights, animations, and render passes stay intact as you toggle back and forth.</li>
+    <li><strong>Automatic Theme &amp; Keymap Sync:</strong> Switching to <code>OpenXSI</code> activates Softimage's 2015 SP2 palette and shortcuts (<code>O</code> orbit, <code>Z</code> pan/zoom, <code>V</code>/<code>C</code>/<code>X</code> transforms, <code>+</code>/<code>-</code> subdivision); switching back to <code>Blender</code> restores Blender's native theme and keymap automatically.</li>
+    <li><strong>Auxiliary Windows:</strong> Close any open floating windows (such as Material Manager or floating PPGs) before clicking <code>Blender</code> / <code>OpenXSI</code> to switch workspaces. When entering OpenXSI for the first time in a session, click <code>OpenXSI</code> from a standard single-3D-View workspace (such as Blender's <code>Layout</code> tab).</li>
+  </ul>
+
+  <h2>The OpenXSI Workspace</h2>
+  <figure class="doc-figure">
     <img src="../assets/images/main-interface-annotated.png" alt="OpenXSI 4-View Softimage 2015 SP2 Workspace">
     <figcaption><strong>OpenXSI Workspace:</strong> Softimage 2015 SP2 4-viewport layout, 13 root menus, Left Workflow Toolbar, Right MCP/KP/L/PPG Panel, Hover ViewCube, and Timeline running natively on Blender 5.3. See <a href="interface-overview.html">Interface Overview</a> for the numbered region guide.</figcaption>
   </figure>
-<!-- DOC_ILLUSTRATION_END -->
-<div class="callout tip">
-  <div class="callout-title">Built for Both Standalone &amp; Legacy Softimage Users</div>
-  OpenXSI runs completely standalone with <strong>no Softimage or Redshift 3D license required</strong>. If you <em>do</em> have Softimage 2015 SP2 installed locally, OpenXSI also bridges directly into your legacy <code>.scn</code> scenes and translates Redshift shaders, lights, passes, rotoscopes, and rigs into editable Cycles &amp; Blender data.
-</div>
-<div class="grid-cards">
-  <div class="card"><h3><a href="installation.html">Installation &amp; Licensing</a></h3><p>How to run OpenXSI standalone (free, Blender 5.3 only) or with the optional Softimage <code>.scn</code> bridge.</p></div>
-  <div class="card"><h3><a href="interface-overview.html">Interface Overview</a></h3><p>4-view layout, 13-root menu bar, left workflow toolbar, right MCP/KP/L/PPG panel, and bottom timeline strip.</p></div>
-  <div class="card"><h3><a href="material-manager.html">Material Manager &amp; Shaders</a></h3><p>Softimage apple shader balls, library tabs, Render Tree, Image Clips, and Redshift 3.0.67 shader PPGs.</p></div>
-  <div class="card"><h3><a href="render-region.html">Render Region (Q) &amp; Passes</a></h3><p>Live Cycles GPU Render Region inside any 3D viewport, plus full Softimage Render Passes &amp; Matte Shadow Catcher.</p></div>
-  <div class="card"><h3><a href="animation-editor.html">Animation &amp; Rigging</a></h3><p>Timeline subrange drag, Key Marked Parameters, 2D/3D IK chains, Constraints, Animation Mixer, and Shape Manager.</p></div>
-  <div class="card"><h3><a href="redshift-deprecated.html">Redshift 3.0.67 Migration</a></h3><p>Deprecated shader notices (<code>Architectural</code>, <code>Matte Shadow Catcher</code>, <code>Normal Map</code>) and recommended replacements.</p></div>
-</div>
+
+  <div class="callout tip">
+    <div class="callout-title">Built for Both Standalone &amp; Legacy Softimage Users</div>
+    OpenXSI runs completely standalone with <strong>no Softimage or Redshift 3D license required</strong>. If you <em>do</em> have Softimage 2015 SP2 installed locally, OpenXSI also bridges directly into your legacy <code>.scn</code> scenes and translates Redshift shaders, lights, passes, rotoscopes, and rigs into editable Cycles &amp; Blender data.
+  </div>
+
+  <div class="grid-cards">
+    <div class="card"><h3><a href="installation.html">Installation &amp; Licensing</a></h3><p>How to run OpenXSI standalone (free, Blender 5.3 only) or with the optional Softimage <code>.scn</code> bridge.</p></div>
+    <div class="card"><h3><a href="interface-overview.html">Interface Overview</a></h3><p>4-view layout, 13-root menu bar, left workflow toolbar, right MCP/KP/L/PPG panel, and bottom timeline strip.</p></div>
+    <div class="card"><h3><a href="material-manager.html">Material Manager &amp; Shaders</a></h3><p>Softimage apple shader balls, library tabs, Render Tree, Image Clips, and Redshift 3.0.67 shader PPGs.</p></div>
+    <div class="card"><h3><a href="render-region.html">Render Region (Q) &amp; Passes</a></h3><p>Live Cycles GPU Render Region inside any 3D viewport, plus full Softimage Render Passes &amp; Matte Shadow Catcher.</p></div>
+    <div class="card"><h3><a href="animation-editor.html">Animation &amp; Rigging</a></h3><p>Timeline subrange drag, Key Marked Parameters, 2D/3D IK chains, Constraints, Animation Mixer, and Shape Manager.</p></div>
+    <div class="card"><h3><a href="redshift-deprecated.html">Redshift 3.0.67 Migration</a></h3><p>Deprecated shader notices (<code>Architectural</code>, <code>Matte Shadow Catcher</code>, <code>Normal Map</code>) and recommended replacements.</p></div>
+  </div>
   <div class="pager"><span></span><a href="installation.html">Installation, Distribution &amp; Licensing &rarr;</a></div>
 </body>
 </html>
