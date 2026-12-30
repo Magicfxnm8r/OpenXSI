@@ -292,7 +292,7 @@ def _summary_rows(context, sess, folder_key):
 
 def _tree_items(expanded):
     """Flatten visible left-pane tree rows as (key, label, depth, is_folder)."""
-    rows = [('ROOT', 'Preferences', 0, True)]
+    rows = [('ROOT', 'Preferences (Application)', 0, True)]
     if 'ROOT' in expanded:
         for fk, fl, children in TREE_FOLDERS:
             rows.append((fk, fl, 1, True))
@@ -340,14 +340,16 @@ def _draw_all():
     p = ppg.Painter(ctx.region, scale)
     cat = sess.get('category', 'GENERAL')
     cat_label = ALL_CAT_LABELS.get(cat, 'Preferences')
-    lw, lh = p.background(f'Preferences : {cat_label}' if cat != 'ROOT' else 'Preferences', help_topic='interface-overview')
+    lw = p.w / p.s
+    lh = p.h / p.s
+    p.box(0, 0, lw, lh, ppg.COLORS['bg'])
 
-    tree_w = 186.0
-    body_top = 45.0
-    body_bot = lh - 32.0
+    tree_w = 196.0
+    body_top = 0.0
+    body_bot = lh
     body_h = max(120.0, body_bot - body_top)
 
-    # Left Softimage Preferences Explorer Tree (scrollable)
+    # Left Softimage Preferences Explorer Tree (full height, no top toolbar or bottom footer)
     p.box(0, body_top, tree_w, body_h, (0.69, 0.68, 0.66, 1.0))
     p.box(tree_w, body_top, 1, body_h, ppg.COLORS['line'])
     p.box(tree_w + 1, body_top, 1, body_h, ppg.COLORS['bevel_hi'])
@@ -361,7 +363,7 @@ def _draw_all():
     sess['tree_scroll'] = t_scr
 
     for idx, (rk, rlbl, depth, is_folder) in enumerate(t_rows):
-        ry = body_top + 4.0 + idx * row_h - t_scr
+        ry = body_top + 6.0 + idx * row_h - t_scr
         if ry + row_h < body_top or ry > body_bot - 2:
             continue
         ix_row = 6.0 + depth * 14.0
@@ -388,7 +390,7 @@ def _draw_all():
         p.text(lbl_x, ry + 3, rlbl, size=10.0, bold=is_sel, color=(1.0, 1.0, 1.0, 1.0) if is_sel else ppg.COLORS['ink'])
         p.hits.append(('CAT', rk, lbl_x - 14, ry, tree_w - 3, ry + row_h, None))
 
-    # Right Pane
+    # Right Pane (starts directly at top with Softimage "▼ Preferences   [?]" header)
     gx = tree_w + 10.0
     gw = max(260.0, lw - gx - 10.0)
     ix = gx + 8.0
@@ -398,7 +400,14 @@ def _draw_all():
     eb = sess.get('edit_buf', '')
     ds = sess.setdefault('data_state', _load_data_state())
     xp = sess.setdefault('xsi_prefs', load_xsi_prefs())
-    y = body_top + 6.0
+
+    # Right-pane collapsible section header + [?] help icon (matching Softimage Preferences)
+    p.poly([(gx, 10.0), (gx + 6.0, 10.0), (gx + 3.0, 15.0)], ppg.COLORS['ink'])
+    p.text(gx + 10.0, 6.0, cat_label if cat != 'ROOT' else 'Preferences', size=11.0, bold=True)
+    p.border_round(lw - 22.0, 5.0, 14.0, 14.0, ppg.COLORS['btn'], radius=2, border=ppg.COLORS['line'])
+    p.text(lw - 18.0, 6.0, '?', size=10.0, color=ppg.COLORS['muted'], bold=True)
+    p.hits.append(('HELP', 'interface-overview', lw - 22.0, 5.0, lw - 8.0, 19.0, None))
+    y = 26.0
 
     # Folder summary grid (exact Softimage Category | Name | Value table!)
     if cat in {'ROOT', 'EDITORS', 'COMMANDS', 'TOOLS'}:
@@ -642,19 +651,12 @@ def _draw_all():
         ry += 24.0
         p.checkbox_right(ix, ry, iw, 'CHK:exp_auto', 'XSI Explorer Auto-Expand Active Object', bool(xp.get('explorer_auto_expand', True)))
 
-    # Footer Bar
-    p.box(0, body_bot, lw, lh - body_bot, ppg.COLORS['toolbar'])
-    p.box(0, body_bot, lw, 1, ppg.COLORS['rule'])
-    p.button(8, body_bot + 5, 138, 22, 'NATIVE_PREFS', 'Blender Preferences...')
-    p.button(lw - 196, body_bot + 5, 118, 22, 'SAVE_PREFS', 'Save Preferences')
-    p.button(lw - 70, body_bot + 5, 62, 22, 'CLOSE', 'Close')
-
     # Dropdown popup
     pop = sess.get('popup')
     if pop:
         pk, px, py, pw, opts = pop
         ph = len(opts) * 19 + 4
-        py_c = min(py, body_bot - ph - 2)
+        py_c = min(py, body_bot - ph - 4)
         p.border_round(px, py_c, pw, ph, ppg.COLORS['entry_dark'], radius=2, border=ppg.COLORS['line'])
         for idx, opt in enumerate(opts):
             oy = py_c + 2 + idx * 19
@@ -741,9 +743,11 @@ class OPENXSI_OT_preferences_modal(bpy.types.Operator):
                 return
             if ek.startswith('TXT:'):
                 sess.setdefault('data_state', _load_data_state())[ek[4:]] = eb.strip()
+                _save_all(sess, context)
             elif ek.startswith('PREF:') and eb.strip():
                 try:
                     self._apply_slider(context, sess, ek[5:], float(eb.strip()))
+                    _save_all(sess, context)
                 except ValueError:
                     pass
 
@@ -751,7 +755,7 @@ class OPENXSI_OT_preferences_modal(bpy.types.Operator):
             p = HITS.get(self.win_ptr)
             lx = (event.mouse_region_x / p.s) if p else 0
             step = -1 if event.type == 'WHEELUPMOUSE' else 1
-            if lx <= 188:
+            if lx <= 198:
                 sess['tree_scroll'] = max(0.0, min(float(sess.get('tree_max_scroll', 0.0)), float(sess.get('tree_scroll', 0.0)) + step * 28.0))
             elif sess.get('category') in {'ROOT', 'EDITORS', 'COMMANDS', 'TOOLS'}:
                 sess['grid_scroll'] = max(0, min(int(sess.get('grid_max_scroll', 0)), int(sess.get('grid_scroll', 0)) + step * 2))
@@ -769,6 +773,7 @@ class OPENXSI_OT_preferences_modal(bpy.types.Operator):
                 return {'RUNNING_MODAL'}
             if event.type == 'LEFTMOUSE' and event.value == 'RELEASE':
                 self.drag = None
+                _save_all(sess, context)
                 return {'RUNNING_MODAL'}
             return {'RUNNING_MODAL'}
 
@@ -849,12 +854,19 @@ class OPENXSI_OT_preferences_modal(bpy.types.Operator):
                     xp['shaderball_shape'] = val
                 elif pk == 'sb_bg':
                     xp['shaderball_bg'] = val
+                _save_all(sess, context)
                 sess['popup'] = None
                 area.tag_redraw()
                 return {'RUNNING_MODAL'}
 
             sess['popup'] = None
-            if kind == 'TREE_EXP':
+            if kind == 'HELP':
+                try:
+                    __import__('openxsi_docs').open_topic(key or 'interface-overview')
+                except Exception:
+                    pass
+                return {'RUNNING_MODAL'}
+            elif kind == 'TREE_EXP':
                 exp = sess.setdefault('expanded', {'ROOT'})
                 if key in exp:
                     exp.remove(key)
@@ -956,6 +968,7 @@ class OPENXSI_OT_preferences_modal(bpy.types.Operator):
                                 devs[di].use = not devs[di].use
                         except Exception:
                             pass
+                _save_all(sess, context)
             elif kind == 'CHOICE' and key.startswith('DD:'):
                 pk = key[3:]
                 opts_map = {
