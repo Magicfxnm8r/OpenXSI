@@ -237,6 +237,26 @@ def _preview_shader():
     return _PREVIEW_SHADER
 
 
+def _nudge_window_size(hwnd):
+    """Jiggle current HWND size by +1/-1 px to force Blender area layout refresh without clobbering user size."""
+    import window_chrome
+    api, types, user, _, _ = window_chrome._api()
+    user.SetWindowPos.argtypes = [
+        types.HWND, types.HWND, api.c_int, api.c_int, api.c_int, api.c_int, types.UINT
+    ]
+    user.GetWindowRect.argtypes = [types.HWND, api.POINTER(types.RECT)]
+    rc = types.RECT()
+    if not user.GetWindowRect(hwnd, api.byref(rc)):
+        return
+    cw = rc.right - rc.left
+    ch = rc.bottom - rc.top
+    if cw < 120 or ch < 80:
+        return
+    user.SetWindowPos(hwnd, None, rc.left, rc.top, cw + 1, ch + 1, 0x0004 | 0x0010 | 0x0020)
+    user.SetWindowPos(hwnd, None, rc.left, rc.top, cw, ch, 0x0004 | 0x0010 | 0x0020)
+    window_chrome.invalidate()
+
+
 def _apply_window_size(hwnd, width, height, scale):
     import window_chrome
     api, types, user, _, _ = window_chrome._api()
@@ -303,6 +323,9 @@ def open_ppg_window(context, flag, title, width, height):
 
     title_key = 'openxsi_display_title' if flag == 'openxsi_camera_display_window' else ('openxsi_roto_title' if flag == 'openxsi_camera_roto_window' else 'openxsi_ppg_title')
     scale = float(context.preferences.system.ui_scale or 1.0)
+    geo_key = f'PPG:{flag}'
+    default_outer_w = round((width + 16) * scale)
+    default_outer_h = round((height + 39) * scale)
     for win in context.window_manager.windows:
         if win.screen and win.screen.get(flag):
             win.screen[title_key] = title
@@ -319,7 +342,10 @@ def open_ppg_window(context, flag, title, width, height):
                         user.SetWindowLongPtrW.argtypes = [types.HWND, api.c_int, api.c_ssize_t]
                         user.SetWindowLongPtrW.restype = api.c_ssize_t
                         user.SetWindowLongPtrW(hwnd, -8, int(owner_hwnd))
-                    _apply_window_size(hwnd, width, height, scale)
+                    import window_geometry as wg
+                    if wg.get_saved(geo_key) is None:
+                        _apply_window_size(hwnd, width, height, scale)
+                    wg.track(geo_key, hwnd)
                     _raise_window(hwnd)
                 except Exception:
                     pass
@@ -400,8 +426,7 @@ def open_ppg_window(context, flag, title, width, height):
                 sp_live.show_region_tool_header = True
                 sp_live.show_region_tool_header = False
                 if hwnd is not None and (a_live.width != w_live.width or a_live.height != w_live.height):
-                    _apply_window_size(hwnd, width + 1, height + 1, scale)
-                    _apply_window_size(hwnd, width, height, scale)
+                    _nudge_window_size(hwnd)
                 a_live.tag_redraw()
         except ReferenceError:
             pass
@@ -423,7 +448,12 @@ def open_ppg_window(context, flag, title, width, height):
                 user.SetWindowLongPtrW(hwnd, -8, int(owner_hwnd))
             except Exception:
                 pass
-        _apply_window_size(hwnd, width, height, scale)
+        try:
+            import window_geometry as wg
+            wg.apply_and_track(geo_key, hwnd, default_w=default_outer_w, default_h=default_outer_h)
+            window_chrome.invalidate()
+        except Exception:
+            _apply_window_size(hwnd, width, height, scale)
         _raise_window(hwnd)
         quit_guard.watch_editor(hwnd)
         screen['openxsi_settings_hwnd'] = hwnd
@@ -436,8 +466,7 @@ def open_ppg_window(context, flag, title, width, height):
                 a_live = w_live.screen.areas[0]
                 user.SetWindowTextW(hwnd, title)
                 if a_live.width != w_live.width or a_live.height != w_live.height:
-                    _apply_window_size(hwnd, width + 1, height + 1, scale)
-                    _apply_window_size(hwnd, width, height, scale)
+                    _nudge_window_size(hwnd)
                 _raise_window(hwnd)
                 window_chrome.invalidate()
                 a_live.tag_redraw()

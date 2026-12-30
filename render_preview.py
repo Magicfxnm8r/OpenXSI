@@ -443,8 +443,17 @@ def fit_preview_window(before, native_before, image_size, owner=None):
             height = min(work.bottom-work.top, round(image_h*ratio) + extra_h)
             x = max(work.left, min(rect.left, work.right-width))
             y = max(work.top, min(rect.top, work.bottom-height))
-            if not user.SetWindowPos(handle, None, x, y, width, height, 0x0004 | 0x0010):
-                return None
+            try:
+                import window_geometry as wg
+                if wg.get_saved('RenderPreview') is not None:
+                    wg.apply_and_track('RenderPreview', handle, default_w=width, default_h=height)
+                else:
+                    if not user.SetWindowPos(handle, None, x, y, width, height, 0x0004 | 0x0010):
+                        return None
+                    wg.track('RenderPreview', handle)
+            except Exception:
+                if not user.SetWindowPos(handle, None, x, y, width, height, 0x0004 | 0x0010):
+                    return None
             __import__('render_preview_ui').set_hwnd(window, handle)
             try:
                 __import__('quit_guard').watch_editor(handle)

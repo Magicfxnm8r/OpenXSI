@@ -664,7 +664,8 @@ def open_editor(c, obj, mat, node):
         rc = wt.RECT()
         user.GetWindowRect(hwnd, ct.byref(rc))
         user.SetWindowTextW(hwnd, (obj.name if obj else 'Material') + ' : ' + mat.name + ' : ' + node.name)
-        user.SetWindowPos(hwnd, None, rc.left, rc.top, 334, dimensions(op)[1] + 40, 0x0004 | 0x0010)
+        import window_geometry as wg
+        wg.apply_and_track('MaterialCanvas', hwnd, default_w=334, default_h=dimensions(op)[1] + 40)
         quit_guard.watch_editor(hwnd)
         op.native_handle = hwnd
     __import__('inspector_windows').opened(c, w, 'openxsi_material_window')

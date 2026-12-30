@@ -129,7 +129,11 @@ def open_properties(context, flag, title, width, height, *, remember_handle=Fals
         screen['openxsi_settings_hwnd'] = handle
         window_chrome.invalidate()
         scale = context.preferences.system.ui_scale
-        user.SetWindowPos(handle, None, 0, 0, round(width*scale), round(height*scale), 0x16)
+        try:
+            import window_geometry as wg
+            wg.apply_and_track(f'CreationProps:{flag}', handle, default_w=round(width*scale), default_h=round(height*scale))
+        except Exception:
+            user.SetWindowPos(handle, None, 0, 0, round(width*scale), round(height*scale), 0x16)
     if managed:
         set_settings_window(screen, handle, None)
         remember_selection(context, screen)

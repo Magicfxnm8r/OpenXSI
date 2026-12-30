@@ -541,6 +541,16 @@ def open_geom_approx_ppg(context, obj=None):
         if w.screen and w.screen.get(PPG_FLAG):
             SESSIONS[w.as_pointer()] = {'obj_name': obj.name, 'tab': 'POLY', 'popup': None, 'edit_key': None, 'edit_buf': ''}
             w.screen['openxsi_ppg_title'] = f'{obj.name} : Geometry Approximation'
+            hwnd_ex = w.screen.get('openxsi_settings_hwnd', 0)
+            if hwnd_ex:
+                try:
+                    import window_chrome
+                    _, wt, user, _, _ = window_chrome._api()
+                    user.SetWindowTextW(hwnd_ex, f'{obj.name} : Geometry Approximation')
+                    user.ShowWindow(hwnd_ex, 9)
+                    user.SetForegroundWindow(hwnd_ex)
+                except Exception:
+                    pass
             w.screen.areas[0].tag_redraw()
             return {'FINISHED'}
     import sys
@@ -582,7 +592,9 @@ def open_geom_approx_ppg(context, obj=None):
                 rc = wt.RECT()
                 user.GetWindowRect(hwnd, ct.byref(rc))
                 user.SetWindowTextW(hwnd, f'{obj.name} : Geometry Approximation')
-                user.SetWindowPos(hwnd, None, rc.left, rc.top, 376, 408, 0x0004 | 0x0010)
+                import window_geometry as wg
+                wg.apply_and_track('GeometryApproximation', hwnd, default_w=376, default_h=408)
+                screen['openxsi_settings_hwnd'] = hwnd
                 quit_guard.watch_editor(hwnd)
             except Exception:
                 pass

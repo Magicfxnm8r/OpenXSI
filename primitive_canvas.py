@@ -93,6 +93,9 @@ def restore(op,snap):
 
 def resize(op):
  if getattr(op,'keep_window_size',False):return
+ try:
+  if __import__('window_geometry').get_saved('PrimitiveCanvas') is not None:return
+ except Exception:pass
  if getattr(op,'kind','') not in ({'Null','Camera','Light'}|__import__('axis_generators').KINDS) or not getattr(op,'native_handle',None):return
  import window_chrome
  ct,wt,user,dwm,callback=window_chrome._api();rc=wt.RECT();user.GetWindowRect(op.native_handle,ct.byref(rc));height=dimensions(op)[1]+40
@@ -481,7 +484,12 @@ def open_editor(c,obj,operation_id=""):
   if review.enabled(op):
    user.GetClientRect.argtypes=[wt.HWND,ct.POINTER(wt.RECT)];client=wt.RECT();user.GetClientRect(hwnd,ct.byref(client));outer_width=WIDTH+(rc.right-rc.left)-(client.right-client.left);outer_height=dimensions(op)[1]+(rc.bottom-rc.top)-(client.bottom-client.top)
   else:outer_width=334;outer_height=dimensions(op)[1]+40
-  user.SetWindowPos(hwnd,None,rc.left,rc.top,outer_width,outer_height,0x0004|0x0010);quit_guard.watch_editor(hwnd);op.native_handle=hwnd
+  try:
+   import window_geometry as wg
+   wg.apply_and_track('PrimitiveCanvas',hwnd,default_w=outer_width,default_h=outer_height)
+  except Exception:
+   user.SetWindowPos(hwnd,None,rc.left,rc.top,outer_width,outer_height,0x0004|0x0010)
+  quit_guard.watch_editor(hwnd);op.native_handle=hwnd
  area.tag_redraw();__import__('inspector_windows').opened(c,window,'openxsi_primitive_window');return window
 
 def cleanup():

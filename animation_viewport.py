@@ -1921,6 +1921,11 @@ class OPENXSI_OT_open_animation_editor(bpy.types.Operator):
         def _set_title():
             for h in (native_windows() - handles):
                 set_caption(h, 'Animation Editor - FCurve Editor')
+                try:
+                    import window_geometry as wg
+                    wg.apply_and_track('AnimationEditor', h)
+                except Exception:
+                    pass
                 __import__('quit_guard').watch_editor(h)
             r2 = next((r for r in area.regions if r.type == 'WINDOW'), None)
             if r2:

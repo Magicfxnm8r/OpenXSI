@@ -112,7 +112,12 @@ def size_window(before,title,width,height):
  handles=__import__('sphere_window').native_windows()-before
  if sys.platform=='win32' and len(handles)==1:
   import window_chrome
-  ct,wt,user,dwm,callback=window_chrome._api();handle=next(iter(handles));user.SetWindowPos.argtypes=[wt.HWND,wt.HWND,ct.c_int,ct.c_int,ct.c_int,ct.c_int,wt.UINT];user.SetWindowTextW.argtypes=[wt.HWND,wt.LPCWSTR];rc=wt.RECT();user.GetWindowRect(handle,ct.byref(rc));user.SetWindowTextW(handle,title);user.SetWindowPos(handle,None,rc.left,rc.top,width,height,0x0004|0x0010)
+  ct,wt,user,dwm,callback=window_chrome._api();handle=next(iter(handles));user.SetWindowPos.argtypes=[wt.HWND,wt.HWND,ct.c_int,ct.c_int,ct.c_int,ct.c_int,wt.UINT];user.SetWindowTextW.argtypes=[wt.HWND,wt.LPCWSTR];rc=wt.RECT();user.GetWindowRect(handle,ct.byref(rc));user.SetWindowTextW(handle,title)
+  try:
+   import window_geometry as wg
+   wg.apply_and_track(f'ToolWindow:{title}',handle,default_w=width,default_h=height)
+  except Exception:
+   user.SetWindowPos(handle,None,rc.left,rc.top,width,height,0x0004|0x0010)
 
 @persistent
 def baseline(*_):

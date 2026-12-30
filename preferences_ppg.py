@@ -1010,6 +1010,15 @@ def open_preferences_ppg(context, category='ROOT'):
     for w in wm.windows:
         if w.screen and w.screen.get(PPG_FLAG):
             SESSIONS[w.as_pointer()] = base_sess
+            hwnd_ex = w.screen.get('openxsi_settings_hwnd', 0)
+            if hwnd_ex:
+                try:
+                    import window_chrome
+                    _, _, user, _, _ = window_chrome._api()
+                    user.ShowWindow(hwnd_ex, 9)
+                    user.SetForegroundWindow(hwnd_ex)
+                except Exception:
+                    pass
             w.screen.areas[0].tag_redraw()
             return {'FINISHED'}
     if bpy.app.background:
@@ -1053,7 +1062,9 @@ def open_preferences_ppg(context, category='ROOT'):
                 rc = wt.RECT()
                 user.GetWindowRect(hwnd, ct.byref(rc))
                 user.SetWindowTextW(hwnd, 'Preferences')
-                user.SetWindowPos(hwnd, None, rc.left, rc.top, 640, 440, 0x0004 | 0x0010)
+                import window_geometry as wg
+                wg.apply_and_track('Preferences', hwnd, default_w=640, default_h=440)
+                screen['openxsi_settings_hwnd'] = hwnd
                 quit_guard.watch_editor(hwnd)
             except Exception:
                 pass

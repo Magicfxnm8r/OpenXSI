@@ -259,7 +259,14 @@ def open_window(c):
  op=ACTIVE[w.as_pointer()];handles=native_windows()-native_before
  if sys.platform=='win32' and len(handles)==1:
   import window_chrome
-  ct,wt,user,dwm,callback=window_chrome._api();op.hwnd=next(iter(handles));user.SetWindowTextW.argtypes=[wt.HWND,wt.LPCWSTR];user.SetWindowTextW(op.hwnd,'Project Manager - OpenXSI');native_size(op,*preferences());__import__('quit_guard').watch_editor(op.hwnd)
+  ct,wt,user,dwm,callback=window_chrome._api();op.hwnd=next(iter(handles));user.SetWindowTextW.argtypes=[wt.HWND,wt.LPCWSTR];user.SetWindowTextW(op.hwnd,'Project Manager - OpenXSI')
+  try:
+   import window_geometry as wg
+   pw,ph=preferences()
+   wg.apply_and_track('ProjectManager',op.hwnd,default_w=pw,default_h=ph)
+  except Exception:
+   native_size(op,*preferences())
+  __import__('quit_guard').watch_editor(op.hwnd)
  __import__('project_manager_gate').install(c)
  return w
 
