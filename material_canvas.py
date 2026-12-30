@@ -15,8 +15,15 @@ def target(op):
     return mat, node
 
 
+def _default_color_model():
+    try:
+        return __import__('softimage_ppg').DEFAULT_COLOR_MODEL
+    except Exception:
+        return 'RGB'
+
+
 def color_mode(op, key):
-    return getattr(op, 'color_modes', {}).get(key, 'RGB')
+    return getattr(op, 'color_modes', {}).get(key, _default_color_model())
 
 
 def cycle_color_mode(op, key):
@@ -24,7 +31,7 @@ def cycle_color_mode(op, key):
     if modes is None:
         op.color_modes = {}
         modes = op.color_modes
-    cur = modes.get(key, 'RGB')
+    cur = modes.get(key, _default_color_model())
     nxt = COLOR_MODELS[(COLOR_MODELS.index(cur) + 1) % len(COLOR_MODELS)]
     modes[key] = nxt
     return nxt

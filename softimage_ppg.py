@@ -45,14 +45,21 @@ _BTN_PRESSED = {}  # win_ptr -> key
 _COLOR_MODES = {}
 _COLOR_HUE_CACHE = {}
 COLOR_MODELS = ('RGB', 'HLS', 'HSV')
+DEFAULT_COLOR_MODEL = 'RGB'
+
+
+def set_default_color_mode(mode):
+    global DEFAULT_COLOR_MODEL
+    if mode in COLOR_MODELS:
+        DEFAULT_COLOR_MODEL = mode
 
 
 def color_mode(key_prefix):
-    return _COLOR_MODES.get(key_prefix, 'RGB')
+    return _COLOR_MODES.get(key_prefix, DEFAULT_COLOR_MODEL)
 
 
 def cycle_color_mode(key_prefix):
-    cur = _COLOR_MODES.get(key_prefix, 'RGB')
+    cur = _COLOR_MODES.get(key_prefix, DEFAULT_COLOR_MODEL)
     nxt = COLOR_MODELS[(COLOR_MODELS.index(cur) + 1) % len(COLOR_MODELS)]
     _COLOR_MODES[key_prefix] = nxt
     return nxt
