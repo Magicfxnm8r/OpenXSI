@@ -36,10 +36,22 @@ class OPENXSI_OT_camera_menu_action(bpy.types.Operator):
             elif self.action=='RESET':
                 import navigation_widget as nav
                 home=nav.HOMES.get(s.as_pointer())
-                if home:rv.view_rotation,rv.view_location,rv.view_distance,rv.view_perspective=home
+                if home:
+                    rv.view_rotation,rv.view_location,rv.view_distance,rv.view_perspective=(
+                        home[0].copy(),home[1].copy(),home[2],home[3]
+                    )
+                else:
+                    rv.view_location=(0.0,0.0,0.0)
+                    rv.view_distance=12.0
                 if rv.view_perspective=='CAMERA' and camera:
                     matrix=nav.CAMERA_HOMES.get((s.as_pointer(),camera.as_pointer()))
-                    if matrix:camera.matrix_world=matrix.copy();c.view_layer.update();layout_state.sync_camera_view(c)
+                    if matrix:
+                        camera.matrix_world=matrix.copy()
+                        c.view_layer.update()
+                        layout_state.sync_camera_view(c)
+                    rv.view_camera_offset=(0.0,0.0)
+                    rv.view_camera_zoom=0.0
+                    layout_state.FRAME_SIZES.pop(s.as_pointer(),None)
             elif self.action in {'BLACK','GREY'}:
                 s.shading.background_type='VIEWPORT'
                 s.shading.background_color=(0,0,0) if self.action=='BLACK' else (.22,.22,.22)

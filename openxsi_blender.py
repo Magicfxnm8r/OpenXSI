@@ -55,7 +55,10 @@ class OPENXSI_OT_navigate(bpy.types.Operator):
         self.camera=layout_state.view_camera(context) if self.rv.view_perspective=='CAMERA' else None
         self.camera_before=self.camera.matrix_world.copy() if self.camera else None
         self.camera_changed=False
-        if self.camera:layout_state.sync_camera_view(context)
+        navigation_widget.HOMES.setdefault(context.space_data.as_pointer(),self.view_before)
+        if self.camera:
+            navigation_widget.CAMERA_HOMES.setdefault((context.space_data.as_pointer(),self.camera.as_pointer()),self.camera_before.copy())
+            layout_state.sync_camera_view(context)
         if self.camera and self.mode=='ORBIT':
             pivot=layout_state.camera_orbit_pivot(context,self.camera)
             distance=(self.camera.matrix_world.translation-pivot).length

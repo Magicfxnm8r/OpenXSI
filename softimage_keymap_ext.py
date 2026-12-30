@@ -134,15 +134,26 @@ class OPENXSI_OT_factory_shortcut(bpy.types.Operator):
 
         if act == 'RESET_CAMERA':
             try:
-                __import__('navigation_widget').go_home(context.area)
-                _notice(context, 'Camera reset to home view')
+                res = bpy.ops.openxsi.camera_menu_action('EXEC_DEFAULT', action='RESET')
+                if res == {'FINISHED'}:
+                    _notice(context, 'Reset View')
+                    return {'FINISHED'}
+            except Exception:
+                pass
+            try:
+                s = context.space_data
+                rv = s.region_3d
+                rv.view_location = (0.0, 0.0, 0.0)
+                rv.view_distance = 12.0
+                if rv.view_perspective == 'CAMERA':
+                    rv.view_camera_offset = (0.0, 0.0)
+                    rv.view_camera_zoom = 0.0
+                    __import__('layout_state').FRAME_SIZES.pop(s.as_pointer(), None)
+                context.area.tag_redraw()
+                _notice(context, 'Reset View')
                 return {'FINISHED'}
             except Exception:
-                try:
-                    bpy.ops.view3d.view_all(center=True)
-                    return {'FINISHED'}
-                except Exception:
-                    return {'CANCELLED'}
+                return {'CANCELLED'}
 
         if act in {'RESET_TRANSFORM', 'RESET_ALL_TRANSFORMS'}:
             objs = [o for o in context.selected_objects if not o.library] or ([obj] if obj and not obj.library else [])
@@ -324,6 +335,15 @@ def register():
         kmi = km_3d.keymap_items.new('openxsi.factory_shortcut', key_t, 'PRESS', ctrl=ctrl, shift=shift, alt=alt, head=True)
         kmi.properties.action = act
         KEYMAPS.append((km_3d, kmi))
+
+    # Mode-specific keymaps run BEFORE '3D View' in Blender — override Blender's
+    # default 'R' (transform.rotate) so Softimage 'R' always triggers Reset View
+    # in Camera and 3D viewports across Object / Edit / Pose / Lattice / Curve modes.
+    for km_name in ('Object Mode', 'Mesh', 'Lattice', 'Pose', 'Curve'):
+        km_mode = addon.keymaps.new(name=km_name, space_type='EMPTY')
+        kmi = km_mode.keymap_items.new('openxsi.factory_shortcut', 'R', 'PRESS', ctrl=False, shift=False, alt=False, head=True)
+        kmi.properties.action = 'RESET_CAMERA'
+        KEYMAPS.append((km_mode, kmi))
 
 
 def unregister():
