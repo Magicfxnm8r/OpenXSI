@@ -598,17 +598,27 @@ def _register_keymaps():
     addon = kc.addon if kc else None
     if addon is None:
         return
+    def _register_keymaps_inner():
+        pass
+
     km = addon.keymaps.new(name='3D View', space_type='VIEW_3D')
     for key_type, shift_flag, delta in (
         ('NUMPAD_PLUS', False, 1),
-        ('EQUAL', True, 1),
-        ('EQUAL', False, 1),
         ('NUMPAD_MINUS', False, -1),
-        ('MINUS', False, -1),
     ):
         kmi = km.keymap_items.new('openxsi.subdiv_step', key_type, 'PRESS', shift=shift_flag, ctrl=False, alt=False, head=True)
         kmi.properties.delta = delta
         KEYMAPS.append((km, kmi))
+    # Main keyboard + / - for subdivision in Object Mode only (preserves Shift+= / Shift+- Grow/Shrink Selection in Edit Mesh)
+    km_obj = addon.keymaps.new(name='Object Mode', space_type='EMPTY')
+    for key_type, shift_flag, delta in (
+        ('EQUAL', True, 1),
+        ('EQUAL', False, 1),
+        ('MINUS', False, -1),
+    ):
+        kmi = km_obj.keymap_items.new('openxsi.subdiv_step', key_type, 'PRESS', shift=shift_flag, ctrl=False, alt=False, head=True)
+        kmi.properties.delta = delta
+        KEYMAPS.append((km_obj, kmi))
 
 
 def register():

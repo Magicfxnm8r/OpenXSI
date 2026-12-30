@@ -4,29 +4,702 @@
 <meta charset="utf-8">
 <title>Keyboard Shortcuts Reference — OpenXSI Documentation</title>
 <link rel="stylesheet" href="../assets/docs.css">
+<style>
+  .km-filter {
+    width: 100%; max-width: 440px; padding: 7px 11px; margin: 8px 0 16px;
+    border: 1px solid #aba8a3; border-radius: 4px; font-size: 13.5px;
+  }
+  details.km-group {
+    margin: 10px 0; border: 1px solid var(--border); border-radius: 4px; background: var(--subtle);
+  }
+  details.km-group summary {
+    padding: 9px 12px; font-weight: 700; cursor: pointer; color: #243e59; font-size: 13.5px;
+  }
+  details.km-group[open] summary { border-bottom: 1px solid var(--border); }
+  details.km-group .km-inner { padding: 8px 12px; background: #fff; }
+</style>
 </head>
 <body class="topic-page">
   <div class="breadcrumb">
     <span>OpenXSI Documentation &rsaquo; Interface &amp; Navigation &rsaquo; <strong>Keyboard Shortcuts Reference</strong></span>
     <a href="../index.html#keyboard-shortcuts" target="_top">Open with Navigation</a>
   </div>
-  <h1>Keyboard Shortcuts Reference</h1>
-  <p>OpenXSI maps Softimage's core shortcuts by default (customizable in <code>File &gt; Keyboard Mapping...</code>).</p>
-<table>
-  <tr><th>Shortcut</th><th>Command</th><th>Context</th></tr>
-  <tr><td><kbd>O</kbd></td><td>Orbit Tool (hold + LMB drag)</td><td>3D Viewport</td></tr>
-  <tr><td><kbd>Z</kbd></td><td>Pan &amp; Zoom Tool (LMB pan, MMB zoom in, RMB zoom out)</td><td>3D Viewport &amp; Animation Editor</td></tr>
-  <tr><td><kbd>V</kbd> / <kbd>C</kbd> / <kbd>X</kbd></td><td>Translate / Rotate / Scale</td><td>3D Viewport</td></tr>
-  <tr><td><kbd>Space</kbd> / <kbd>T</kbd> / <kbd>I</kbd> / <kbd>U</kbd></td><td>Object / Point / Edge / Polygon Selection Mode</td><td>3D Viewport</td></tr>
-  <tr><td><kbd>F</kbd> / <kbd>A</kbd></td><td>Frame Selection / Frame All</td><td>3D Viewport</td></tr>
-  <tr><td><kbd>H</kbd></td><td>Hide / Unhide Selection</td><td>3D Viewport</td></tr>
-  <tr><td><kbd>Q</kbd> / <kbd>Shift</kbd>+<kbd>Q</kbd></td><td>Toggle Render Region / Draw Render Region Box</td><td>3D Viewport</td></tr>
-  <tr><td><kbd>K</kbd></td><td>Key Marked Parameters</td><td>Global</td></tr>
-  <tr><td><kbd>7</kbd> / <kbd>Alt</kbd>+<kbd>7</kbd></td><td>Render Tree / Texture Editor (UV)</td><td>Global</td></tr>
-  <tr><td><kbd>8</kbd> / <kbd>Alt</kbd>+<kbd>0</kbd></td><td>XSI Explorer / Animation Mixer</td><td>Global</td></tr>
-  <tr><td><kbd>Ctrl</kbd>+<kbd>R</kbd></td><td>Inspect Chain / Skeleton Properties</td><td>3D Viewport</td></tr>
-  <tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd> / <kbd>Ctrl</kbd>+<kbd>S</kbd></td><td>Open Scene / Save Scene</td><td>Global</td></tr>
+  <h1>Keyboard Shortcuts Reference (Softimage Factory Default)</h1>
+  <p>OpenXSI follows the official <strong>Autodesk Softimage 2015 SP2 factory-default "Softimage Key Map"</strong>. You can inspect or customize shortcuts anytime in <code>File &gt; Keyboard Mapping...</code>.</p>
+  <input id="kmFilter" class="km-filter" type="search" placeholder="Filter shortcuts (e.g. Subdivision, Render Region, Pad, Alt+7, Duplicate)..." autocomplete="off">
+
+  <h2>Global &amp; View Shortcuts</h2>
+<table class="km-table">
+  <tr><th style="width:230px;">Shortcut</th><th>Command</th><th style="width:170px;">Context</th></tr>
+  <tr><td><kbd>F1</kbd></td><td>Help / Users Guide (opens OpenXSI offline docs)</td><td>Global</td></tr>
+  <tr><td><kbd>F12</kbd></td><td>Maximize / Restore Current Viewport</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>0</kbd></td><td>Animation Editor (FCurve / Dopesheet)</td><td>View Shortcuts</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>0</kbd></td><td>Animation Mixer (NLA Tracks &amp; Clips)</td><td>View Shortcuts</td></tr>
+  <tr><td><kbd>7</kbd></td><td>Render Tree</td><td>View Shortcuts</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>7</kbd></td><td>Texture Editor (UV Workspace)</td><td>View Shortcuts</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>7</kbd></td><td>Material Manager</td><td>View Shortcuts</td></tr>
+  <tr><td><kbd>8</kbd></td><td>Explorer / XSI Explorer</td><td>View Shortcuts</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>8</kbd></td><td>XSI Explorer</td><td>View Shortcuts</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>9</kbd></td><td>ICE Tree (Geometry Nodes)</td><td>View Shortcuts</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>F</kbd></td><td>Scene Search</td><td>View Shortcuts</td></tr>
+  <tr><td><kbd>1 / 2 / 3 / 4</kbd></td><td>Switch Left Toolbar: Model / Animate / Render / ICE</td><td>Toolbar</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>2 / Ctrl</kbd> + <kbd>4</kbd></td><td>Switch Left Toolbar: Hair / Simulate</td><td>Toolbar</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>N / Ctrl</kbd> + <kbd>O / Ctrl</kbd> + <kbd>S</kbd></td><td>New Scene / Open Scene / Save Scene</td><td>Global</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd></td><td>Save Backup Scene</td><td>Global</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Z / Ctrl</kbd> + <kbd>Y</kbd></td><td>Undo / Redo</td><td>Global</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Q</kbd></td><td>Quit OpenXSI</td><td>Global</td></tr>
 </table>
+  <h2>3D Viewport Navigation &amp; Display</h2>
+<table class="km-table">
+  <tr><th style="width:230px;">Shortcut</th><th>Command</th><th style="width:170px;">Context</th></tr>
+  <tr><td><kbd>O</kbd></td><td>Orbit Tool (hold + LMB drag)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Z</kbd></td><td>Pan &amp; Zoom Tool (LMB pan, MMB zoom in, RMB zoom out)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>F / Shift</kbd> + <kbd>F</kbd></td><td>Frame Selection / Frame Selection (All 3D Views)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>A / Shift</kbd> + <kbd>A</kbd></td><td>Frame All / Frame All (All 3D Views)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>R</kbd></td><td>Reset Camera to Home View</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>G / Shift</kbd> + <kbd>G</kbd></td><td>Show/Hide Grid / Grid (All Cameras)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>S</kbd></td><td>Camera Visibility Options (Camera Display PPG)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>H</kbd></td><td>Hide / Unhide Selection</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>H</kbd></td><td>Unhide All Objects</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>H</kbd></td><td>Hide Unselected Objects / Polygons</td><td>3D Viewport</td></tr>
+</table>
+  <h2>Selection &amp; Scene Hierarchy</h2>
+<table class="km-table">
+  <tr><th style="width:230px;">Shortcut</th><th>Command</th><th style="width:170px;">Context</th></tr>
+  <tr><td><kbd>Space</kbd></td><td>Object Select Tool</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>T</kbd></td><td>Point (Vertex) Select Tool</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>E / I</kbd></td><td>Edge Select / Raycast Edge Select Tool</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Y / U</kbd></td><td>Polygon Select / Raycast Polygon Select Tool</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>A / Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd></td><td>Select All / Deselect All</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>= / Shift</kbd> + <kbd>-</kbd></td><td>Grow Selection / Shrink Selection</td><td>Edit Mesh</td></tr>
+  <tr><td><kbd>F7 / F8</kbd></td><td>Rectangle Select / Lasso Select Tool</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Up Arrow</kbd></td><td>Select Parent</td><td>Hierarchy</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Down Arrow</kbd></td><td>Select First Child</td><td>Hierarchy</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Left Arrow / Alt</kbd> + <kbd>Right Arrow</kbd></td><td>Select Previous / Next Sibling</td><td>Hierarchy</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>T</kbd></td><td>Select Tree (object and all children)</td><td>Hierarchy</td></tr>
+</table>
+  <h2>Transforms, Modeling &amp; Inspection</h2>
+<table class="km-table">
+  <tr><th style="width:230px;">Shortcut</th><th>Command</th><th style="width:170px;">Context</th></tr>
+  <tr><td><kbd>V / C / X</kbd></td><td>Translate / Rotation / Scaling Tool</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>R / Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd></td><td>Reset Active Transform / Reset All Transforms</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Pad</kbd> + <kbd>/ Pad -</kbd></td><td>Geometry Approximation Subdivision Up / Down (0–5)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Enter</kbd></td><td>Inspect Object (open PPG for selected object)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>K</kbd></td><td>Inspect Local Transform (Kinematics PPG)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>R</kbd></td><td>Inspect Chain / Skeleton Properties</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Enter / Shift</kbd> + <kbd>Enter</kbd></td><td>Info Scene / Info Selection</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>D</kbd></td><td>Duplicate Single (Object) / Extrude (Edit Mesh)</td><td>Modeling</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>I</kbd></td><td>Instantiate Single (linked duplicate)</td><td>Modeling</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>D</kbd></td><td>Subdivide</td><td>Modeling</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>G / Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd></td><td>Create Group / Remove Group</td><td>Modeling</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>L / Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd></td><td>Create Cluster / Remove Cluster</td><td>Edit Mesh</td></tr>
+  <tr><td><kbd>Delete</kbd></td><td>Delete Selection</td><td>Global</td></tr>
+</table>
+  <h2>Rendering &amp; Regions</h2>
+<table class="km-table">
+  <tr><th style="width:230px;">Shortcut</th><th>Command</th><th style="width:170px;">Context</th></tr>
+  <tr><td><kbd>Q</kbd></td><td>Render Region Tool (toggle live Cycles GPU Render Region)</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Q</kbd></td><td>Draw / Show / Hide Render Region Box</td><td>3D Viewport</td></tr>
+  <tr><td><kbd>F5</kbd></td><td>Refresh Render Region</td><td>3D Viewport</td></tr>
+</table>
+  <h2>Animation, Playback &amp; Keying</h2>
+<table class="km-table">
+  <tr><th style="width:230px;">Shortcut</th><th>Command</th><th style="width:170px;">Context</th></tr>
+  <tr><td><kbd>Up Arrow / Down Arrow</kbd></td><td>Play Forwards / Stop Playback</td><td>Timeline</td></tr>
+  <tr><td><kbd>Left Arrow / Right Arrow</kbd></td><td>Previous Frame / Next Frame</td><td>Timeline</td></tr>
+  <tr><td><kbd>Home / End</kbd></td><td>First Frame / Last Frame</td><td>Timeline</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Left Arrow / Ctrl</kbd> + <kbd>Right Arrow</kbd></td><td>Previous Key / Next Key</td><td>Timeline</td></tr>
+  <tr><td><kbd>K / Shift</kbd> + <kbd>K</kbd></td><td>Save Key / Remove Key at Current Frame</td><td>Keying</td></tr>
+  <tr><td><kbd>Pad 1 / Pad 4 / Pad 7</kbd></td><td>Save Key on Pos / Rot / Scl (X,Y,Z)</td><td>Keying</td></tr>
+</table>
+  <h2>Complete Softimage 2015 Factory Key Map Reference</h2>
+  <p>Expand any Softimage Command Map below for the complete factory-default shortcut listing exported from Softimage 2015 SP2:</p>
+  <details class="km-group"><summary>Complete Softimage 2015 Factory "XSI" Command Map (220 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Space</kbd></td><td>Activate Current Select Tool using Filter</td></tr>
+  <tr><td><kbd>= (Equals)</kbd></td><td>Activate Group/Cluster Select Tool using Filter</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>M</kbd></td><td>Activate Marking Set</td></tr>
+  <tr><td><kbd>\ (BackSlash)</kbd></td><td>Add Edge Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Down Arrow</kbd></td><td>Add First Child to Selection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Right Arrow</kbd></td><td>Add Next Sibling Branch to Selection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Right Arrow</kbd></td><td>Add Next Sibling to Selection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Up Arrow</kbd></td><td>Add Parent to Selection</td></tr>
+  <tr><td><kbd>N</kbd></td><td>Add Polygon Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Left Arrow</kbd></td><td>Add Previous Sibling Branch to Selection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Left Arrow</kbd></td><td>Add Previous Sibling to Selection</td></tr>
+  <tr><td><kbd>Insert</kbd></td><td>Add Vertex Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>S</kbd></td><td>Camera Visibility Options</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>C</kbd></td><td>Center Selection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd></td><td>Center Selection (All 3D Views)</td></tr>
+  <tr><td><kbd>Pad - (Minus)</kbd></td><td>Change Subdivision Down</td></tr>
+  <tr><td><kbd>Pad</kbd> + <kbd>(Plus)</kbd></td><td>Change Subdivision Up</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Delete</kbd></td><td>Collapse</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>L</kbd></td><td>Create Cluster</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>G</kbd></td><td>Create Group from Objects</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd></td><td>Create Marking Set</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>- (Minus)</kbd></td><td>Create Reference Plane</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>/ (Forward Slash)</kbd></td><td>Create Transform Group</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>/ (Forward Slash)</kbd></td><td>Cut Hierarchical Link</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Delete</kbd></td><td>Delete Component</td></tr>
+  <tr><td><kbd>Backspace</kbd></td><td>Delete Objects Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Delete</kbd></td><td>Delete Selected Permanently</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd></td><td>Deselect All</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd></td><td>Deselect All Using Filter</td></tr>
+  <tr><td><kbd>; (semi-colon)</kbd></td><td>Dissolve &amp; Clean Adjacent Vertices</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>; (semi-colon)</kbd></td><td>Dissolve Component</td></tr>
+  <tr><td><kbd>P</kbd></td><td>Dolly Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd></td><td>Duplicate Single w/o Options</td></tr>
+  <tr><td><kbd>D</kbd></td><td>Duplicate Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd></td><td>Duplicate/Extrude Multiple</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>D</kbd></td><td>Duplicate/Extrude Single</td></tr>
+  <tr><td><kbd>E</kbd></td><td>Edge Select Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>E</kbd></td><td>Edge Select Tool (Extended Selection)</td></tr>
+  <tr><td><kbd>Esc</kbd></td><td>Escape Pick Session</td></tr>
+  <tr><td><kbd>F6</kbd></td><td>Face Robot Act Floating Panel</td></tr>
+  <tr><td><kbd>Home</kbd></td><td>First Frame</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Up Arrow</kbd></td><td>First Key</td></tr>
+  <tr><td><kbd>A</kbd></td><td>Frame All</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>A</kbd></td><td>Frame All (All 3D Views)</td></tr>
+  <tr><td><kbd>F</kbd></td><td>Frame Selection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>F</kbd></td><td>Frame Selection (All 3D Views)</td></tr>
+  <tr><td><kbd>F9</kbd></td><td>Freeform Select Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>G</kbd></td><td>Grid (All Cameras)</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>= (Equals)</kbd></td><td>Grow Selection</td></tr>
+  <tr><td><kbd>&#x27; (apostrophe)</kbd></td><td>Hair Tip Select Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>H</kbd></td><td>Hide Unselected Objects/Polygons</td></tr>
+  <tr><td><kbd>H</kbd></td><td>Hide/Unhide Selection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>J</kbd></td><td>Hide/Unhide Texture Supports</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Enter</kbd></td><td>Info Scene</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Enter</kbd></td><td>Info Selection</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Enter</kbd></td><td>Inspect All Node Properties</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>R</kbd></td><td>Inspect Chain Properties</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>K</kbd></td><td>Inspect Local Transform</td></tr>
+  <tr><td><kbd>Enter</kbd></td><td>Inspect Object</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd></td><td>Instantiate Multiple</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>I</kbd></td><td>Instantiate Single</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>I</kbd></td><td>Instantiate Single w/o Options</td></tr>
+  <tr><td><kbd>F8</kbd></td><td>Lasso Select Tool</td></tr>
+  <tr><td><kbd>, (comma)</kbd></td><td>Last Auxiliary Tool</td></tr>
+  <tr><td><kbd>End</kbd></td><td>Last Frame</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Down Arrow</kbd></td><td>Last Key</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>End</kbd></td><td>Last Operator in Stack</td></tr>
+  <tr><td><kbd>B</kbd></td><td>Manipulate Tool</td></tr>
+  <tr><td><kbd>F12</kbd></td><td>Maximize/Restore Current Viewport</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad 1</kbd></td><td>MCP Setting: Set Transform Modifier COG</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad 3</kbd></td><td>MCP Setting: Set Transform Modifier Sym</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad 7</kbd></td><td>MCP Setting: Set Transform Ref Global</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad 8</kbd></td><td>MCP Setting: Set Transform Ref Local</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad 4</kbd></td><td>MCP Setting: Set Transform Ref Parent</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad 6</kbd></td><td>MCP Setting: Set Transform Ref Plane</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad 5</kbd></td><td>MCP Setting: Set Transform Ref Reference</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad 9</kbd></td><td>MCP Setting: Set Transform Ref View</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad / (Forward Slash)</kbd></td><td>MCP Setting: Set Transform Tool Axis X</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad * (Multiply)</kbd></td><td>MCP Setting: Set Transform Tool Axis Y</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad - (Minus)</kbd></td><td>MCP Setting: Set Transform Tool Axis Z</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad 2</kbd></td><td>MCP Setting: Toggle Prop Modeling</td></tr>
+  <tr><td><kbd>J</kbd></td><td>Modify Projection</td></tr>
+  <tr><td><kbd>M</kbd></td><td>Move Component Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>J</kbd></td><td>Move Joint Tool</td></tr>
+  <tr><td><kbd>S</kbd></td><td>Navigation Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>P</kbd></td><td>New Custom Parameter</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>N</kbd></td><td>New Scene</td></tr>
+  <tr><td><kbd>Right Arrow</kbd></td><td>Next Frame</td></tr>
+  <tr><td><kbd>Page Down</kbd></td><td>Next Inspected Node</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Right Arrow</kbd></td><td>Next Key</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>Object Select Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Space</kbd></td><td>Object Select Tool (Extended Selection)</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 0</kbd></td><td>Open Animation Editor on Kinematics</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 1</kbd></td><td>Open Animation Editor on PosX</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 2</kbd></td><td>Open Animation Editor on PosY</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 3</kbd></td><td>Open Animation Editor on PosZ</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 4</kbd></td><td>Open Animation Editor on RotX</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 5</kbd></td><td>Open Animation Editor on RotY</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 6</kbd></td><td>Open Animation Editor on RotZ</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 7</kbd></td><td>Open Animation Editor on SclX</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 8</kbd></td><td>Open Animation Editor on SclY</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 9</kbd></td><td>Open Animation Editor on SclZ</td></tr>
+  <tr><td><kbd>F3</kbd></td><td>Open Attachments</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>O</kbd></td><td>Open Scene</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>F3</kbd></td><td>Open Transient Explorer</td></tr>
+  <tr><td><kbd>O</kbd></td><td>Orbit Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>W</kbd></td><td>Paint Properties</td></tr>
+  <tr><td><kbd>F11</kbd></td><td>Paint Select Tool</td></tr>
+  <tr><td><kbd>W</kbd></td><td>Paint Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>W</kbd></td><td>Paint Vertex Color Tool</td></tr>
+  <tr><td><kbd>Z</kbd></td><td>Pan and Zoom Tool</td></tr>
+  <tr><td><kbd>/ (Forward Slash)</kbd></td><td>Parent Tool</td></tr>
+  <tr><td><kbd>Up Arrow</kbd></td><td>Play Forwards</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Up Arrow</kbd></td><td>Play in Real Time</td></tr>
+  <tr><td><kbd>T</kbd></td><td>Point Select Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>T</kbd></td><td>Point Select Tool (Extended Selection)</td></tr>
+  <tr><td><kbd>Y</kbd></td><td>Polygon Select Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Y</kbd></td><td>Polygon Select Tool (Extended Selection)</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad</kbd> + <kbd>(Plus)</kbd></td><td>PolyMesh Hulls</td></tr>
+  <tr><td><kbd>Left Arrow</kbd></td><td>Previous Frame</td></tr>
+  <tr><td><kbd>Page Up</kbd></td><td>Previous Inspected Node</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Left Arrow</kbd></td><td>Previous Key</td></tr>
+  <tr><td><kbd>I</kbd></td><td>Raycast Edge Select Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>I</kbd></td><td>Raycast Edge Select Tool (Extended Selection)</td></tr>
+  <tr><td><kbd>U</kbd></td><td>Raycast Polygon Select Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>U</kbd></td><td>Raycast Polygon Select Tool (Extended Selection)</td></tr>
+  <tr><td><kbd>F10</kbd></td><td>Raycast Select Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>F10</kbd></td><td>Rectangle Raycast Select Tool</td></tr>
+  <tr><td><kbd>F7</kbd></td><td>Rectangle Select Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Y</kbd></td><td>Redo</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Y</kbd></td><td>Redo Camera</td></tr>
+  <tr><td><kbd>F5</kbd></td><td>Refresh All Render Regions</td></tr>
+  <tr><td><kbd>F5</kbd></td><td>Refresh Render Region</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>K</kbd></td><td>Remove Animation</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd></td><td>Remove Cluster</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd></td><td>Remove Group</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>K</kbd></td><td>Remove Key Hot Key</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>/ (Forward Slash)</kbd></td><td>Remove Transform Group</td></tr>
+  <tr><td><kbd>Q</kbd></td><td>Render Region Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>R</kbd></td><td>Reset Active Transform</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd></td><td>Reset All Transforms</td></tr>
+  <tr><td><kbd>R</kbd></td><td>Reset Camera</td></tr>
+  <tr><td><kbd>L</kbd></td><td>Roll Tool</td></tr>
+  <tr><td><kbd>C</kbd></td><td>Rotation Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd></td><td>Save Backup Scene</td></tr>
+  <tr><td><kbd>K</kbd></td><td>Save Key Hot Key</td></tr>
+  <tr><td><kbd>Pad 1</kbd></td><td>Save Key on Pos (X,Y,Z)</td></tr>
+  <tr><td><kbd>Pad 4</kbd></td><td>Save Key on Rot (X,Y,Z)</td></tr>
+  <tr><td><kbd>Pad 7</kbd></td><td>Save Key on Scl (X,Y,Z)</td></tr>
+  <tr><td><kbd>Pad 2</kbd></td><td>Save Pivot Key on Pos</td></tr>
+  <tr><td><kbd>Pad 5</kbd></td><td>Save Pivot Key on Rot</td></tr>
+  <tr><td><kbd>Pad 8</kbd></td><td>Save Pivot Key on Scl</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Save Scene</td></tr>
+  <tr><td><kbd>X</kbd></td><td>Scaling Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>A</kbd></td><td>Select All Objects</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>A</kbd></td><td>Select All Using Filter</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Home</kbd></td><td>Select First</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Down Arrow</kbd></td><td>Select First Child</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Down Arrow</kbd></td><td>Select First Child in Branch</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Home</kbd></td><td>Select First in Branch</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>End</kbd></td><td>Select Last</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>End</kbd></td><td>Select Last in Branch</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd></td><td>Select Model</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Right Arrow</kbd></td><td>Select Next Sibling</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Right Arrow</kbd></td><td>Select Next Sibling in Branch</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Up Arrow</kbd></td><td>Select Parent</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Up Arrow</kbd></td><td>Select Parent in Branch</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Left Arrow</kbd></td><td>Select Previous Sibling</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Left Arrow</kbd></td><td>Select Previous Sibling in Branch</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>T</kbd></td><td>Select Tree</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>M</kbd></td><td>Sequence First Frame</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>/ (Forward Slash)</kbd></td><td>Sequence Last Frame</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>N</kbd></td><td>Sequence Next Frame</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>. (period)</kbd></td><td>Sequence Play Forwards</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>. (period)</kbd></td><td>Sequence Play in Real Time</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>B</kbd></td><td>Sequence Previous Frame</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>, (comma)</kbd></td><td>Sequence Stop</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>K</kbd></td><td>Set Branch Key Using Marking Set</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>F9</kbd></td><td>Set Filter to Edge</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>F7</kbd></td><td>Set Filter to Object</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>F8</kbd></td><td>Set Filter to Point</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>F10</kbd></td><td>Set Filter to Polygon</td></tr>
+  <tr><td><kbd>- (Minus)</kbd></td><td>Set Transient Reference Plane</td></tr>
+  <tr><td><kbd>Menu</kbd></td><td>Show 3D Context Menu</td></tr>
+  <tr><td><kbd>Tab</kbd></td><td>Show Next Manipulator</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>]</kbd></td><td>Show Next OGL Projection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Tab</kbd></td><td>Show Previous Manipulator</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>[</kbd></td><td>Show Previous OGL Projection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd></td><td>Show Texture Supports</td></tr>
+  <tr><td><kbd>G</kbd></td><td>Show/Hide Grid</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Q</kbd></td><td>Show/Hide Render Region</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>- (Minus)</kbd></td><td>Shrink Selection</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Pad</kbd> + <kbd>(Plus)</kbd></td><td>Simplified Wireframe Display</td></tr>
+  <tr><td><kbd>[</kbd></td><td>Slice Polygons Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>\ (BackSlash)</kbd></td><td>Spin Edge Backward</td></tr>
+  <tr><td><kbd>]</kbd></td><td>Split Edge Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Up Arrow</kbd></td><td>StartChannelCapture</td></tr>
+  <tr><td><kbd>Down Arrow</kbd></td><td>Stop</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Down Arrow</kbd></td><td>StopChannelCapture</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>D</kbd></td><td>Subdivide</td></tr>
+  <tr><td><kbd>2</kbd></td><td>Switch to Animate Toolbar</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>2</kbd></td><td>Switch to Hair Toolbar</td></tr>
+  <tr><td><kbd>4</kbd></td><td>Switch to ICE Toolbar</td></tr>
+  <tr><td><kbd>1</kbd></td><td>Switch to Model Toolbar</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>1</kbd></td><td>Switch to Panel Toolbar</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>3</kbd></td><td>Switch to Panel Weight</td></tr>
+  <tr><td><kbd>3</kbd></td><td>Switch to Render Toolbar</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>4</kbd></td><td>Switch to Simulate Toolbar</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>V</kbd></td><td>Toggle PropVolume</td></tr>
+  <tr><td><kbd>V</kbd></td><td>Translate Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td><td>Undo</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Z</kbd></td><td>Undo Camera</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>H</kbd></td><td>Unhide All Objects</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>H</kbd></td><td>Unhide All Polygons</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Page Down</kbd></td><td>View Nudge Down</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Home</kbd></td><td>View Nudge Left</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>End</kbd></td><td>View Nudge Right</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Page Up</kbd></td><td>View Nudge Up</td></tr>
+  <tr><td><kbd>F4</kbd></td><td>Virtual Slider Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd></td><td>Visibility Options (All Cameras)</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>View Shortcuts (22 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>0</kbd></td><td>Animation Editor</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>0</kbd></td><td>Animation Mixer</td></tr>
+  <tr><td><kbd>5</kbd></td><td>Browser</td></tr>
+  <tr><td><kbd>8</kbd></td><td>Explorer</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>9</kbd></td><td>Expression Editor</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>1</kbd></td><td>Fx Tree</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>2</kbd></td><td>Fx Viewer</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>9</kbd></td><td>ICE Tree</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>6</kbd></td><td>Image Clip Viewer</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>7</kbd></td><td>Material Manager</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>5</kbd></td><td>Netview</td></tr>
+  <tr><td><kbd>7</kbd></td><td>Render Tree</td></tr>
+  <tr><td><kbd>6</kbd></td><td>Scene Layer Manager</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>F</kbd></td><td>Scene Search</td></tr>
+  <tr><td><kbd>9</kbd></td><td>Schematic</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>4</kbd></td><td>Script Editor</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>4</kbd></td><td>SDK Explorer</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>3</kbd></td><td>SpreadSheet</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>7</kbd></td><td>Texture Editor</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>7</kbd></td><td>Texture Layer Editor</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>E</kbd></td><td>Weight Editor</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>8</kbd></td><td>XSI Explorer</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>Global Shortcuts (11 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>` (left single quote)</kbd></td><td>Close Floating Window</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>Copy</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>X</kbd></td><td>Cut</td></tr>
+  <tr><td><kbd>Delete</kbd></td><td>Delete</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Tab</kbd></td><td>Next Floating Window</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>V</kbd></td><td>Paste</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd></td><td>Previous Floating Window</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Q</kbd></td><td>Quit</td></tr>
+  <tr><td><kbd>. (period)</kbd></td><td>Repeat</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>A</kbd></td><td>Select All</td></tr>
+  <tr><td><kbd>F1</kbd></td><td>Users Guide</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>Material Manager Shortcuts (6 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>Delete</kbd></td><td>Delete Selection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>D</kbd></td><td>Duplicate Material</td></tr>
+  <tr><td><kbd>F1</kbd></td><td>Help</td></tr>
+  <tr><td><kbd>Enter</kbd></td><td>Inspect Selection</td></tr>
+  <tr><td><kbd>F2</kbd></td><td>Rename</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>A</kbd></td><td>Select All</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>Render Tree Shortcuts (19 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>Delete</kbd></td><td>Delete Selection</td></tr>
+  <tr><td><kbd>I</kbd></td><td>Edit Compound</td></tr>
+  <tr><td><kbd>Enter</kbd></td><td>Edit Selection</td></tr>
+  <tr><td><kbd>U</kbd></td><td>Exit Compound Editing</td></tr>
+  <tr><td><kbd>A</kbd></td><td>Frame All</td></tr>
+  <tr><td><kbd>F</kbd></td><td>Frame Selection</td></tr>
+  <tr><td><kbd>F1</kbd></td><td>Help</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>F</kbd></td><td>Open Transient Preset Manager</td></tr>
+  <tr><td><kbd>Z</kbd></td><td>Pan and Zoom Tool</td></tr>
+  <tr><td><kbd>Tab</kbd></td><td>Quick Create Node</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>R</kbd></td><td>Rearrange</td></tr>
+  <tr><td><kbd>F2</kbd></td><td>Rename Selected Nodes</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>RT Copy</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>X</kbd></td><td>RT Cut</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>V</kbd></td><td>RT Paste</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>A</kbd></td><td>Select All</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>Select and Move Tool</td></tr>
+  <tr><td><kbd>S</kbd></td><td>Track and Zoom Tool</td></tr>
+  <tr><td><kbd>F6</kbd></td><td>Update</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>Scene Explorer Shortcuts (24 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>A</kbd></td><td>Application</td></tr>
+  <tr><td><kbd>Pad / (Forward Slash)</kbd></td><td>Collapse All Branches Below Selected Node(s)</td></tr>
+  <tr><td><kbd>Pad - (Minus)</kbd></td><td>Collapse One Level Below Selected Node(s)</td></tr>
+  <tr><td><kbd>Y</kbd></td><td>Current Layer</td></tr>
+  <tr><td><kbd>U</kbd></td><td>Current Pass</td></tr>
+  <tr><td><kbd>Delete</kbd></td><td>Delete Selection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Delete</kbd></td><td>Delete Selection Permanently</td></tr>
+  <tr><td><kbd>Pad * (Multiply)</kbd></td><td>Expand All Branches Below Selected Node(s)</td></tr>
+  <tr><td><kbd>Pad</kbd> + <kbd>(Plus)</kbd></td><td>Expand One Level Below Selected Node(s)</td></tr>
+  <tr><td><kbd>F</kbd></td><td>Find Next Selected Node</td></tr>
+  <tr><td><kbd>F1</kbd></td><td>Help</td></tr>
+  <tr><td><kbd>L</kbd></td><td>Layer</td></tr>
+  <tr><td><kbd>P</kbd></td><td>Passes</td></tr>
+  <tr><td><kbd>F5</kbd></td><td>Refresh All</td></tr>
+  <tr><td><kbd>F2</kbd></td><td>Rename</td></tr>
+  <tr><td><kbd>I</kbd></td><td>Reorder Tool</td></tr>
+  <tr><td><kbd>R</kbd></td><td>Reset Layout</td></tr>
+  <tr><td><kbd>S</kbd></td><td>Scene</td></tr>
+  <tr><td><kbd>E</kbd></td><td>Selection</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>Selection Tool</td></tr>
+  <tr><td><kbd>O</kbd></td><td>Sources/Clips</td></tr>
+  <tr><td><kbd>M</kbd></td><td>Sources/Clips - Materials</td></tr>
+  <tr><td><kbd>F6</kbd></td><td>Update</td></tr>
+  <tr><td><kbd>F4</kbd></td><td>Virtual Slider Tool</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>FCurve Editor Shortcuts (42 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>I</kbd></td><td>Add Key Tool</td></tr>
+  <tr><td><kbd>Backspace</kbd></td><td>Delete All Keys From Curve</td></tr>
+  <tr><td><kbd>D</kbd></td><td>Delete Key Tool</td></tr>
+  <tr><td><kbd>Delete</kbd></td><td>Delete Selected Keys</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd></td><td>Deselect All Keys</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>E</kbd></td><td>Edit Key Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>O</kbd></td><td>File Open</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>File Save</td></tr>
+  <tr><td><kbd>A</kbd></td><td>Frame All</td></tr>
+  <tr><td><kbd>F</kbd></td><td>Frame Selection</td></tr>
+  <tr><td><kbd>R</kbd></td><td>Frame to Timeline</td></tr>
+  <tr><td><kbd>G</kbd></td><td>Grid</td></tr>
+  <tr><td><kbd>H</kbd></td><td>Hide Curve</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>L</kbd></td><td>Lock/Unlock Slope Length</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>O</kbd></td><td>Lock/UnLock Slope Orientation</td></tr>
+  <tr><td><kbd>M</kbd></td><td>Move Key Tool</td></tr>
+  <tr><td><kbd>S</kbd></td><td>Navigate Tool</td></tr>
+  <tr><td><kbd>X</kbd></td><td>Pan &amp; Zoom in X Tool</td></tr>
+  <tr><td><kbd>Z</kbd></td><td>Pan &amp; Zoom Tool</td></tr>
+  <tr><td><kbd>Q</kbd></td><td>Region Tool</td></tr>
+  <tr><td><kbd>T</kbd></td><td>Select (tag) Key Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>A</kbd></td><td>Select All Keys</td></tr>
+  <tr><td><kbd>N</kbd></td><td>Select and Move Curve Tool</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>Select Curve Tool</td></tr>
+  <tr><td><kbd>. (period)</kbd></td><td>Select Next Key</td></tr>
+  <tr><td><kbd>, (comma)</kbd></td><td>Select Previous Key</td></tr>
+  <tr><td><kbd>Y</kbd></td><td>Select Tool</td></tr>
+  <tr><td><kbd>P</kbd></td><td>Select Tool With Priority To Tangents</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>A</kbd></td><td>Slope Type: Automatic</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>- (Minus)</kbd></td><td>Slope Type: Plateau</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>B</kbd></td><td>Slope Type: Zero Length (Break Point)</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>0</kbd></td><td>Slope Type: Zero Orientation (Flat Key)</td></tr>
+  <tr><td><kbd>B</kbd></td><td>Stretch with Pivot Tool</td></tr>
+  <tr><td><kbd>V</kbd></td><td>Translate Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>H</kbd></td><td>Unhide All Curves</td></tr>
+  <tr><td><kbd>L</kbd></td><td>Unify/Break Slope Length</td></tr>
+  <tr><td><kbd>O</kbd></td><td>Unify/Break Slope Orientation</td></tr>
+  <tr><td><kbd>6</kbd></td><td>View All Parameters</td></tr>
+  <tr><td><kbd>7</kbd></td><td>View Animated Parameters</td></tr>
+  <tr><td><kbd>8</kbd></td><td>View Marked Parameters</td></tr>
+  <tr><td><kbd>9</kbd></td><td>View Selected Parameters</td></tr>
+  <tr><td><kbd>C</kbd></td><td>Zoom Tool</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>DopeSheet Shortcuts (21 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>C</kbd></td><td>Collapse Selected Tracks</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>Copy Keys</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>X</kbd></td><td>Cut Keys</td></tr>
+  <tr><td><kbd>Delete</kbd></td><td>Delete Keys</td></tr>
+  <tr><td><kbd>E</kbd></td><td>Expand Selected Tracks</td></tr>
+  <tr><td><kbd>A</kbd></td><td>Frame All</td></tr>
+  <tr><td><kbd>F</kbd></td><td>Frame Selection</td></tr>
+  <tr><td><kbd>R</kbd></td><td>Frame To Timeline</td></tr>
+  <tr><td><kbd>H</kbd></td><td>Hide Selected Tracks</td></tr>
+  <tr><td><kbd>X</kbd></td><td>Horizontal Pan and Zoom Tool</td></tr>
+  <tr><td><kbd>S</kbd></td><td>Navigate Tool</td></tr>
+  <tr><td><kbd>Z</kbd></td><td>Pan and Zoom Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>V</kbd></td><td>Paste Keys</td></tr>
+  <tr><td><kbd>Q</kbd></td><td>Region Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>A</kbd></td><td>Select All Tracks</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>Select Tool</td></tr>
+  <tr><td><kbd>I</kbd></td><td>Set/Unset Ripple</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>H</kbd></td><td>Unhide All Tracks</td></tr>
+  <tr><td><kbd>F6</kbd></td><td>Update</td></tr>
+  <tr><td><kbd>Pad</kbd> + <kbd>(Plus)</kbd></td><td>Zoom In</td></tr>
+  <tr><td><kbd>Pad - (Minus)</kbd></td><td>Zoom Out</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>Animation Mixer Shortcuts (36 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>J</kbd></td><td>Action Key</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>A</kbd></td><td>Add Animation Track</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>U</kbd></td><td>Add Audio Track</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>M</kbd></td><td>Add Marker</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>S</kbd></td><td>Add Shape Track</td></tr>
+  <tr><td><kbd>B</kbd></td><td>Bridge transition Tool</td></tr>
+  <tr><td><kbd>C</kbd></td><td>Cardinal transition Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>]</kbd></td><td>End At Current Frame</td></tr>
+  <tr><td><kbd>A</kbd></td><td>Frame All</td></tr>
+  <tr><td><kbd>P</kbd></td><td>Frame Parent</td></tr>
+  <tr><td><kbd>F</kbd></td><td>Frame Selection</td></tr>
+  <tr><td><kbd>F1</kbd></td><td>Help</td></tr>
+  <tr><td><kbd>X</kbd></td><td>Horizontal Pan/Zoom Tool</td></tr>
+  <tr><td><kbd>M</kbd></td><td>Marker tool</td></tr>
+  <tr><td><kbd>S</kbd></td><td>Navigate Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Left Arrow</kbd></td><td>Nudge backward</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Right Arrow</kbd></td><td>Nudge forward</td></tr>
+  <tr><td><kbd>Z</kbd></td><td>Pan/Zoom Tool</td></tr>
+  <tr><td><kbd>Page Up</kbd></td><td>Previous Container</td></tr>
+  <tr><td><kbd>Q</kbd></td><td>Rectangular Selection Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Left Arrow</kbd></td><td>Scale backward</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Right Arrow</kbd></td><td>Scale forward</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>Selection Tool</td></tr>
+  <tr><td><kbd>L</kbd></td><td>Set Offset Key</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Left Arrow</kbd></td><td>Slip backward</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Right Arrow</kbd></td><td>Slip forward</td></tr>
+  <tr><td><kbd>N</kbd></td><td>Split Clip</td></tr>
+  <tr><td><kbd>T</kbd></td><td>Standard transition tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>[</kbd></td><td>Start At Current Frame</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>T</kbd></td><td>Time Properties</td></tr>
+  <tr><td><kbd>]</kbd></td><td>Trim After</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Left Arrow</kbd></td><td>Trim backward</td></tr>
+  <tr><td><kbd>[</kbd></td><td>Trim Before</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Right Arrow</kbd></td><td>Trim forward</td></tr>
+  <tr><td><kbd>U</kbd></td><td>Update From Selection</td></tr>
+  <tr><td><kbd>W</kbd></td><td>View weight mixer panel</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>Shape Manager Shortcuts (5 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>Delete</kbd></td><td>DeleteShape</td></tr>
+  <tr><td><kbd>F1</kbd></td><td>Help</td></tr>
+  <tr><td><kbd>K</kbd></td><td>KeyAll</td></tr>
+  <tr><td><kbd>F2</kbd></td><td>Rename</td></tr>
+  <tr><td><kbd>F6</kbd></td><td>Update</td></tr>
+</table>
+  </div></details>
+  <details class="km-group"><summary>Texture Editor (UV) Shortcuts (105 Shortcuts)</summary><div class="km-inner">
+<table class="km-table">
+  <tr><th style="width:240px;">Shortcut</th><th>Command</th></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>A</kbd></td><td>Add To Cluster</td></tr>
+  <tr><td><kbd>N</kbd></td><td>All Components Select Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>H</kbd></td><td>Automatic Show Selected</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F6</kbd></td><td>Automatic Sync</td></tr>
+  <tr><td><kbd>Pad 0</kbd></td><td>Back Selection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>U</kbd></td><td>Bleed Polygon</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>J</kbd></td><td>Bleed Selection</td></tr>
+  <tr><td><kbd>Pad 2</kbd></td><td>Bottom Selection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>K</kbd></td><td>Cache Properties</td></tr>
+  <tr><td><kbd>Backspace</kbd></td><td>Clear</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>O</kbd></td><td>Clip Properties</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>C</kbd></td><td>Cluster Selection</td></tr>
+  <tr><td><kbd>Pad * (Multiply)</kbd></td><td>Collapse</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>- (Minus)</kbd></td><td>Collapse Horizontally</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>\ (BackSlash)</kbd></td><td>Collapse Vertically</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad</kbd> + <kbd>(Plus)</kbd></td><td>Contour Selection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd></td><td>Contour Stretch Subprojection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>Copy UVW</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>L</kbd></td><td>Create Cluster</td></tr>
+  <tr><td><kbd>B</kbd></td><td>Crop Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 9</kbd></td><td>CycleUVWClockWise</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 7</kbd></td><td>CycleUVWCounterClockWise</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd></td><td>Cylindrical Subprojection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd></td><td>Deselect All</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>5</kbd></td><td>Display All Channels</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>4</kbd></td><td>Display Alpha Channel Only</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>3</kbd></td><td>Display Blue Channel Only</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>2</kbd></td><td>Display Green Channel Only</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>1</kbd></td><td>Display Red Channel Only</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>D</kbd></td><td>Duplicate</td></tr>
+  <tr><td><kbd>E</kbd></td><td>Edge Select Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>E</kbd></td><td>Export Clip</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad / (Forward Slash)</kbd></td><td>Flip Horizontal</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad - (Minus)</kbd></td><td>Flip Vertical</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 3</kbd></td><td>FlipUVWHorizontally</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Pad 1</kbd></td><td>FlipUVWVertically</td></tr>
+  <tr><td><kbd>A</kbd></td><td>Frame All</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>I</kbd></td><td>Frame Image</td></tr>
+  <tr><td><kbd>F</kbd></td><td>Frame Selection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>F</kbd></td><td>Freeze</td></tr>
+  <tr><td><kbd>Pad 5</kbd></td><td>Front Selection</td></tr>
+  <tr><td><kbd>Pad</kbd> + <kbd>(Plus)</kbd></td><td>Grow Selection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Pad</kbd> + <kbd>(Plus)</kbd></td><td>HealUVW</td></tr>
+  <tr><td><kbd>H</kbd></td><td>Hide Selected</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>I</kbd></td><td>Import Clip</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd></td><td>Invert Selection</td></tr>
+  <tr><td><kbd>I</kbd></td><td>Island Selection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>, (comma)</kbd></td><td>IslandHealUVW - Move Picked</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>. (period)</kbd></td><td>IslandHealUVW - Move to Picked</td></tr>
+  <tr><td><kbd>Pad 4</kbd></td><td>Left Selection</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>M</kbd></td><td>MatchUVW</td></tr>
+  <tr><td><kbd>M</kbd></td><td>Move Tool</td></tr>
+  <tr><td><kbd>S</kbd></td><td>Navigation Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>6</kbd></td><td>OGL Clip Maximum Resolution</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>5</kbd></td><td>OGL Clip Resolution 1024x1024</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>2</kbd></td><td>OGL Clip Resolution 128x128</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>3</kbd></td><td>OGL Clip Resolution 256x256</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>4</kbd></td><td>OGL Clip Resolution 512x512</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>1</kbd></td><td>OGL Clip Resolution 64x64</td></tr>
+  <tr><td><kbd>Z</kbd></td><td>Pan and Zoom Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>V</kbd></td><td>Paste UVW</td></tr>
+  <tr><td><kbd>P</kbd></td><td>Pause</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>[</kbd></td><td>Pin All UV Components</td></tr>
+  <tr><td><kbd>P</kbd></td><td>Pin Selection</td></tr>
+  <tr><td><kbd>[</kbd></td><td>Pin UV Components</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></td><td>Planar Subprojection</td></tr>
+  <tr><td><kbd>L</kbd></td><td>Play</td></tr>
+  <tr><td><kbd>U</kbd></td><td>Polygon Select Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>P</kbd></td><td>Preferences</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>R</kbd></td><td>RelaxUVW</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd></td><td>Remove Cluster</td></tr>
+  <tr><td><kbd>Pad 6</kbd></td><td>Right Selection</td></tr>
+  <tr><td><kbd>C</kbd></td><td>Rotate Tool</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>R</kbd></td><td>Rotate UV 90 CCW</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>R</kbd></td><td>Rotate UV 90 CCW</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>R</kbd></td><td>Rotate UV 90 CW</td></tr>
+  <tr><td><kbd>R</kbd></td><td>Rotate UV 90 CW</td></tr>
+  <tr><td><kbd>X</kbd></td><td>Scale Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>A</kbd></td><td>Select All</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>Select Tool</td></tr>
+  <tr><td><kbd>. (period)</kbd></td><td>Set Pivot Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>G</kbd></td><td>Shader Properties</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>H</kbd></td><td>Show All</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>H</kbd></td><td>Show Selected</td></tr>
+  <tr><td><kbd>Pad - (Minus)</kbd></td><td>Shrink Selection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>E</kbd></td><td>Snap to Edges</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>G</kbd></td><td>Snap to Grid</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>M</kbd></td><td>Snap to Mid Points</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>K</kbd></td><td>Snap to Pixel Corners</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>D</kbd></td><td>Snap to Pixel Edges</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>P</kbd></td><td>Snap to Points</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd></td><td>Spherical Subprojection</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>S</kbd></td><td>Stamp UV</td></tr>
+  <tr><td><kbd>O</kbd></td><td>Stop</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>F6</kbd></td><td>Sync</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>T</kbd></td><td>Tearing Mode</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>. (period)</kbd></td><td>Toggle Pivot Activation</td></tr>
+  <tr><td><kbd>Pad 8</kbd></td><td>Top Selection</td></tr>
+  <tr><td><kbd>V</kbd></td><td>Translate Tool</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>B</kbd></td><td>Uncrop</td></tr>
+  <tr><td><kbd>Shift</kbd> + <kbd>]</kbd></td><td>Unpin All UV Components</td></tr>
+  <tr><td><kbd>]</kbd></td><td>Unpin UV Components</td></tr>
+  <tr><td><kbd>F6</kbd></td><td>Update</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>W</kbd></td><td>UV Properties</td></tr>
+  <tr><td><kbd>T</kbd></td><td>Vertex Select Tool</td></tr>
+</table>
+  </div></details>
+  <script>
+  (function(){
+    var inp = document.getElementById('kmFilter');
+    if (!inp) return;
+    inp.addEventListener('input', function(){
+      var q = inp.value.trim().toLowerCase();
+      document.querySelectorAll('table.km-table').forEach(function(tbl){
+        var rows = tbl.querySelectorAll('tr');
+        var vis = 0;
+        for (var i = 1; i < rows.length; i++) {
+          var show = !q || rows[i].textContent.toLowerCase().indexOf(q) !== -1;
+          rows[i].style.display = show ? '' : 'none';
+          if (show) vis++;
+        }
+        var det = tbl.closest('details.km-group');
+        if (det && q) det.open = vis > 0;
+      });
+    });
+  })();
+  </script>
   <div class="pager"><a href="property-editors.html">&larr; Property Editors (PPGs) &amp; History Navigation</a><a href="modeling-workflow.html">Modeling Workflow, Primitives &amp; Freeze &rarr;</a></div>
 </body>
 </html>
