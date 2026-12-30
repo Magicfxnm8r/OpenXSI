@@ -343,7 +343,7 @@ class OPENXSI_OT_menu_parity(bpy.types.Operator):
             return {'FINISHED'}
         if cmd == 'EDIT_OP_INPUT':
             if obj:
-                return __import__('softimage_submenus').open_object_ppg(context, obj, 'APPROX')
+                return __import__('geom_approx_ppg').open_geom_approx_ppg(context, obj)
             return {'CANCELLED'}
         if cmd == 'EDIT_PROPERTIES':
             if obj:

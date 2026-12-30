@@ -848,6 +848,8 @@ def _spawn(context, flag, title, width, height, sess_dict):
 def open_object_ppg(context, obj, tab='KINEMATICS'):
     if obj is None:
         return {'CANCELLED'}
+    if tab in {'Approximation', 'Geometry Approximation'}:
+        return __import__('geom_approx_ppg').open_geom_approx_ppg(context, obj)
     tab_map = {
         'Kinematics': 'KINEMATICS', 'Local Transform': 'KINEMATICS', 'Global Transform': 'KINEMATICS', 'OBJECT': 'KINEMATICS',
         'Visibility': 'VISIBILITY', 'Camera Visibility': 'VISIBILITY',

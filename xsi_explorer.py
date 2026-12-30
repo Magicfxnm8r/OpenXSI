@@ -1040,6 +1040,24 @@ def inspect(c,item):
    return None
   bpy.app.timers.register(_open_con_ppg,first_interval=.03)
   return
+ if not bpy.app.background and section in {'Approximation','Geometry Approximation'}:
+  win_ptr=c.window.as_pointer() if c.window else 0
+  obj_name=obj.name
+  def _open_approx_ppg():
+   try:
+    wm=bpy.context.window_manager
+    win=next((w for w in wm.windows if w.as_pointer()==win_ptr),None) or (wm.windows[0] if wm.windows else None)
+    if win is None or not win.screen:return None
+    tgt=(win.scene or bpy.context.scene).objects.get(obj_name)
+    src_area=max((a for a in win.screen.areas if a.type=='VIEW_3D'),key=lambda a:a.width*a.height,default=None)
+    reg=next((r for r in src_area.regions if r.type=='WINDOW'),None) if src_area else None
+    if tgt and reg:
+     with bpy.context.temp_override(window=win,screen=win.screen,area=src_area,region=reg):
+      __import__('geom_approx_ppg').open_geom_approx_ppg(bpy.context,tgt)
+   except Exception:pass
+   return None
+  bpy.app.timers.register(_open_approx_ppg,first_interval=.03)
+  return
  if not bpy.app.background and section in {'Kinematics','Local Transform','Global Transform','Visibility','Camera Visibility','Display','Modifiers'}:
   win_ptr=c.window.as_pointer() if c.window else 0
   obj_name=obj.name;sec_tab=section
