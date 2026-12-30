@@ -1,9 +1,9 @@
-# OpenXSI 0.647
+# OpenXSI 0.648
 
 **An Autodesk Softimage 2015 SP2 user interface, workflow, and pipeline environment running natively on Blender 5.3 & Cycles GPU.**
 
 - **Website & Download Hub:** https://magicfxnm8r.github.io/OpenXSI/
-- **Direct Windows Download (`v0.647`):** https://github.com/Magicfxnm8r/OpenXSI/releases/latest/download/OpenXSI-0.647-Windows.zip
+- **Direct Windows Download (`v0.648`):** https://github.com/Magicfxnm8r/OpenXSI/releases/latest/download/OpenXSI-0.648-Windows.zip
 - **Online Documentation:** https://magicfxnm8r.github.io/OpenXSI/docs/index.html
 - **Community Discussions:** https://github.com/Magicfxnm8r/OpenXSI/discussions
 
@@ -29,7 +29,7 @@
 
 ## Quick Start (Windows)
 1. Install **Blender 5.3** from [blender.org/download](https://www.blender.org/download/).
-2. Download and unzip [`OpenXSI-0.647-Windows.zip`](https://github.com/Magicfxnm8r/OpenXSI/releases/latest/download/OpenXSI-0.647-Windows.zip) anywhere on your drive (for example `C:\Tools\OpenXSI-0.647`).
+2. Download and unzip [`OpenXSI-0.648-Windows.zip`](https://github.com/Magicfxnm8r/OpenXSI/releases/latest/download/OpenXSI-0.648-Windows.zip) anywhere on your drive (for example `C:\Tools\OpenXSI-0.648`).
 3. Double-click **`Launch-OpenXSI.cmd`**.
    - OpenXSI runs in an isolated `--factory-startup` profile and **never overwrites** your regular Blender preferences.
    - If Blender 5.3 is installed in a custom folder, set `OPENXSI_BLENDER=D:\Path\To\blender.exe` or edit `Launch-OpenXSI.cmd`.

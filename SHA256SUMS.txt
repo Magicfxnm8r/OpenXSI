@@ -1,2 +1,2 @@
-d7ac2fa91dd3dc287bca2b28e43ed7d7dbc11aef0582ac9751c3189ff2a7371c  OpenXSI-0.647-Windows.zip
-8b26a34c69e25cd9a3478a5c1ae68d1bc14b969bb19d636cbda4ac03d89e20e4  OpenXSI-0.647-Docs.zip
+8133850e0cc02ca0dd401daff66323e2836f6d7d005029c061151e3ab80ffaf2  OpenXSI-0.648-Windows.zip
+4a2e70dee9445edefe9647ad7c09a187a432591e7efbce31616f63ab90d519a7  OpenXSI-0.648-Docs.zip

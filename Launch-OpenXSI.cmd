@@ -20,7 +20,7 @@ if not exist "%OPENXSI_ROOT%profile\scripts" mkdir "%OPENXSI_ROOT%profile\script
 set "BLENDER_USER_RESOURCES=%OPENXSI_ROOT%profile"
 set "BLENDER_USER_CONFIG=%OPENXSI_ROOT%profile\config"
 set "BLENDER_USER_SCRIPTS=%OPENXSI_ROOT%profile\scripts"
-start "OpenXSI 0.647" "%BLENDER%" --factory-startup --python-expr "import bpy, pathlib; p = pathlib.Path(bpy.utils.user_resource('CONFIG')) / 'userpref.blend'; bpy.ops.wm.read_userpref() if p.is_file() else None" --python "%OPENXSI_ROOT%bootstrap.py" -- %*
+start "OpenXSI 0.648" "%BLENDER%" --factory-startup --python-expr "import bpy, pathlib; p = pathlib.Path(bpy.utils.user_resource('CONFIG')) / 'userpref.blend'; bpy.ops.wm.read_userpref() if p.is_file() else None" --python "%OPENXSI_ROOT%bootstrap.py" -- %*
 exit /b 0
 
 :missing_files
