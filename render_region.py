@@ -8,27 +8,45 @@ Matches rendering_PreviewingInteractivelywiththeRenderRegion.htm:
     * RMB click inside region: Refresh the Render Region
     * Esc: Deactivate the Render Region Tool (leaving the region rendered in viewport)
 - Shift+Q: Hide / Unhide (toggle) the Render Region in the viewport under the pointer
+- Camera View Render Region: True Softimage in-viewport composited Cycles GPU region!
+    * Keeps the 3D viewport in crisp wireframe/shaded mode with ZERO black box and ZERO
+      wireframe clutter over the rendered pixels.
+    * Runs the exact same Cycles GPU + Redshift Matte Shadow/Reflection/Rotoscope pipeline
+      as Render > Preview & final render, cropped strictly to the region (use_crop_to_border)
+      in a non-blocking background worker, with live stage reveal and instant interrupt on edit.
+    * Displays exact RGBA pixels directly inside the yellow box via GPUTexture with all 6
+      Softimage Display Modes (Alpha-blended RGB, RGB Only, Alpha, Red, Green, Blue) and
+      Ctrl+Hover live RGBA color value readout!
+- Perspective / Ortho View Render Region: Live native Cycles GPU viewport Render Border
+  with Alpha-blended RGB transparency support.
 - Yellow bounding border (drag border to Move) + 8 blue square handles (corners & mid-edges to Resize)
 - Upper-left Softimage controls: [▾] Options/Context Menu triangle + [×] Hide button
-- Right-border blue Max Samples / Accuracy slider handle (drag vertically to adjust Cycles preview samples)
-- Right-click on border or click [▾]: Full Softimage Render Region menu
-  (Refresh, Refresh Mode, Display, Track Selection, Render Selection Only, Options..., Save As..., Hide, Close)
-- Live Track Selection (keeps the region framed around the selected object as you select/move/scrub)
-- Live Render Region Options PPG (Use Current Pass Options, Refresh Mode, Display, Track Selection,
-  Render Selection Only, Viewport Samples, Denoising, Max Bounces, Region Bounds)
+- Right-border blue Max Samples / Accuracy slider handle
+- Live Track Selection, Render Selection Only, Refresh Mode (Interactive / Camera, Time & Region State / Manual),
+  Save As..., and Render Region Options PPG.
 """
+import json
 import math
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
 import bpy
 import blf
 import gpu
+import numpy as np
+from bpy.app.handlers import persistent
 from gpu_extras.batch import batch_for_shader
 from mathutils import Vector
 
 import layout_state
 import softimage_ppg as ppg
 
-# Maps space.as_pointer() -> dict(prev_shading, bounds, hidden, area_ptr, win_ptr,
-#   refresh_mode, display_mode, track_selection, render_sel_only, use_pass_opts, hidden_objs)
+# Maps space.as_pointer() -> region state dict
 ACTIVE_REGIONS = {}
 SAVED_BOUNDS = {}
 DRAW_HANDLE = None
@@ -39,6 +57,10 @@ _DRAG_PREVIEW = None  # (space_ptr, x0, y0, x1, y1)
 _TRACK_TIMER_ON = False
 _MENU_TARGET_PTR = 0
 _TOOL_ACTIVE = False
+_IMG_SHADER = None
+_SAVING_SNAPSHOT = False
+_IGNORE_DEPSGRAPH_UNTIL = 0.0
+_HOVER_RGBA = None  # (space_ptr, mx, my, r, g, b, a) when Ctrl is held over region
 
 REFRESH_MODES = (
     ('INTERACTIVE', 'Interactive'),
@@ -53,6 +75,7 @@ DISPLAY_MODES = (
     ('GREEN', 'Green'),
     ('BLUE', 'Blue'),
 )
+_DISPLAY_MODE_INDEX = {k: i for i, (k, _) in enumerate(DISPLAY_MODES)}
 
 
 def _clamp_bounds(min_x, min_y, max_x, max_y):
@@ -68,52 +91,396 @@ def _region_pixel_rect(region, bounds):
     return (bounds[0] * w, bounds[1] * h, bounds[2] * w, bounds[3] * h)
 
 
-def _sync_camera_render_border(context, area, space, bounds, enable):
-    scene = context.scene
+def _camera_frame_rect(scene, area, space):
+    """Return (cx0, cy0, cx1, cy1) in region pixel coordinates for Camera view, or None."""
     rv = getattr(space, 'region_3d', None)
     if not rv or rv.view_perspective != 'CAMERA':
-        return
-    if not enable:
-        scene.render.use_border = False
-        return
+        return None
     region = next((r for r in area.regions if r.type == 'WINDOW'), None)
     cam = (space.camera if space.use_local_camera else scene.camera)
     if not region or not cam or cam.type != 'CAMERA':
-        return
+        return None
     try:
         from bpy_extras.view3d_utils import location_3d_to_region_2d
         pts = [location_3d_to_region_2d(region, rv, cam.matrix_world @ v) for v in cam.data.view_frame(scene=scene)]
         if any(p is None for p in pts):
-            return
-        cx0 = min(p.x for p in pts); cx1 = max(p.x for p in pts)
-        cy0 = min(p.y for p in pts); cy1 = max(p.y for p in pts)
-        cw = max(1.0, cx1 - cx0); ch = max(1.0, cy1 - cy0)
-        x0, y0, x1, y1 = _region_pixel_rect(region, bounds)
-        b_min_x = max(0.0, min(0.98, (x0 - cx0) / cw))
-        b_max_x = max(b_min_x + 0.02, min(1.0, (x1 - cx0) / cw))
-        b_min_y = max(0.0, min(0.98, (y0 - cy0) / ch))
-        b_max_y = max(b_min_y + 0.02, min(1.0, (y1 - cy0) / ch))
-        scene.render.use_border = True
-        scene.render.use_crop_to_border = False
-        scene.render.border_min_x = b_min_x
-        scene.render.border_max_x = b_max_x
-        scene.render.border_min_y = b_min_y
-        scene.render.border_max_y = b_max_y
+            return None
+        cx0, cx1 = min(p.x for p in pts), max(p.x for p in pts)
+        cy0, cy1 = min(p.y for p in pts), max(p.y for p in pts)
+        if cx1 - cx0 < 4.0 or cy1 - cy0 < 4.0:
+            return None
+        return (cx0, cy0, cx1, cy1)
     except Exception:
-        pass
+        return None
 
 
-def _apply_region_to_space(context, space, bounds, area=None, info=None):
+def _camera_border_for_bounds(scene, area, space, bounds):
+    """Intersect region bounds with Camera frame. Returns (b_min_x, b_min_y, b_max_x, b_max_y, ix0, iy0, ix1, iy1) or None."""
+    cframe = _camera_frame_rect(scene, area, space)
+    if cframe is None:
+        return None
+    region = next((r for r in area.regions if r.type == 'WINDOW'), None)
+    if not region:
+        return None
+    cx0, cy0, cx1, cy1 = cframe
+    x0, y0, x1, y1 = _region_pixel_rect(region, bounds)
+    ix0, iy0 = max(x0, cx0), max(y0, cy0)
+    ix1, iy1 = min(x1, cx1), min(y1, cy1)
+    if ix1 - ix0 < 4.0 or iy1 - iy0 < 4.0:
+        return None
+    cw, ch = max(1.0, cx1 - cx0), max(1.0, cy1 - cy0)
+    bmin_x = max(0.0, min(0.98, (ix0 - cx0) / cw))
+    bmax_x = max(bmin_x + 0.02, min(1.0, (ix1 - cx0) / cw))
+    bmin_y = max(0.0, min(0.98, (iy0 - cy0) / ch))
+    bmax_y = max(bmin_y + 0.02, min(1.0, (iy1 - cy0) / ch))
+    return (bmin_x, bmin_y, bmax_x, bmax_y, ix0, iy0, ix1, iy1)
+
+
+def _uses_composited_camera_mode(scene, space):
+    rv = getattr(space, 'region_3d', None)
+    if not rv or rv.view_perspective != 'CAMERA':
+        return False
+    cam = (space.camera if space.use_local_camera else scene.camera)
+    return bool(cam and cam.type == 'CAMERA')
+
+
+def _get_image_shader():
+    global _IMG_SHADER
+    if _IMG_SHADER is None:
+        interface = gpu.types.GPUStageInterfaceInfo('openxsi_rr_if')
+        interface.smooth('VEC2', 'uv')
+        info = gpu.types.GPUShaderCreateInfo()
+        info.push_constant('MAT4', 'mvp')
+        info.push_constant('INT', 'display_mode')
+        info.sampler(0, 'FLOAT_2D', 'img_tex')
+        info.vertex_in(0, 'VEC2', 'pos')
+        info.vertex_in(1, 'VEC2', 'texCoord')
+        info.vertex_out(interface)
+        info.fragment_out(0, 'VEC4', 'fragColor')
+        info.vertex_source('void main(){ uv = texCoord; gl_Position = mvp * vec4(pos, 0.0, 1.0); }')
+        info.fragment_source('''
+            vec3 srgb_to_lin(vec3 s) {
+                return mix(s / 12.92, pow(max((s + 0.055) / 1.055, vec3(0.0)), vec3(2.4)), greaterThan(s, vec3(0.04045)));
+            }
+            void main(){
+                vec4 c = texture(img_tex, uv);
+                vec3 lin = srgb_to_lin(c.rgb);
+                if (display_mode == 0) {
+                    fragColor = vec4(lin, c.a);
+                } else if (display_mode == 1) {
+                    fragColor = vec4(lin, 1.0);
+                } else if (display_mode == 2) {
+                    fragColor = vec4(vec3(c.a), 1.0);
+                } else if (display_mode == 3) {
+                    fragColor = vec4(lin.r, 0.0, 0.0, 1.0);
+                } else if (display_mode == 4) {
+                    fragColor = vec4(0.0, lin.g, 0.0, 1.0);
+                } else {
+                    fragColor = vec4(0.0, 0.0, lin.b, 1.0);
+                }
+            }
+        ''')
+        _IMG_SHADER = gpu.shader.create_from_info(info)
+    return _IMG_SHADER
+
+
+def _cancel_job(info):
+    if not info:
+        return
+    job = info.pop('job', None)
+    if job is not None:
+        job['cancelled'] = True
+        proc = job.get('proc')
+        if proc is not None and proc.poll() is None:
+            try:
+                proc.terminate()
+            except Exception:
+                pass
+        td = job.get('tmp_dir')
+        if td:
+            shutil.rmtree(td, ignore_errors=True)
+    info['rendering'] = False
+
+
+def _load_texture_into_info(info, png_path, cam_border):
+    """Load cropped region PNG as Raw sRGB into GPUTexture + numpy pixel cache."""
+    global _SAVING_SNAPSHOT, _IGNORE_DEPSGRAPH_UNTIL
+    p = Path(png_path)
+    if not p.is_file():
+        return False
+    im = None
+    _SAVING_SNAPSHOT = True
+    try:
+        im = bpy.data.images.load(str(p), check_existing=False)
+        im.colorspace_settings.name = 'Non-Color'
+        w, h = int(im.size[0]), int(im.size[1])
+        if w < 1 or h < 1:
+            return False
+        arr = np.array(im.pixels[:], dtype=np.float32).reshape(h, w, 4)
+        flat = arr.ravel()
+        buf = gpu.types.Buffer('FLOAT', len(flat), flat)
+        tex = gpu.types.GPUTexture((w, h), format='RGBA8', data=buf)
+        info['texture'] = tex
+        info['tex_size'] = (w, h)
+        info['pixels'] = arr
+        info['tex_border'] = cam_border[:4]
+        info['last_png'] = str(p)
+        return True
+    except Exception:
+        return False
+    finally:
+        if im is not None:
+            try:
+                bpy.data.images.remove(im)
+            except Exception:
+                pass
+        _SAVING_SNAPSHOT = False
+        _IGNORE_DEPSGRAPH_UNTIL = time.monotonic() + 0.6
+
+
+def _start_camera_region_render(context, area, info):
+    """Launch non-blocking background Cycles GPU worker cropped strictly to the yellow Render Region."""
+    global _SAVING_SNAPSHOT, _IGNORE_DEPSGRAPH_UNTIL
+    space = area.spaces.active
+    scene = context.scene
+    cb = _camera_border_for_bounds(scene, area, space, info['bounds'])
+    if cb is None:
+        return
+    bmin_x, bmin_y, bmax_x, bmax_y, ix0, iy0, ix1, iy1 = cb
+    cframe = _camera_frame_rect(scene, area, space)
+    if cframe is None:
+        return
+
+    _cancel_job(info)
+
+    # Target viewport pixel dimensions for sharp 1:1 display and blazing-fast turnaround!
+    cw_px = max(64, int(round(cframe[2] - cframe[0])))
+    ch_px = max(64, int(round(cframe[3] - cframe[1])))
+    full_w = min(int(scene.render.resolution_x), max(320, cw_px))
+    aspect = float(scene.render.resolution_y) / max(1.0, float(scene.render.resolution_x))
+    full_h = max(180, int(round(full_w * aspect)))
+    samples = max(1, min(128, int(scene.cycles.preview_samples or 16)))
+
+    tmp_dir = Path(tempfile.mkdtemp(prefix='openxsi_rreg_'))
+    snap_blend = tmp_dir / 'region_snap.blend'
+    out_png = tmp_dir / 'region_out.png'
+    stage_png = tmp_dir / 'region_stage.png'
+    result_json = tmp_dir / 'result.json'
+    worker_py = tmp_dir / 'worker.py'
+
+    try:
+        import render_preview as _rp
+        has_matte = _rp._should_auto_matte_preview(scene)
+    except Exception:
+        has_matte = False
+
+    cam = (space.camera if space.use_local_camera else scene.camera)
+    sel_names = [o.name for o in context.selected_objects] if info.get('render_sel_only') else []
+    use_roto = True
+    transparent_film = (info.get('display_mode', 'ALPHA_RGB') != 'RGB')
+
+    _SAVING_SNAPSHOT = True
+    prev_cam = scene.camera
+    try:
+        if cam and cam != scene.camera:
+            scene.camera = cam
+        bpy.ops.wm.save_as_mainfile(filepath=str(snap_blend), copy=True)
+    except Exception:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        return
+    finally:
+        if cam and prev_cam != scene.camera:
+            scene.camera = prev_cam
+        _SAVING_SNAPSHOT = False
+        _IGNORE_DEPSGRAPH_UNTIL = time.monotonic() + 0.6
+
+    overlay_dir = str(Path(__file__).resolve().parent)
+    base_dir = str(Path(__file__).resolve().parent / 'base')
+    cfg = dict(
+        overlay_dir=overlay_dir,
+        base_dir=base_dir,
+        out_png=str(out_png),
+        stage_png=str(stage_png),
+        result_json=str(result_json),
+        full_w=full_w,
+        full_h=full_h,
+        samples=samples,
+        bmin_x=bmin_x, bmin_y=bmin_y, bmax_x=bmax_x, bmax_y=bmax_y,
+        has_matte=has_matte,
+        use_roto=use_roto,
+        transparent_film=transparent_film,
+        sel_names=sel_names,
+        frame=int(scene.frame_current),
+        denoise=bool(scene.cycles.use_preview_denoising),
+        max_bounces=int(scene.cycles.max_bounces),
+    )
+    cfg_path = tmp_dir / 'cfg.json'
+    cfg_path.write_text(json.dumps(cfg), encoding='utf-8')
+
+    worker_py.write_text(
+        "import json, sys, traceback\n"
+        "from pathlib import Path\n"
+        "import bpy\n"
+        f"cfg = json.loads(Path({str(cfg_path)!r}).read_text(encoding='utf-8'))\n"
+        "sys.path.insert(0, cfg['base_dir'])\n"
+        "sys.path.insert(0, cfg['overlay_dir'])\n"
+        "res = {'ok': False}\n"
+        "try:\n"
+        "    sc = bpy.context.scene\n"
+        "    sc.frame_set(cfg['frame'])\n"
+        "    sc.render.engine = 'CYCLES'\n"
+        "    try:\n"
+        "        import render_preview as rp\n"
+        "        rp.ensure_cycles_gpu(sc)\n"
+        "    except Exception:\n"
+        "        pass\n"
+        "    try:\n"
+        "        __import__('scn_materials').configure_lights(sc)\n"
+        "    except Exception:\n"
+        "        pass\n"
+        "    sc.render.resolution_x = cfg['full_w']\n"
+        "    sc.render.resolution_y = cfg['full_h']\n"
+        "    sc.render.resolution_percentage = 100\n"
+        "    sc.render.use_border = True\n"
+        "    sc.render.use_crop_to_border = True\n"
+        "    sc.render.border_min_x = cfg['bmin_x']\n"
+        "    sc.render.border_min_y = cfg['bmin_y']\n"
+        "    sc.render.border_max_x = cfg['bmax_x']\n"
+        "    sc.render.border_max_y = cfg['bmax_y']\n"
+        "    sc.cycles.samples = cfg['samples']\n"
+        "    sc.cycles.use_denoising = cfg['denoise']\n"
+        "    sc.cycles.max_bounces = cfg['max_bounces']\n"
+        "    if cfg['sel_names']:\n"
+        "        sel_set = set(cfg['sel_names'])\n"
+        "        for o in sc.objects:\n"
+        "            if o.type in {'MESH','CURVE','SURFACE','META','FONT','VOLUME'} and o.name not in sel_set:\n"
+        "                if not (o.get('openxsi_rs_matte') or o.get('openxsi_shadow_catcher')):\n"
+        "                    o.hide_render = True\n"
+        "    if cfg['has_matte']:\n"
+        "        import redshift_matte_ppg as rmp\n"
+        "        rmp.render_matte_composite(\n"
+        "            bpy.context, output_path=cfg['out_png'],\n"
+        "            use_roto_bg=cfg['use_roto'], samples=cfg['samples'],\n"
+        "            stage_preview_path=cfg['stage_png'],\n"
+        "        )\n"
+        "    else:\n"
+        "        sc.render.film_transparent = cfg['transparent_film']\n"
+        "        sc.render.image_settings.file_format = 'PNG'\n"
+        "        sc.render.image_settings.color_mode = 'RGBA'\n"
+        "        sc.render.filepath = cfg['out_png']\n"
+        "        bpy.ops.render.render(write_still=True)\n"
+        "    res = {'ok': True}\n"
+        "except Exception as err:\n"
+        "    res = {'ok': False, 'error': str(err), 'tb': traceback.format_exc()}\n"
+        "Path(cfg['result_json']).write_text(json.dumps(res), encoding='utf-8')\n",
+        encoding='utf-8',
+    )
+
+    creationflags = 0x08000000 if sys.platform == 'win32' else 0
+    proc = subprocess.Popen(
+        [bpy.app.binary_path, '--background', '--factory-startup', str(snap_blend), '--python', str(worker_py)],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+        creationflags=creationflags,
+    )
+    job = {
+        'proc': proc,
+        'tmp_dir': tmp_dir,
+        'out_png': out_png,
+        'stage_png': stage_png,
+        'result_json': result_json,
+        'cam_border': cb,
+        'started': time.monotonic(),
+        'last_stage_mtime': 0.0,
+        'cancelled': False,
+    }
+    info['job'] = job
+    info['rendering'] = True
+    ptr = space.as_pointer()
+    area.tag_redraw()
+
+    def _poll():
+        cur_info = ACTIVE_REGIONS.get(ptr)
+        if job['cancelled'] or cur_info is not info or info.get('job') is not job:
+            return None
+        # Find live area for redraw
+        live_area = None
+        for w in bpy.context.window_manager.windows:
+            for a in w.screen.areas:
+                if a.type == 'VIEW_3D' and a.spaces.active.as_pointer() == ptr:
+                    live_area = a
+                    break
+            if live_area:
+                break
+        if live_area is None:
+            _cancel_job(info)
+            return None
+
+        if proc.poll() is None:
+            try:
+                if stage_png.is_file():
+                    mt = stage_png.stat().st_mtime
+                    if mt > job['last_stage_mtime']:
+                        job['last_stage_mtime'] = mt
+                        _load_texture_into_info(info, stage_png, cb)
+            except OSError:
+                pass
+            live_area.tag_redraw()
+            return 0.15
+
+        info['rendering'] = False
+        info['job'] = None
+        ok = False
+        try:
+            if result_json.is_file():
+                rd = json.loads(result_json.read_text(encoding='utf-8'))
+                ok = bool(rd.get('ok'))
+        except Exception:
+            pass
+        if ok and out_png.is_file():
+            # Keep a stable copy of the final PNG for Save As...
+            keep_dir = Path(tempfile.gettempdir()) / 'openxsi_render_region_cache'
+            keep_dir.mkdir(parents=True, exist_ok=True)
+            keep_png = keep_dir / f'region_{ptr}.png'
+            try:
+                shutil.copy2(out_png, keep_png)
+                _load_texture_into_info(info, keep_png, cb)
+            except Exception:
+                _load_texture_into_info(info, out_png, cb)
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        live_area.tag_redraw()
+        return None
+
+    bpy.app.timers.register(_poll, first_interval=0.15)
+
+
+def _apply_region_to_space(context, space, bounds, area=None, info=None, trigger_render=True):
     min_x, min_y, max_x, max_y = _clamp_bounds(*bounds)
+    scene = context.scene
+
+    if area is not None and _uses_composited_camera_mode(scene, space):
+        # True Softimage Camera Render Region: keep viewport crisp & responsive, render exact cropped region async!
+        if info is not None:
+            info['mode'] = 'COMPOSITED'
+            info['bounds'] = (min_x, min_y, max_x, max_y)
+            # Keep viewport out of Blender's broken black-box RENDERED override
+            if space.use_render_border and space.shading.type == 'RENDERED':
+                space.use_render_border = False
+                space.shading.type = info.get('prev_shading', 'WIREFRAME')
+            if trigger_render:
+                _start_camera_region_render(context, area, info)
+        return (min_x, min_y, max_x, max_y)
+
+    # Non-Camera views (Persp / Top / Front / Right): live Cycles GPU viewport render border!
+    if info is not None:
+        info['mode'] = 'VIEWPORT'
+        if 'prev_film_transparent' not in info:
+            info['prev_film_transparent'] = bool(scene.render.film_transparent)
     space.use_render_border = True
     space.render_border_min_x = min_x
     space.render_border_min_y = min_y
     space.render_border_max_x = max_x
     space.render_border_max_y = max_y
-    if area is not None:
-        _sync_camera_render_border(context, area, space, (min_x, min_y, max_x, max_y), True)
-
-    scene = context.scene
     if scene.render.engine != 'CYCLES':
         scene.render.engine = 'CYCLES'
     try:
@@ -124,22 +491,8 @@ def _apply_region_to_space(context, space, bounds, area=None, info=None):
         scene.cycles.use_preview_denoising = True
     except Exception:
         pass
-
-    # Display mode: Alpha-blended RGB uses transparent film when possible; RGB Only uses opaque background
-    if info is not None:
-        dm = info.get('display_mode', 'RGB')
-        if dm == 'ALPHA_RGB':
-            scene.render.film_transparent = True
-        elif dm == 'RGB':
-            scene.render.film_transparent = False
-        # Sync Cycles render-pass view when inspecting Alpha
-        try:
-            if hasattr(space.shading, 'cycles'):
-                space.shading.cycles.render_pass = 'COMBINED'
-        except Exception:
-            pass
-
-    # Keep overlays ON so geometry outside the region stays visible and selectable!
+    dm = (info.get('display_mode', 'ALPHA_RGB') if info else 'ALPHA_RGB')
+    scene.render.film_transparent = (dm != 'RGB')
     space.overlay.show_overlays = True
     if space.shading.type != 'RENDERED':
         space.shading.type = 'RENDERED'
@@ -147,7 +500,6 @@ def _apply_region_to_space(context, space, bounds, area=None, info=None):
 
 
 def _restore_selection_only(context, info):
-    """Restore any objects temporarily hidden by Render Selection Only."""
     hidden_names = info.pop('hidden_objs', None)
     if not hidden_names:
         return
@@ -163,7 +515,7 @@ def _restore_selection_only(context, info):
 
 def _apply_selection_only(context, info):
     _restore_selection_only(context, info)
-    if not info.get('render_sel_only', False):
+    if not info.get('render_sel_only', False) or info.get('mode') == 'COMPOSITED':
         return
     sel = set(context.selected_objects)
     if not sel:
@@ -188,7 +540,6 @@ def _ensure_track_timer():
 
 
 def _selection_screen_bounds(context, area):
-    """Project active/selected object(s) bounding box to normalized [0..1] viewport bounds."""
     region = next((r for r in area.regions if r.type == 'WINDOW'), None)
     rv = area.spaces.active.region_3d
     if not region or not rv:
@@ -219,6 +570,7 @@ def _track_selection_tick():
         ctx = bpy.context
         if not ctx or not ctx.window_manager:
             return 0.3
+        now = time.monotonic()
         any_live = False
         for ptr, info in list(ACTIVE_REGIONS.items()):
             area = None
@@ -231,23 +583,26 @@ def _track_selection_tick():
                 if area:
                     break
             if area is None:
+                _cancel_job(info)
                 ACTIVE_REGIONS.pop(ptr, None)
                 continue
             any_live = True
             if info.get('hidden'):
                 continue
             space = area.spaces.active
-            # Keep Camera view border synchronized whenever viewport resizes/zooms
-            if space.region_3d.view_perspective == 'CAMERA':
+            # Debounced auto-refresh trigger for Composited Camera Render Regions
+            dirty_at = info.get('dirty_at', 0.0)
+            if dirty_at and now >= dirty_at and info.get('mode') == 'COMPOSITED':
+                info['dirty_at'] = 0.0
                 with ctx.temp_override(window=win, screen=win.screen, area=area):
-                    _sync_camera_render_border(bpy.context, area, space, info['bounds'], True)
-            # Track Selection: follow selected object(s) automatically
+                    _start_camera_region_render(bpy.context, area, info)
+            # Track Selection
             if info.get('track_selection') or bool(ctx.scene.get('openxsi_region_track_selection', False)):
                 with ctx.temp_override(window=win, screen=win.screen, area=area):
                     nb = _selection_screen_bounds(bpy.context, area)
                     if nb is not None:
                         old = info['bounds']
-                        if max(abs(a - b) for a, b in zip(nb, old)) > 0.008:
+                        if max(abs(a - b) for a, b in zip(nb, old)) > 0.012:
                             nb = _apply_region_to_space(bpy.context, space, nb, area=area, info=info)
                             info['bounds'] = nb
                             SAVED_BOUNDS[ptr] = nb
@@ -257,7 +612,48 @@ def _track_selection_tick():
             return None
     except Exception:
         pass
-    return 0.25
+    return 0.2
+
+
+def _schedule_refresh(reason='SCENE'):
+    """Mark visible composited regions dirty for debounced auto-refresh (respecting Refresh Mode)."""
+    if not ACTIVE_REGIONS or _SAVING_SNAPSHOT or time.monotonic() < _IGNORE_DEPSGRAPH_UNTIL:
+        return
+    now = time.monotonic()
+    for info in ACTIVE_REGIONS.values():
+        if info.get('hidden') or info.get('mode') != 'COMPOSITED':
+            continue
+        rm = info.get('refresh_mode', 'INTERACTIVE')
+        if rm == 'MANUAL':
+            continue
+        if rm == 'CAM_TIME_STATE' and reason == 'SCENE':
+            continue
+        info['dirty_at'] = now + 0.35
+    _ensure_track_timer()
+
+
+@persistent
+def _on_depsgraph_update(scene, depsgraph=None):
+    if _SAVING_SNAPSHOT or not ACTIVE_REGIONS or time.monotonic() < _IGNORE_DEPSGRAPH_UNTIL:
+        return
+    if depsgraph is not None:
+        # Ignore pure UI / image datablock churn; only refresh on actual scene/object/material/light/world changes
+        meaningful = False
+        for upd in depsgraph.updates:
+            id_obj = getattr(upd, 'id', None)
+            if isinstance(id_obj, (bpy.types.Object, bpy.types.Material, bpy.types.Light, bpy.types.World, bpy.types.Camera, bpy.types.Mesh, bpy.types.NodeTree)):
+                meaningful = True
+                break
+        if not meaningful:
+            return
+    _schedule_refresh('SCENE')
+
+
+@persistent
+def _on_frame_change(scene, depsgraph=None):
+    if _SAVING_SNAPSHOT or not ACTIVE_REGIONS:
+        return
+    _schedule_refresh('TIME')
 
 
 def _enable_region(context, area, bounds=None):
@@ -274,16 +670,21 @@ def _enable_region(context, area, bounds=None):
             'area_ptr': area.as_pointer(),
             'win_ptr': context.window.as_pointer() if context.window else 0,
             'refresh_mode': context.scene.get('openxsi_region_refresh_mode', 'INTERACTIVE'),
-            'display_mode': context.scene.get('openxsi_region_display_mode', 'RGB'),
+            'display_mode': context.scene.get('openxsi_region_display_mode', 'ALPHA_RGB'),
             'track_selection': bool(context.scene.get('openxsi_region_track_selection', False)),
             'render_sel_only': False,
             'use_pass_opts': True,
+            'mode': 'COMPOSITED' if _uses_composited_camera_mode(context.scene, space) else 'VIEWPORT',
+            'texture': None,
+            'pixels': None,
+            'rendering': False,
+            'dirty_at': 0.0,
         }
         ACTIVE_REGIONS[ptr] = info
     else:
         info['hidden'] = False
         b = bounds or info['bounds']
-    b = _apply_region_to_space(context, space, b, area=area, info=info)
+    b = _apply_region_to_space(context, space, b, area=area, info=info, trigger_render=True)
     info['bounds'] = b
     SAVED_BOUNDS[ptr] = b
     _apply_selection_only(context, info)
@@ -292,7 +693,6 @@ def _enable_region(context, area, bounds=None):
 
 
 def _hide_region(context, area):
-    """Hide region (Shift+Q or [×]) while preserving its box and settings for unhiding."""
     space = area.spaces.active
     ptr = space.as_pointer()
     info = ACTIVE_REGIONS.get(ptr)
@@ -302,26 +702,31 @@ def _hide_region(context, area):
             space.shading.type = 'WIREFRAME'
             area.tag_redraw()
         return
+    _cancel_job(info)
     SAVED_BOUNDS[ptr] = info['bounds']
     info['hidden'] = True
     _restore_selection_only(context, info)
-    space.use_render_border = False
-    _sync_camera_render_border(context, area, space, (0, 0, 1, 1), False)
-    space.shading.type = info.get('prev_shading', 'WIREFRAME')
+    if info.get('mode') == 'VIEWPORT':
+        space.use_render_border = False
+        space.shading.type = info.get('prev_shading', 'WIREFRAME')
+        if 'prev_film_transparent' in info:
+            context.scene.render.film_transparent = info['prev_film_transparent']
     area.tag_redraw()
 
 
 def _close_region(context, area):
-    """Close / delete region completely (clicking in view with Q tool or Close Region)."""
     space = area.spaces.active
     ptr = space.as_pointer()
     info = ACTIVE_REGIONS.pop(ptr, None)
     if info is not None:
+        _cancel_job(info)
         SAVED_BOUNDS[ptr] = info['bounds']
         _restore_selection_only(context, info)
-        space.use_render_border = False
-        _sync_camera_render_border(context, area, space, (0, 0, 1, 1), False)
-        space.shading.type = info.get('prev_shading', 'WIREFRAME')
+        if info.get('mode') == 'VIEWPORT':
+            space.use_render_border = False
+            space.shading.type = info.get('prev_shading', 'WIREFRAME')
+            if 'prev_film_transparent' in info:
+                context.scene.render.film_transparent = info['prev_film_transparent']
     elif space.use_render_border and space.shading.type == 'RENDERED':
         space.use_render_border = False
         space.shading.type = 'WIREFRAME'
@@ -334,19 +739,20 @@ def _refresh_region(context, area):
     info = ACTIVE_REGIONS.get(ptr)
     if info is None or info.get('hidden'):
         return
-    _apply_region_to_space(context, space, info['bounds'], area=area, info=info)
-    if space.shading.type == 'RENDERED':
-        space.shading.type = 'SOLID'
-        space.shading.type = 'RENDERED'
+    if info.get('mode') == 'COMPOSITED':
+        _start_camera_region_render(context, area, info)
+    else:
+        _apply_region_to_space(context, space, info['bounds'], area=area, info=info)
+        if space.shading.type == 'RENDERED':
+            space.shading.type = 'SOLID'
+            space.shading.type = 'RENDERED'
     area.tag_redraw()
 
 
 def _handle_rects(x0, y0, x1, y1, scale):
-    """Softimage 8 blue square resize handles (4 corners + 4 mid-edges) + upper-left [▾] & [×] + right sample bar."""
     hs = 4.0 * scale
     mx = (x0 + x1) * 0.5
     my = (y0 + y1) * 0.5
-    # (name, cx, cy, edges_mask=(left, bottom, right, top))
     handles = [
         ('BL', x0, y0, (True, True, False, False)),
         ('BR', x1, y0, (False, True, True, False)),
@@ -357,13 +763,11 @@ def _handle_rects(x0, y0, x1, y1, scale):
         ('L', x0, my, (True, False, False, False)),
         ('R', x1, my, (False, False, True, False)),
     ]
-    # Upper-left Softimage controls: [▾] triangle menu & [×] hide button
     bs = 14.0 * scale
     top_btns = [
         ('MENU', x0 + 2 * scale, y1 + 2 * scale, x0 + 2 * scale + bs, y1 + 2 * scale + bs),
         ('HIDE', x0 + 4 * scale + bs, y1 + 2 * scale, x0 + 4 * scale + 2 * bs, y1 + 2 * scale + bs),
     ]
-    # Right-border blue Max Samples / Accuracy rectangle (Softimage right-side blue rectangle)
     sb_w = 7.0 * scale
     sb_h = min(54.0 * scale, max(20.0 * scale, (y1 - y0) * 0.35))
     sb_y0 = max(y0 + 8 * scale, my + 12 * scale)
@@ -423,18 +827,72 @@ def _draw_region_overlay():
         if info is not None:
             b = info['bounds']
             x0, y0, x1, y1 = _region_pixel_rect(region, b)
+
+            # 1. Draw the composited Cycles GPU + Redshift Matte texture right inside the yellow box!
+            tex = info.get('texture')
+            if info.get('mode') == 'COMPOSITED' and tex is not None:
+                cframe = _camera_frame_rect(ctx.scene, area, space)
+                tb = info.get('tex_border')
+                if cframe is not None and tb is not None:
+                    cx0, cy0, cx1, cy1 = cframe
+                    cw, ch = cx1 - cx0, cy1 - cy0
+                    tx0 = cx0 + tb[0] * cw
+                    ty0 = cy0 + tb[1] * ch
+                    tx1 = cx0 + tb[2] * cw
+                    ty1 = cy0 + tb[3] * ch
+                else:
+                    tx0, ty0, tx1, ty1 = x0, y0, x1, y1
+                img_sh = _get_image_shader()
+                dm_idx = _DISPLAY_MODE_INDEX.get(info.get('display_mode', 'ALPHA_RGB'), 0)
+                batch_img = batch_for_shader(
+                    img_sh, 'TRI_FAN',
+                    {
+                        'pos': [(tx0, ty0), (tx1, ty0), (tx1, ty1), (tx0, ty1)],
+                        'texCoord': [(0.0, 0.0), (1.0, 0.0), (1.0, 1.0), (0.0, 1.0)],
+                    },
+                )
+                img_sh.bind()
+                img_sh.uniform_float('mvp', gpu.matrix.get_projection_matrix() @ gpu.matrix.get_model_view_matrix())
+                img_sh.uniform_int('display_mode', dm_idx)
+                img_sh.uniform_sampler('img_tex', tex)
+                batch_img.draw(img_sh)
+
             hs, handles, top_btns, sample_bar = _handle_rects(x0, y0, x1, y1, scale)
 
-            # Softimage Render Region: dark shadow outline + iconic YELLOW border
+            # 2. Softimage iconic YELLOW border + dark outer hairline
             draw_outline(x0 - 1, y0 - 1, x1 + 1, y1 + 1, (0.06, 0.06, 0.06, 0.85), lw=2.0)
             draw_outline(x0, y0, x1, y1, (0.96, 0.88, 0.16, 0.98), lw=2.0)
 
-            # 8 Blue resizing handles on corners and mid-edges (exact Softimage styling)
+            # Subtle Softimage updating corner brackets while background render is refreshing
+            if info.get('rendering'):
+                blen = 12.0 * scale
+                gpu.state.line_width_set(2.0)
+                br_col = (0.98, 0.96, 0.42, 0.95)
+                for segs in (
+                    [(x0 + 4, y1 - 4 - blen), (x0 + 4, y1 - 4), (x0 + 4 + blen, y1 - 4)],
+                    [(x1 - 4 - blen, y1 - 4), (x1 - 4, y1 - 4), (x1 - 4, y1 - 4 - blen)],
+                    [(x0 + 4, y0 + 4 + blen), (x0 + 4, y0 + 4), (x0 + 4 + blen, y0 + 4)],
+                    [(x1 - 4 - blen, y0 + 4), (x1 - 4, y0 + 4), (x1 - 4, y0 + 4 + blen)],
+                ):
+                    bb = batch_for_shader(shader, 'LINE_STRIP', {'pos': segs})
+                    shader.bind()
+                    shader.uniform_float('color', br_col)
+                    bb.draw(shader)
+                # Tiny updating badge next to [▾][×]
+                badge_x = x0 + 36 * scale
+                badge_y = y1 + 2 * scale
+                draw_rect(badge_x, badge_y, badge_x + 76 * scale, badge_y + 14 * scale, (0.16, 0.22, 0.28, 0.86))
+                blf.size(0, 9.5 * scale)
+                blf.color(0, 0.96, 0.92, 0.38, 1.0)
+                blf.position(0, badge_x + 5 * scale, badge_y + 3 * scale, 0)
+                blf.draw(0, 'Rendering...')
+
+            # 3. 8 Blue resizing handles on corners and mid-edges
             for _name, hx, hy, _edges in handles:
                 draw_rect(hx - hs, hy - hs, hx + hs, hy + hs, (0.24, 0.54, 0.92, 0.96))
                 draw_outline(hx - hs, hy - hs, hx + hs, hy + hs, (0.08, 0.14, 0.24, 0.95), lw=1.0)
 
-            # Upper-left Softimage controls: [▾] menu triangle + [×] hide button
+            # 4. Upper-left Softimage controls: [▾] menu triangle + [×] hide button
             for aid, bx0, by0, bx1, by1 in top_btns:
                 draw_rect(bx0, by0, bx1, by1, (0.72, 0.71, 0.69, 0.94))
                 draw_outline(bx0, by0, bx1, by1, (0.16, 0.16, 0.16, 0.95), lw=1.0)
@@ -453,15 +911,29 @@ def _draw_region_overlay():
                         shader.uniform_float('color', (0.08, 0.08, 0.08, 1.0))
                         b_x.draw(shader)
 
-            # Right-edge blue Accuracy / Max Samples slider bar
+            # 5. Right-edge blue Accuracy / Max Samples slider bar
             if sample_bar is not None:
                 sx0, sy0, sx1, sy1 = sample_bar
                 draw_rect(sx0, sy0, sx1, sy1, (0.20, 0.26, 0.34, 0.88))
                 cur_s = max(1, min(128, int(ctx.scene.cycles.preview_samples or 32)))
-                frac = math.log2(cur_s) / 7.0  # 1..128 log scale
+                frac = math.log2(cur_s) / 7.0
                 fill_y = sy0 + max(2.0, (sy1 - sy0) * frac)
                 draw_rect(sx0 + 1, sy0 + 1, sx1 - 1, fill_y, (0.28, 0.62, 0.96, 0.96))
                 draw_outline(sx0, sy0, sx1, sy1, (0.08, 0.12, 0.18, 0.95), lw=1.0)
+
+            # 6. Ctrl+Hover live RGBA tooltip readout (from Softimage docs!)
+            if _HOVER_RGBA is not None and _HOVER_RGBA[0] == ptr:
+                _, hmx, hmy, rv_, gv_, bv_, av_ = _HOVER_RGBA
+                txt = f'R:{rv_:.3f}  G:{gv_:.3f}  B:{bv_:.3f}  A:{av_:.3f}'
+                blf.size(0, 10.0 * scale)
+                tw, th = blf.dimensions(0, txt)
+                tx = min(region.width - tw - 12 * scale, hmx + 14 * scale)
+                ty = min(region.height - th - 10 * scale, hmy + 14 * scale)
+                draw_rect(tx - 4 * scale, ty - 3 * scale, tx + tw + 6 * scale, ty + th + 4 * scale, (0.12, 0.12, 0.12, 0.90))
+                draw_outline(tx - 4 * scale, ty - 3 * scale, tx + tw + 6 * scale, ty + th + 4 * scale, (0.96, 0.88, 0.16, 0.9), lw=1.0)
+                blf.color(0, 0.96, 0.96, 0.96, 1.0)
+                blf.position(0, tx, ty, 0)
+                blf.draw(0, txt)
 
         if drag is not None:
             _, dx0, dy0, dx1, dy1 = drag
@@ -541,7 +1013,6 @@ class OPENXSI_OT_render_region_tool(bpy.types.Operator):
             return {'RUNNING_MODAL'}
 
         if event.type == 'MIDDLEMOUSE' and event.value == 'PRESS':
-            # Softimage: Middle-click in view while Region Tool is active hides/unhides region
             a, _ = self._find_view_under(context, event)
             if a:
                 ptr = a.spaces.active.as_pointer()
@@ -555,7 +1026,6 @@ class OPENXSI_OT_render_region_tool(bpy.types.Operator):
             return {'RUNNING_MODAL'}
 
         if event.type == 'RIGHTMOUSE' and event.value == 'PRESS':
-            # Softimage: Right-click in render region while Region Tool is active refreshes it
             a, reg = self._find_view_under(context, event)
             if a:
                 ptr = a.spaces.active.as_pointer()
@@ -606,7 +1076,6 @@ class OPENXSI_OT_render_region_tool(bpy.types.Operator):
                 _enable_region(context, self._area, bounds=b)
                 _notice(context, 'Render Region updated (Esc to exit Region Tool)')
             else:
-                # Softimage: click (no drag) in view closes/deletes the current render region
                 _close_region(context, self._area)
                 _notice(context, 'Render Region closed')
             self._area.tag_redraw()
@@ -636,6 +1105,49 @@ class OPENXSI_OT_render_region_toggle(bpy.types.Operator):
             _enable_region(context, area)
             _notice(context, 'Render Region shown (Shift+Q to hide, Q to redraw)')
         return {'FINISHED'}
+
+
+class OPENXSI_OT_render_region_hover(bpy.types.Operator):
+    """Ctrl+Hover RGBA pixel readout over a composited Render Region."""
+    bl_idname = 'openxsi.render_region_hover'
+    bl_label = 'Render Region RGBA Inspector'
+    bl_options = {'INTERNAL'}
+
+    @classmethod
+    def poll(cls, context):
+        return bool(ACTIVE_REGIONS and context.area and context.area.type == 'VIEW_3D' and context.region and context.region.type == 'WINDOW')
+
+    def invoke(self, context, event):
+        global _HOVER_RGBA
+        area = context.area
+        region = context.region
+        space = area.spaces.active
+        ptr = space.as_pointer()
+        info = ACTIVE_REGIONS.get(ptr)
+        prev = _HOVER_RGBA
+        nxt = None
+        if event.ctrl and info and not info.get('hidden') and info.get('pixels') is not None:
+            mx = event.mouse_x - region.x
+            my = event.mouse_y - region.y
+            cframe = _camera_frame_rect(context.scene, area, space)
+            tb = info.get('tex_border')
+            if cframe is not None and tb is not None:
+                cx0, cy0, cx1, cy1 = cframe
+                tx0 = cx0 + tb[0] * (cx1 - cx0)
+                ty0 = cy0 + tb[1] * (cy1 - cy0)
+                tx1 = cx0 + tb[2] * (cx1 - cx0)
+                ty1 = cy0 + tb[3] * (cy1 - cy0)
+                if tx0 <= mx <= tx1 and ty0 <= my <= ty1:
+                    arr = info['pixels']
+                    h, w = arr.shape[0], arr.shape[1]
+                    px = max(0, min(w - 1, int((mx - tx0) / max(1.0, tx1 - tx0) * w)))
+                    py = max(0, min(h - 1, int((my - ty0) / max(1.0, ty1 - ty0) * h)))
+                    r, g, b, a = arr[py, px]
+                    nxt = (ptr, mx, my, float(r), float(g), float(b), float(a))
+        if nxt != prev:
+            _HOVER_RGBA = nxt
+            area.tag_redraw()
+        return {'PASS_THROUGH'}
 
 
 class OPENXSI_OT_render_region_interact(bpy.types.Operator):
@@ -669,7 +1181,6 @@ class OPENXSI_OT_render_region_interact(bpy.types.Operator):
         x0, y0, x1, y1 = _region_pixel_rect(region, b)
         hs, handles, top_btns, sample_bar = _handle_rects(x0, y0, x1, y1, scale)
 
-        # Right-click on region border opens Softimage Render Region menu
         tol = 7.0 * scale
         near_l = abs(mx - x0) <= tol and (y0 - tol <= my <= y1 + tol)
         near_r = abs(mx - x1) <= tol and (y0 - tol <= my <= y1 + tol)
@@ -684,7 +1195,6 @@ class OPENXSI_OT_render_region_interact(bpy.types.Operator):
                 return {'FINISHED'}
             return {'PASS_THROUGH'}
 
-        # 1. Upper-left [▾] menu and [×] hide buttons
         for aid, bx0, by0, bx1, by1 in top_btns:
             if bx0 <= mx <= bx1 and by0 <= my <= by1:
                 if aid == 'HIDE':
@@ -696,7 +1206,6 @@ class OPENXSI_OT_render_region_interact(bpy.types.Operator):
                     bpy.ops.wm.call_menu('INVOKE_DEFAULT', name='OPENXSI_MT_render_region_menu')
                     return {'FINISHED'}
 
-        # 2. Right-edge blue Max Samples / Accuracy slider
         if sample_bar is not None:
             sx0, sy0, sx1, sy1 = sample_bar
             if sx0 - 2 * scale <= mx <= sx1 + 2 * scale and sy0 - 2 * scale <= my <= sy1 + 2 * scale:
@@ -709,7 +1218,6 @@ class OPENXSI_OT_render_region_interact(bpy.types.Operator):
                 context.window_manager.modal_handler_add(self)
                 return {'RUNNING_MODAL'}
 
-        # 3. 8 Blue square handles -> RESIZE
         htol = hs + 3.0 * scale
         for _name, hx, hy, edges in handles:
             if abs(mx - hx) <= htol and abs(my - hy) <= htol:
@@ -723,7 +1231,6 @@ class OPENXSI_OT_render_region_interact(bpy.types.Operator):
                 context.window_manager.modal_handler_add(self)
                 return {'RUNNING_MODAL'}
 
-        # 4. Yellow border (between blue handles) -> MOVE (matches Softimage docs!)
         if on_border:
             self._mode = 'MOVE'
             self._start_mouse = (mx, my)
@@ -748,13 +1255,17 @@ class OPENXSI_OT_render_region_interact(bpy.types.Operator):
     def modal(self, context, event):
         if event.type in {'ESC', 'RIGHTMOUSE'} or (event.type == 'LEFTMOUSE' and event.value == 'RELEASE'):
             context.window.cursor_modal_restore()
+            ptr = self._space.as_pointer()
+            info = ACTIVE_REGIONS.get(ptr)
             if event.type in {'ESC', 'RIGHTMOUSE'} and self._mode in {'MOVE', 'RESIZE'}:
-                ptr = self._space.as_pointer()
-                info = ACTIVE_REGIONS.get(ptr)
-                nb = _apply_region_to_space(context, self._space, self._start_bounds, area=self._area, info=info)
+                nb = _apply_region_to_space(context, self._space, self._start_bounds, area=self._area, info=info, trigger_render=False)
                 if info:
                     info['bounds'] = nb
-                self._area.tag_redraw()
+            elif info is not None and info.get('mode') == 'COMPOSITED':
+                # Refresh composited region cleanly on release (matches Softimage docs!)
+                if info.get('refresh_mode', 'INTERACTIVE') != 'MANUAL':
+                    _start_camera_region_render(context, self._area, info)
+            self._area.tag_redraw()
             return {'FINISHED'}
         if event.type == 'MOUSEMOVE':
             mx = event.mouse_x - self._region.x
@@ -781,12 +1292,40 @@ class OPENXSI_OT_render_region_interact(bpy.types.Operator):
                 nb = _clamp_bounds(nx0, ny0, nx1, ny1)
             ptr = self._space.as_pointer()
             info = ACTIVE_REGIONS.get(ptr)
-            nb = _apply_region_to_space(context, self._space, nb, area=self._area, info=info)
+            # While dragging, move box immediately without spawning a subprocess per pixel!
+            nb = _apply_region_to_space(context, self._space, nb, area=self._area, info=info, trigger_render=False)
             if info:
                 info['bounds'] = nb
             SAVED_BOUNDS[ptr] = nb
             self._area.tag_redraw()
         return {'RUNNING_MODAL'}
+
+
+class OPENXSI_OT_render_region_save(bpy.types.Operator):
+    """Save the rendered Render Region image directly to disk."""
+    bl_idname = 'openxsi.render_region_save'
+    bl_label = 'Save Render Region As'
+    filepath: bpy.props.StringProperty(subtype='FILE_PATH', default='render_region.png')
+
+    def invoke(self, context, event):
+        context.window_manager.fileselect_add(self)
+        return {'RUNNING_MODAL'}
+
+    def execute(self, context):
+        area = _resolve_target_area(context)
+        ptr = area.spaces.active.as_pointer() if area else 0
+        info = ACTIVE_REGIONS.get(ptr)
+        src = info.get('last_png') if info else None
+        if src and Path(src).is_file():
+            dst = Path(self.filepath)
+            if not dst.suffix:
+                dst = dst.with_suffix('.png')
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dst)
+            _notice(context, f'Saved Render Region: {dst.name}')
+            return {'FINISHED'}
+        self.report({'WARNING'}, 'No rendered region image cached yet')
+        return {'CANCELLED'}
 
 
 def _resolve_target_area(context, ptr_override=0):
@@ -864,7 +1403,9 @@ class OPENXSI_OT_render_region_action(bpy.types.Operator):
         elif act == 'SEL_ONLY' and info is not None:
             info['render_sel_only'] = not bool(info.get('render_sel_only', False))
             _apply_selection_only(context, info)
-            if area:
+            if info.get('mode') == 'COMPOSITED' and area:
+                _start_camera_region_render(context, area, info)
+            elif area:
                 area.tag_redraw()
             _notice(context, f'Render Selection Only: {"ON" if info["render_sel_only"] else "OFF"}')
         elif act == 'REFRESH_MODE':
@@ -874,16 +1415,20 @@ class OPENXSI_OT_render_region_action(bpy.types.Operator):
             context.scene['openxsi_region_refresh_mode'] = mode
             _notice(context, f'Render Region Refresh Mode: {dict(REFRESH_MODES).get(mode, mode)}')
         elif act == 'DISPLAY_MODE':
-            dm = self.value or 'RGB'
+            dm = self.value or 'ALPHA_RGB'
             if info is not None:
                 info['display_mode'] = dm
                 if area:
-                    _apply_region_to_space(context, area.spaces.active, info['bounds'], area=area, info=info)
+                    if info.get('mode') == 'VIEWPORT':
+                        _apply_region_to_space(context, area.spaces.active, info['bounds'], area=area, info=info)
                     area.tag_redraw()
             context.scene['openxsi_region_display_mode'] = dm
             _notice(context, f'Render Region Display: {dict(DISPLAY_MODES).get(dm, dm)}')
         elif act == 'SAVE':
-            bpy.ops.openxsi.pass_render('INVOKE_DEFAULT', animation=False, write_frame=False)
+            if info and info.get('last_png') and Path(info['last_png']).is_file():
+                bpy.ops.openxsi.render_region_save('INVOKE_DEFAULT')
+            else:
+                bpy.ops.openxsi.pass_render('INVOKE_DEFAULT', animation=False, write_frame=False)
         elif act == 'OPTIONS':
             bpy.ops.openxsi.render_region_options('INVOKE_DEFAULT', space_ptr=str(ptr))
         return {'FINISHED'}
@@ -908,7 +1453,7 @@ class OPENXSI_MT_render_region_display_mode(bpy.types.Menu):
     def draw(self, context):
         area = _resolve_target_area(context)
         ptr = area.spaces.active.as_pointer() if area else 0
-        cur = (ACTIVE_REGIONS.get(ptr) or {}).get('display_mode', context.scene.get('openxsi_region_display_mode', 'RGB'))
+        cur = (ACTIVE_REGIONS.get(ptr) or {}).get('display_mode', context.scene.get('openxsi_region_display_mode', 'ALPHA_RGB'))
         for key, lbl in DISPLAY_MODES:
             op = self.layout.operator('openxsi.render_region_action', text=lbl, icon='RADIOBUT_ON' if cur == key else 'RADIOBUT_OFF')
             op.action = 'DISPLAY_MODE'
@@ -970,7 +1515,7 @@ def _draw_region_ppg():
         rm_lbl = dict(REFRESH_MODES).get(info.get('refresh_mode', sc.get('openxsi_region_refresh_mode', 'INTERACTIVE')), 'Interactive')
         p.choice(ix, ry, iw, 'refresh_mode', 'Refresh Mode', rm_lbl, box_x=bx)
         ry += 23
-        dm_lbl = dict(DISPLAY_MODES).get(info.get('display_mode', sc.get('openxsi_region_display_mode', 'RGB')), 'RGB Only')
+        dm_lbl = dict(DISPLAY_MODES).get(info.get('display_mode', sc.get('openxsi_region_display_mode', 'ALPHA_RGB')), 'Alpha-blended RGB')
         p.choice(ix, ry, iw, 'display_mode', 'Display Mode', dm_lbl, box_x=bx)
         ry += 23
         p.slider(ix, ry, iw, 'samples', 'Max Samples (Accuracy)', float(sc.cycles.preview_samples), 1, 128, fmt='{:.0f}', box_x=bx)
@@ -1046,8 +1591,14 @@ class OPENXSI_OT_render_region_options(bpy.types.Operator):
         elif key in {'min_x', 'max_x', 'min_y', 'max_y'} and a_t:
             b = list(ACTIVE_REGIONS.get(sp_ptr, {}).get('bounds') or SAVED_BOUNDS.get(sp_ptr) or (0.18, 0.16, 0.82, 0.84))
             b[{'min_x': 0, 'min_y': 1, 'max_x': 2, 'max_y': 3}[key]] = float(val)
+            info = ACTIVE_REGIONS.get(sp_ptr)
             with context.temp_override(window=w_t, area=a_t):
-                _enable_region(bpy.context, a_t, bounds=tuple(b))
+                _apply_region_to_space(bpy.context, a_t.spaces.active, tuple(b), area=a_t, info=info, trigger_render=False)
+            if info:
+                info['bounds'] = _clamp_bounds(*b)
+                info['dirty_at'] = time.monotonic() + 0.35
+                _ensure_track_timer()
+            a_t.tag_redraw()
 
     def modal(self, context, event):
         win = next((w for w in context.window_manager.windows if w.as_pointer() == self._win_ptr), None)
@@ -1081,6 +1632,7 @@ class OPENXSI_OT_render_region_options(bpy.types.Operator):
             return {'RUNNING_MODAL'}
         if self._drag and event.type == 'LEFTMOUSE' and event.value == 'RELEASE':
             self._drag = None
+            _schedule_refresh('STATE')
             return {'RUNNING_MODAL'}
         if event.type == 'LEFTMOUSE' and event.value == 'PRESS' and painter:
             mx = event.mouse_x - painter.region.x
@@ -1102,8 +1654,9 @@ class OPENXSI_OT_render_region_options(bpy.types.Operator):
                         if info is not None:
                             info['display_mode'] = val
                             if a_t:
-                                with context.temp_override(window=w_t, area=a_t):
-                                    _apply_region_to_space(bpy.context, a_t.spaces.active, info['bounds'], area=a_t, info=info)
+                                if info.get('mode') == 'VIEWPORT':
+                                    with context.temp_override(window=w_t, area=a_t):
+                                        _apply_region_to_space(bpy.context, a_t.spaces.active, info['bounds'], area=a_t, info=info)
                                 a_t.tag_redraw()
                     st['popup'] = None
                     if area: area.tag_redraw()
@@ -1122,6 +1675,7 @@ class OPENXSI_OT_render_region_options(bpy.types.Operator):
                 elif kind == 'CHECK':
                     if key == 'denoise':
                         sc.cycles.use_preview_denoising = not bool(sc.cycles.use_preview_denoising)
+                        _schedule_refresh('STATE')
                     elif key == 'use_pass' and info is not None:
                         info['use_pass_opts'] = not bool(info.get('use_pass_opts', True))
                     elif key == 'track':
@@ -1132,7 +1686,11 @@ class OPENXSI_OT_render_region_options(bpy.types.Operator):
                     elif key == 'sel_only' and info is not None:
                         info['render_sel_only'] = not bool(info.get('render_sel_only', False))
                         _apply_selection_only(context, info)
-                        if a_t: a_t.tag_redraw()
+                        if info.get('mode') == 'COMPOSITED' and a_t:
+                            with context.temp_override(window=w_t, area=a_t):
+                                _start_camera_region_render(bpy.context, a_t, info)
+                        elif a_t:
+                            a_t.tag_redraw()
                 elif kind == 'SLIDER':
                     vmin, vmax = extra
                     lx = mx / painter.s
@@ -1163,7 +1721,9 @@ class OPENXSI_OT_render_region_options(bpy.types.Operator):
 _CLASSES = (
     OPENXSI_OT_render_region_tool,
     OPENXSI_OT_render_region_toggle,
+    OPENXSI_OT_render_region_hover,
     OPENXSI_OT_render_region_interact,
+    OPENXSI_OT_render_region_save,
     OPENXSI_OT_render_region_action,
     OPENXSI_MT_render_region_refresh_mode,
     OPENXSI_MT_render_region_display_mode,
@@ -1182,18 +1742,20 @@ def register():
             DRAW_HANDLE = bpy.types.SpaceView3D.draw_handler_add(_draw_region_overlay, (), 'WINDOW', 'POST_PIXEL')
         if PPG_DRAW_HANDLE is None:
             PPG_DRAW_HANDLE = bpy.types.SpaceView3D.draw_handler_add(_draw_region_ppg, (), 'WINDOW', 'POST_PIXEL')
+    if _on_depsgraph_update not in bpy.app.handlers.depsgraph_update_post:
+        bpy.app.handlers.depsgraph_update_post.append(_on_depsgraph_update)
+    if _on_frame_change not in bpy.app.handlers.frame_change_post:
+        bpy.app.handlers.frame_change_post.append(_on_frame_change)
     kc = bpy.context.window_manager.keyconfigs.addon
     if kc:
         for name, space in (('3D View', 'VIEW_3D'), ('Object Mode', 'EMPTY'), ('Mesh', 'EMPTY')):
             km = kc.keymaps.get(name) or kc.keymaps.new(name=name, space_type=space, region_type='WINDOW')
-            # Softimage exact shortcuts:
-            #   Q       = Activate Render Region Tool (drag to draw, click to close, Esc to exit)
-            #   Shift+Q = Hide / Unhide Render Region
             k1 = km.keymap_items.new('openxsi.render_region_draw', 'Q', 'PRESS', shift=False, ctrl=False, alt=False, head=True)
             k2 = km.keymap_items.new('openxsi.render_region_toggle', 'Q', 'PRESS', shift=True, ctrl=False, alt=False, head=True)
             k3 = km.keymap_items.new('openxsi.render_region_interact', 'LEFTMOUSE', 'PRESS', head=True)
             k4 = km.keymap_items.new('openxsi.render_region_interact', 'RIGHTMOUSE', 'PRESS', head=True)
-            KEYMAPS.extend([(km, k1), (km, k2), (km, k3), (km, k4)])
+            k5 = km.keymap_items.new('openxsi.render_region_hover', 'MOUSEMOVE', 'ANY', head=True)
+            KEYMAPS.extend([(km, k1), (km, k2), (km, k3), (km, k4), (km, k5)])
     try:
         import menu_system
         menu_system.COMMANDS['Render/Render/Regions/Region Tool'] = ('openxsi.render_region_draw', {})
@@ -1213,6 +1775,12 @@ def unregister():
     if bpy.app.timers.is_registered(_track_selection_tick):
         bpy.app.timers.unregister(_track_selection_tick)
     _TRACK_TIMER_ON = False
+    if _on_depsgraph_update in bpy.app.handlers.depsgraph_update_post:
+        bpy.app.handlers.depsgraph_update_post.remove(_on_depsgraph_update)
+    if _on_frame_change in bpy.app.handlers.frame_change_post:
+        bpy.app.handlers.frame_change_post.remove(_on_frame_change)
+    for info in list(ACTIVE_REGIONS.values()):
+        _cancel_job(info)
     for km, item in KEYMAPS:
         try:
             km.keymap_items.remove(item)

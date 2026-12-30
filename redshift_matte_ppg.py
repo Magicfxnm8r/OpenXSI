@@ -171,6 +171,27 @@ def render_matte_composite(context, output_path=None, use_roto_bg=True, samples=
             except Exception:
                 pass
 
+    def _crop_bg_for_border(bg_image, target_w, target_h):
+        """Return sRGB (target_h, target_w, 3) background plate aligned cleanly even when use_crop_to_border=True."""
+        r = context.scene.render
+        full_w = max(1, int(round(r.resolution_x * r.resolution_percentage / 100.0)))
+        full_h = max(1, int(round(r.resolution_y * r.resolution_percentage / 100.0)))
+        tb = bg_image.copy()
+        tb.colorspace_settings.name = 'Non-Color'
+        try:
+            if r.use_border and r.use_crop_to_border and (target_w < full_w or target_h < full_h):
+                if tb.size[0] != full_w or tb.size[1] != full_h:
+                    tb.scale(full_w, full_h)
+                full_arr = np.array(tb.pixels[:], dtype=np.float32).reshape(full_h, full_w, 4)[:, :, :3]
+                x0 = max(0, min(full_w - target_w, int(round(r.border_min_x * full_w))))
+                y0 = max(0, min(full_h - target_h, int(round(r.border_min_y * full_h))))
+                return full_arr[y0:y0 + target_h, x0:x0 + target_w, :].copy()
+            if tb.size[0] != target_w or tb.size[1] != target_h:
+                tb.scale(target_w, target_h)
+            return np.array(tb.pixels[:], dtype=np.float32).reshape(target_h, target_w, 4)[:, :, :3].copy()
+        finally:
+            bpy.data.images.remove(tb)
+
     def _emit_stage_preview(beauty_path, bg_image, shadow_path=None, sh_transp=0.3):
         """Write an instant intermediate preview (Beauty or Beauty+Shadows over plate) while later passes run."""
         if not stage_preview_path or not beauty_path.is_file():
@@ -184,12 +205,7 @@ def render_matte_composite(context, output_path=None, use_roto_bg=True, samples=
             fg_l = _srgb_to_linear(ba[:, :, :3])
             fg_a = np.clip(ba[:, :, 3:4], 0.0, 1.0)
             if bg_image is not None:
-                tb = bg_image.copy()
-                tb.colorspace_settings.name = 'Non-Color'
-                if tb.size[0] != sw or tb.size[1] != sh:
-                    tb.scale(sw, sh)
-                bg_l = _srgb_to_linear(np.array(tb.pixels[:], dtype=np.float32).reshape(sh, sw, 4)[:, :, :3])
-                bpy.data.images.remove(tb)
+                bg_l = _srgb_to_linear(_crop_bg_for_border(bg_image, sw, sh))
             else:
                 bg_l = np.zeros((sh, sw, 3), dtype=np.float32)
             if shadow_path is not None and shadow_path.is_file():
@@ -875,13 +891,7 @@ def render_matte_composite(context, output_path=None, use_roto_bg=True, samples=
         bg_img = _find_camera_bg_image(scene) if (use_roto_bg and show_bg_any) else None
         sh_col = np.array(sh_color_avg, dtype=np.float32).reshape(1, 1, 3)
         if bg_img is not None:
-            tmp_bg = bg_img.copy()
-            tmp_bg.colorspace_settings.name = 'Non-Color'
-            if tmp_bg.size[0] != w or tmp_bg.size[1] != h:
-                tmp_bg.scale(w, h)
-            bg_srgb = np.array(tmp_bg.pixels[:], dtype=np.float32).reshape(h, w, 4)[:, :, :3]
-            bpy.data.images.remove(tmp_bg)
-            matte_bg = _srgb_to_linear(bg_srgb)
+            matte_bg = _srgb_to_linear(_crop_bg_for_border(bg_img, w, h))
         else:
             # Per Redshift Matte Options: when Show Background is unchecked (or no back-plate), matte surface is black.
             matte_bg = np.zeros((h, w, 3), dtype=np.float32)
