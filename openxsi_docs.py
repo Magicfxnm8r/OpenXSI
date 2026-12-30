@@ -44,7 +44,7 @@ _TOPIC_RULES = (
     (('playback', 'timeline', 'kp/l', 'key marked', 'play control'), 'playback-timeline'),
     # Modeling & Construction History
     (('construction history', 'history', 'freeze'), 'construction-history'),
-    (('primitive', 'sphere', 'cube', 'cylinder', 'cone', 'torus', 'grid', 'disc', 'null', 'model', 'surface', 'deform', 'push', 'immediate'), 'modeling-workflow'),
+    (('primitive', 'sphere', 'cube', 'cylinder', 'cone', 'torus', 'grid', 'disc', 'null', 'model', 'surface', 'deform', 'push', 'immediate', 'polygon', 'geometry', 'subdivision', 'approx', 'icosahedron', 'dodecahedron', 'tetrahedron', 'octahedron', 'soccer'), 'modeling-workflow'),
     # ICE, Hair, Simulate, Face Robot
     (('face robot', 'facerobot', 'hair', 'cloth', 'lagoa', 'fur'), 'hair-and-facerobot'),
     (('ice', 'particle', 'emission', 'point cloud', 'force', 'collision', 'simulate'), 'ice-and-particles'),

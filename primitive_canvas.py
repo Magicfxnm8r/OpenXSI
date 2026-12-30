@@ -408,8 +408,11 @@ class OPENXSI_OT_primitive_canvas(bpy.types.Operator):
       except (ValueError,RuntimeError) as e:self.error=str(e)
       break
    elif not self.root:
-    if kind=='section' and x<300:
-     if key in self.collapsed:self.collapsed.remove(key)
+    if kind=='section':
+     if x>=298:
+      hint=self.kind if self.kind in {'Camera','Light'} else (title(key) or self.kind or 'modeling-workflow')
+      __import__('openxsi_docs').open_help(hint,context=c)
+     elif key in self.collapsed:self.collapsed.remove(key)
      else:self.collapsed.add(key)
     elif kind=='tabs':
      xx=4
