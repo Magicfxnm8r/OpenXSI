@@ -329,6 +329,19 @@ class OPENXSI_MT_transform_options(bpy.types.Menu):
         layout.separator()
         chk('Uniform Scaling (Uni)', 'UNI', bool(sc.openxsi_scale_uni))
         chk('Volume Scaling (Vol)', 'VOL', bool(sc.openxsi_scale_vol))
+        layout.separator()
+        op_pd = layout.operator(
+            'openxsi.object_pivot_action',
+            text='Display Object Pivots',
+            icon='CHECKBOX_HLT' if bool(getattr(sc, 'openxsi_show_object_pivots', False)) else 'CHECKBOX_DEHLT',
+        )
+        op_pd.action = 'TOGGLE_DISPLAY'
+        op_pp = layout.operator('openxsi.object_pivot_action', text='Object Pivot Properties (Ctrl+K)...')
+        op_pp.action = 'OPEN_PIVOT_PPG'
+        op_pc = layout.operator('openxsi.object_pivot_action', text='Set Object Pivot to 3D Cursor')
+        op_pc.action = 'SET_TO_CURSOR'
+        op_pr = layout.operator('openxsi.object_pivot_action', text='Reset Object Pivot')
+        op_pr.action = 'RESET'
 
 
 def _draw_reference_frames():
@@ -337,8 +350,11 @@ def _draw_reference_frames():
     area = getattr(ctx, 'area', None)
     if not area or area.type != 'VIEW_3D':
         return
+    scn = getattr(ctx, 'screen', None)
+    if scn and (scn.get('openxsi_ppg_title') or scn.get('openxsi_material_manager') or scn.get('openxsi_material_window') or scn.get('openxsi_primitive_window') or scn.get('openxsi_floating_menu')):
+        return
     try:
-        if __import__('layout_state').is_toolbar(area):
+        if __import__('layout_state').is_toolbar(area) or __import__('xsi_explorer').state(area):
             return
     except Exception:
         pass

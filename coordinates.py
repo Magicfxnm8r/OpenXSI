@@ -257,7 +257,17 @@ def invoke_transform(c, tool, mask, release=False):
     slot.type = name
     props = operator_properties(c, tool, mask)
     props['release_confirm'] = release
+    # Softimage Object Pivot: in Object Mode, Rotate/Scale use the active Object Pivot
+    # (unless overridden by temporary tool pivot CURSOR, Ref mode, or multi-selection COG).
+    if tool in {'ROTATE', 'SCALE'} and c.mode == 'OBJECT':
+        try:
+            piv_w = __import__('object_pivot').effective_manipulation_pivot(c)
+            if piv_w is not None:
+                props['center_override'] = tuple(piv_w)
+        except Exception:
+            pass
     fn = getattr(bpy.ops.transform, {'TRANSLATE': 'translate', 'ROTATE': 'rotate', 'SCALE': 'resize'}[tool])
+    sel_objs = list(c.selected_objects) if c.mode == 'OBJECT' else []
 
     def restore():
         try:
@@ -265,6 +275,12 @@ def invoke_transform(c, tool, mask, release=False):
                 return .1
             if slot.type == name:
                 slot.type = previous
+            try:
+                opiv = __import__('object_pivot')
+                for o in sel_objs:
+                    opiv.sync_local_srt_from_object(o)
+            except Exception:
+                pass
         except (ReferenceError, UnicodeError, RuntimeError):
             pass
         RESTORES.discard(restore)

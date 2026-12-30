@@ -53,6 +53,15 @@ def _notify_scene(scene):
 def _get_xsi_vec(obj, kind):
     """Read Position / Rotation (deg) / Scale in Softimage coordinates safely."""
     try:
+        import object_pivot as opiv
+        if getattr(obj, 'openxsi_pivot_active', True) and (opiv.has_pivot(obj) or opiv.has_comp(obj)):
+            opiv._ensure_local_srt_synced(obj)
+            attr = {'pos': 'openxsi_piv_loc_pos', 'rot': 'openxsi_piv_loc_rot', 'scl': 'openxsi_piv_loc_scl'}[kind]
+            v = getattr(obj, attr)
+            return [float(v[0]), float(v[1]), float(v[2])]
+    except Exception:
+        pass
+    try:
         import coordinates as coords
         if kind == 'pos':
             v = coords.to_xsi(obj.location)
@@ -75,6 +84,13 @@ def _get_xsi_vec(obj, kind):
 
 
 def _set_xsi_vec(obj, kind, idx, val):
+    try:
+        import object_pivot as opiv
+        if getattr(obj, 'openxsi_pivot_active', True) and (opiv.has_pivot(obj) or opiv.has_comp(obj)):
+            opiv.set_local_transform_around_pivot(obj, kind, idx, val)
+            return
+    except Exception:
+        pass
     try:
         import coordinates as coords
         if kind == 'pos' and hasattr(obj, 'openxsi_position'):
@@ -133,6 +149,7 @@ def _draw_object_ppg(context, wptr, sess):
     p.background(help_topic='property-editors')
     tabs = [
         ('KINEMATICS', 'Kinematics'),
+        ('PIVOT', 'Pivot'),
         ('VISIBILITY', 'Visibility'),
         ('DISPLAY', 'Display'),
         ('APPROX', 'Approx / Mods'),
@@ -203,6 +220,60 @@ def _draw_object_ppg(context, wptr, sess):
         for glbl, gv in (('Pos', g_pos), ('Rot', g_rot), ('Scl', g_scl)):
             p.text(ix, ry + 2, f'{glbl}:  X {gv[0]:.3f}   Y {gv[1]:.3f}   Z {gv[2]:.3f}', size=9.8, color=ppg.COLORS['ink'])
             ry += 18.0
+
+    elif cur_tab == 'PIVOT':
+        p_act = bool(getattr(obj, 'openxsi_pivot_active', True))
+        p_cmp = bool(getattr(obj, 'openxsi_pivot_comp_active', True))
+        p_pos = tuple(getattr(obj, 'openxsi_pivot_pos', (0.0, 0.0, 0.0)))
+        p_rot = tuple(getattr(obj, 'openxsi_pivot_rot', (0.0, 0.0, 0.0)))
+        p_scl = tuple(getattr(obj, 'openxsi_pivot_scl', (1.0, 1.0, 1.0)))
+        c_pos = tuple(getattr(obj, 'openxsi_pivot_comp_pos', (0.0, 0.0, 0.0)))
+        c_rot = tuple(getattr(obj, 'openxsi_pivot_comp_rot', (0.0, 0.0, 0.0)))
+        c_scl = tuple(getattr(obj, 'openxsi_pivot_comp_scl', (1.0, 1.0, 1.0)))
+
+        # Pivot Control
+        p.group(gx, y, gw, 64.0, 'Pivot Control')
+        ry = y + 16.0
+        half = iw * 0.5 - 4.0
+        p.checkbox_right(ix, ry, half, 'PIV:ACTIVE', 'Active', p_act)
+        p.checkbox_right(ix + half + 8.0, ry, half, 'PIV:COMP', 'Compensate Pivot', p_cmp)
+        ry += 22.0
+        p.button(ix, ry, half, 19.0, 'PIV_RESET', 'Reset Pivot')
+        p.button(ix + half + 8.0, ry, half, 19.0, 'PIV_CURSOR', 'Set to 3D Cursor')
+        y += 70.0
+
+        # Pivot Transform sliders (Y-up Softimage)
+        p.group(gx, y, gw, 198.0, 'Pivot Transform')
+        ry = y + 16.0
+        for g_lbl, g_kind, vals, lo, hi, fmt in (
+            ('Pivot Pos', 'pos', p_pos, -100.0, 100.0, '{:.3f}'),
+            ('Pivot Rot', 'rot', p_rot, -180.0, 180.0, '{:.2f}'),
+            ('Pivot Scl', 'scl', p_scl, 0.01, 10.0, '{:.3f}'),
+        ):
+            for ai, ax in enumerate(('X', 'Y', 'Z')):
+                k = f'PIV:{g_kind}:{ai}'
+                p.slider(
+                    ix, ry, iw, k, f'{g_lbl} {ax}', vals[ai], lo, hi,
+                    fmt=fmt, box_x=bx, val_w=54.0,
+                    editing=(ek == k), edit_text=eb, dot=True,
+                )
+                ry += 19.5
+            ry += 1.5
+        y += 204.0
+
+        # Constant-interpolation Pivot Keying buttons (rolling-cube workflow)
+        p.group(gx, y, gw, 44.0, 'Pivot Keying (Constant Interpolation)')
+        bw = (iw - 12.0) / 4.0
+        for i_k, (kb, kl) in enumerate((('PIV_KEY_POS', 'Key Pos'), ('PIV_KEY_ROT', 'Key Rot'), ('PIV_KEY_SCL', 'Key Scl'), ('PIV_KEY_ALL', 'Key All'))):
+            p.button(ix + i_k * (bw + 4.0), y + 17.0, bw, 19.0, kb, kl)
+        y += 50.0
+
+        # Read-only Compensation readout
+        p.group(gx, y, gw, 68.0, 'Pivot Compensation (Auto-Computed)')
+        ry = y + 15.0
+        for clbl, cv in (('Comp Pos', c_pos), ('Comp Rot', c_rot), ('Comp Scl', c_scl)):
+            p.text(ix, ry + 1, f'{clbl}:  {cv[0]:.3f},  {cv[1]:.3f},  {cv[2]:.3f}', size=9.2, color=ppg.COLORS['muted'])
+            ry += 16.0
 
     elif cur_tab == 'VISIBILITY':
         p.group(gx, y, gw, 114.0, 'Visibility')
@@ -512,6 +583,13 @@ class OPENXSI_OT_softimage_submenus_modal(bpy.types.Operator):
                         _, gk, ai = ek.split(':')
                         _set_xsi_vec(obj, gk, int(ai), v)
                         _notify_scene(sc)
+                    elif ek.startswith('PIV:'):
+                        _, gk, ai = ek.split(':')
+                        import object_pivot as opiv
+                        cur = list(getattr(obj, f'openxsi_pivot_{gk}'))
+                        cur[int(ai)] = v
+                        opiv.set_pivot_pose(obj, **{gk: cur})
+                        _notify_scene(sc)
                     elif ek.startswith('SUBLV:'):
                         _, mnm, attr = ek.split(':')
                         m = obj.modifiers.get(mnm)
@@ -591,6 +669,13 @@ class OPENXSI_OT_softimage_submenus_modal(bpy.types.Operator):
                             if key_d.startswith('XFORM:'):
                                 _, gk, ai = key_d.split(':')
                                 _set_xsi_vec(obj, gk, int(ai), val)
+                                _notify_scene(sc)
+                            elif key_d.startswith('PIV:'):
+                                _, gk, ai = key_d.split(':')
+                                import object_pivot as opiv
+                                cur = list(getattr(obj, f'openxsi_pivot_{gk}'))
+                                cur[int(ai)] = val
+                                opiv.set_pivot_pose(obj, **{gk: cur})
                                 _notify_scene(sc)
                             elif key_d.startswith('SUBLV:'):
                                 _, mnm, attr = key_d.split(':')
@@ -700,6 +785,13 @@ class OPENXSI_OT_softimage_submenus_modal(bpy.types.Operator):
                             _, gk, ai = key.split(':')
                             _set_xsi_vec(obj, gk, int(ai), val)
                             _notify_scene(sc)
+                        elif key.startswith('PIV:'):
+                            _, gk, ai = key.split(':')
+                            import object_pivot as opiv
+                            cur = list(getattr(obj, f'openxsi_pivot_{gk}'))
+                            cur[int(ai)] = val
+                            opiv.set_pivot_pose(obj, **{gk: cur})
+                            _notify_scene(sc)
                         elif key.startswith('SUBLV:'):
                             _, mnm, attr = key.split(':')
                             m = obj.modifiers.get(mnm)
@@ -737,6 +829,10 @@ class OPENXSI_OT_softimage_submenus_modal(bpy.types.Operator):
                             obj.show_wire = not obj.show_wire
                         elif key == 'DISP:FRONT':
                             obj.show_in_front = not obj.show_in_front
+                        elif key == 'PIV:ACTIVE':
+                            __import__('object_pivot').set_pivot_active(obj, not obj.openxsi_pivot_active)
+                        elif key == 'PIV:COMP':
+                            obj.openxsi_pivot_comp_active = not obj.openxsi_pivot_comp_active
                         _notify_scene(sc)
                 elif skind == 'PLAY_CONTROL':
                     if key == 'PC:LOOP':
@@ -750,6 +846,21 @@ class OPENXSI_OT_softimage_submenus_modal(bpy.types.Operator):
                 if key == 'CLOSE':
                     _close_win(self.win_ptr)
                     return {'FINISHED'}
+                if skind == 'OBJECT' and key.startswith('PIV_'):
+                    obj = sc.objects.get(sess.get('obj_name', ''))
+                    if obj:
+                        import object_pivot as opiv
+                        if key == 'PIV_RESET':
+                            opiv.reset_pivot(obj)
+                        elif key == 'PIV_CURSOR':
+                            local_b = obj.matrix_world.inverted_safe() @ sc.cursor.location
+                            opiv.set_pivot_pose(obj, pos=opiv._to_x_pos(local_b))
+                            sc.openxsi_show_object_pivots = True
+                        elif key.startswith('PIV_KEY_'):
+                            opiv.key_pivot(obj, sc.frame_current, channels=key[8:])
+                        _notify_scene(sc)
+                    area.tag_redraw()
+                    return {'RUNNING_MODAL'}
                 if key == 'DBG_PURGE':
                     try:
                         bpy.ops.outliner.orphans_purge(do_recursive=True)
@@ -852,13 +963,14 @@ def open_object_ppg(context, obj, tab='KINEMATICS'):
         return __import__('geom_approx_ppg').open_geom_approx_ppg(context, obj)
     tab_map = {
         'Kinematics': 'KINEMATICS', 'Local Transform': 'KINEMATICS', 'Global Transform': 'KINEMATICS', 'OBJECT': 'KINEMATICS',
+        'Pivot': 'PIVOT', 'Object Pivot': 'PIVOT', 'PIVOT': 'PIVOT',
         'Visibility': 'VISIBILITY', 'Camera Visibility': 'VISIBILITY',
         'Display': 'DISPLAY',
         'Approximation': 'APPROX', 'Modifiers': 'APPROX', 'Geometry Approximation': 'APPROX',
     }
-    norm_tab = tab_map.get(tab, tab if tab in {'KINEMATICS', 'VISIBILITY', 'DISPLAY', 'APPROX'} else 'KINEMATICS')
+    norm_tab = tab_map.get(tab, tab if tab in {'KINEMATICS', 'PIVOT', 'VISIBILITY', 'DISPLAY', 'APPROX'} else 'KINEMATICS')
     return _spawn(
-        context, OBJ_FLAG, f'{obj.name} : {norm_tab.title()}', 370, 410,
+        context, OBJ_FLAG, f'{obj.name} : {norm_tab.title()}', 376, 512,
         {'kind': 'OBJECT', 'obj_name': obj.name, 'tab': norm_tab, 'popup': None, 'edit_key': None, 'edit_buf': ''},
     )
 

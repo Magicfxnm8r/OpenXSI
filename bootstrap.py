@@ -37,6 +37,7 @@ __import__('geom_approx_ppg').register()
 __import__('preferences_ppg').register()
 __import__('softimage_keymap_ext').register()
 __import__('component_manip').register()
+__import__('object_pivot').register()
 from footer_controls import OPENXSI_OT_footer_action
 bpy.utils.register_class(OPENXSI_OT_footer_action)
 __import__('right_tabs_ext').install()

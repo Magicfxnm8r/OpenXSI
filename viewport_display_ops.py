@@ -510,6 +510,7 @@ def _draw_display_ppg():
         p.checkbox(ix, y + 34, 'OV:show_relationship_lines', 'Relationships', bool(ov.show_relationship_lines))
         p.checkbox(ix + 140, y + 34, 'OV:show_stats', 'Statistics', bool(ov.show_stats))
         p.checkbox(ix, y + 52, 'SC:openxsi_show_cluster_frame', 'Cluster Reference Frame', bool(getattr(bpy.context.scene, 'openxsi_show_cluster_frame', False)))
+        p.checkbox(ix + 140, y + 52, 'SC:openxsi_show_object_pivots', 'Object Pivots', bool(getattr(bpy.context.scene, 'openxsi_show_object_pivots', False)))
         objs = (
             ('show_object_viewport_mesh', 'Polygon Meshes'),
             ('show_object_viewport_curve', 'Curves'),
