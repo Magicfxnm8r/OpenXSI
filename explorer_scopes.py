@@ -22,7 +22,7 @@ def update_selection(context, session):
 
 def activate(context, session, label):
     if label == 'Preferences':
-        return bpy.ops.screen.userpref_show('INVOKE_DEFAULT')
+        return bpy.ops.openxsi.preferences_ppg('INVOKE_DEFAULT', category='DISPLAY')
     if label != session.scope_label:
         session.previous_scope = session.scope_label
         session.scope_filters[session.scope_label] = session.filter

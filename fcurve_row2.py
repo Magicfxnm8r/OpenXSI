@@ -298,7 +298,7 @@ def execute_row2_action(context, area, code):
         area.id_data['openxsi_isolate_curve'] = not bool(area.id_data.get('openxsi_isolate_curve', False))
         plot_views.pop(ptr, None)
     elif code == 'PREFS':
-        bpy.ops.screen.userpref_show('INVOKE_DEFAULT')
+        bpy.ops.openxsi.preferences_ppg('INVOKE_DEFAULT', category='ANIMATION')
     elif code == 'HELP':
         _show_help_popup(context)
 

@@ -155,6 +155,10 @@ class DataPreferences(bpy.types.Operator):
  list_file:bpy.props.StringProperty(name='Auto Import/Export file',subtype='FILE_PATH')
  auto_update:bpy.props.BoolProperty(name='Construction Mode - Enable Auto Update',default=True)
  def invoke(self,c,e):
+  if not bpy.app.background:
+   try:
+    if __import__('preferences_ppg').open_preferences_ppg(c,category='GENERAL')=={'FINISHED'}:return {'FINISHED'}
+   except Exception:pass
   try:
    self.mode=add_policy.read(policy_path());self.auto_update=__import__('modeling_preferences').read();cfg=list_sync.read(registry_path());self.auto_import=cfg['auto_import'];self.auto_export=cfg['auto_export'];self.list_file=cfg['file'];self.auto_sources=cfg.get('auto_sources',False);sources=cfg.get('source_dirs',{});self.user_lists=sources.get('U','');self.workgroup_lists=sources.get('W','');self.factory_lists=sources.get('F','')
   except (OSError,ValueError) as err:self.report({'ERROR'},str(err));return {'CANCELLED'}

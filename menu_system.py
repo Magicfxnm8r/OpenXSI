@@ -24,7 +24,7 @@ COMMANDS = {
     'File/Open...': ('openxsi.open_scene', {}),
     'File/Save': ('openxsi.project_save', {}),
     'File/Save As...': ('openxsi.project_save', {'save_as': True}),
-    'File/Preferences...': ('screen.userpref_show', {}),
+    'File/Preferences...': ('openxsi.preferences_ppg', {}),
     'File/Exit': ('openxsi.exit', {}),
     'Edit/Repeat': ('screen.repeat_last', {}),
     'Edit/Undo': ('ed.undo', {}),
@@ -602,7 +602,7 @@ def draw_reference(layout, context, key):
             op, props = COMMANDS[path]
             row = layout.row(); row.enabled = allowed(path, context)
             shown = label
-            if context.area and (context.area.type!='VIEW_3D' or layout_state.is_toolbar(context.area)) and op not in {'ed.undo','ed.redo','wm.read_homefile','wm.open_mainfile','wm.save_mainfile','wm.save_as_mainfile','wm.quit_blender','openxsi.exit','screen.userpref_show'}:
+            if context.area and (context.area.type!='VIEW_3D' or layout_state.is_toolbar(context.area)) and op not in {'ed.undo','ed.redo','wm.read_homefile','wm.open_mainfile','wm.save_mainfile','wm.save_as_mainfile','wm.quit_blender','openxsi.exit','screen.userpref_show','openxsi.preferences_ppg','openxsi.project_data_preferences'}:
                 import xsi_layout
                 target=xsi_layout.target_view(context)
                 if target:

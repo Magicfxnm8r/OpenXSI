@@ -663,7 +663,7 @@ class OPENXSI_OT_explore_category(bpy.types.Operator):
         found=False
         if category=='Application':
             layout.label(text='Open XSI - Blender '+bpy.app.version_string)
-            layout.operator('screen.userpref_show',text='Preferences')
+            layout.operator('openxsi.preferences_ppg',text='Preferences')
         elif category in {'Scene','Lights','Cameras'}:
             objects=sorted((o for o in context.scene.objects if category=='Scene' or o.type=={'Lights':'LIGHT','Cameras':'CAMERA'}.get(category)),key=lambda o:o.name)
             col=layout.column(align=True)
@@ -754,7 +754,7 @@ def draw_explore_contents(parent,context,bands=False):
     layout.emboss='NORMAL'
     heading(layout,'Application')
     explore_item(layout,'Application')
-    row=layout.row(align=True);row.alignment='LEFT';row.operator('screen.userpref_show',text='Preferences',emboss=False,icon='PREFERENCES')
+    row=layout.row(align=True);row.alignment='LEFT';row.operator('openxsi.preferences_ppg',text='Preferences',emboss=False,icon='PREFERENCES')
     heading(layout,'Scene')
     for label in ['Layers','Passes','Environments']:explore_item(layout,label)
     layout.separator()

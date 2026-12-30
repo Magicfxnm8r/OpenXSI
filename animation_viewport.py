@@ -209,7 +209,7 @@ class OPENXSI_MT_animation_objects(bpy.types.Menu):
                 lbl = obj.name.rsplit(':', 1)[-1]
                 layout.operator('openxsi.animation_focus', text=f'Focus: {lbl}').object_name = obj.name
             layout.separator()
-        layout.operator('screen.userpref_show', text='Preferences...')
+        layout.operator('openxsi.preferences_ppg', text='Preferences...').category = 'ANIMATION'
 
 
 def _target_fcurves(context):
@@ -709,7 +709,7 @@ class OPENXSI_MT_fcurve_file(bpy.types.Menu):
         row.enabled = False
         row.operator('openxsi.fcurve_fraw2_save', text='Export (.fraw)...')
         layout.separator()
-        layout.operator('screen.userpref_show', text='Preferences...')
+        layout.operator('openxsi.preferences_ppg', text='Preferences...').category = 'ANIMATION'
 
 class OPENXSI_MT_fcurve_xform_tools(bpy.types.Menu):
     bl_idname = 'OPENXSI_MT_fcurve_xform_tools'
@@ -744,7 +744,7 @@ class OPENXSI_MT_fcurve_edit(bpy.types.Menu):
         layout.operator('openxsi.fcurve_edit_action', text='Snap to Frames', icon='CHECKMARK' if fe.is_snap_frames(area) else 'BLANK1').action = 'TOGGLE_SNAP_FRAMES'
         layout.operator('openxsi.fcurve_edit_action', text='Move Keys to Nearest Frame').action = 'ROUND_FRAMES'
         layout.separator()
-        layout.operator('screen.userpref_show', text='Preferences...')
+        layout.operator('openxsi.preferences_ppg', text='Preferences...').category = 'ANIMATION'
 
 class OPENXSI_MT_fcurve_navigate(bpy.types.Menu):
     bl_idname = 'OPENXSI_MT_fcurve_navigate'
@@ -1161,7 +1161,7 @@ class OPENXSI_MT_dopesheet_edit(bpy.types.Menu):
         row.enabled = False
         row.operator('openxsi.dopesheet_action', text='Collapse Objects Individually').action = 'COLLAPSE'
         layout.separator()
-        layout.operator('screen.userpref_show', text='Preferences...')
+        layout.operator('openxsi.preferences_ppg', text='Preferences...').category = 'ANIMATION'
 
 class OPENXSI_MT_dopesheet_tools(bpy.types.Menu):
     bl_idname = 'OPENXSI_MT_dopesheet_tools'

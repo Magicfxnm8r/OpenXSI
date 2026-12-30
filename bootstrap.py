@@ -34,6 +34,7 @@ __import__('generic_ppg').register()
 __import__('render_region').register()
 __import__('softimage_editors').register()
 __import__('geom_approx_ppg').register()
+__import__('preferences_ppg').register()
 from footer_controls import OPENXSI_OT_footer_action
 bpy.utils.register_class(OPENXSI_OT_footer_action)
 __import__('right_tabs_ext').install()
