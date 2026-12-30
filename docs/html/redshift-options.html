@@ -12,6 +12,12 @@
   </div>
   <h1>Render Options, Cycles GPU &amp; Color Management</h1>
   <p>Open <code>Render &gt; Render &gt; Render Options...</code> (or <code>Scene Options...</code>) for the Softimage-styled Render Options PPG.</p>
+<!-- DOC_ILLUSTRATION_START -->
+<figure class="doc-figure">
+    <img src="../assets/images/redshift-options-ppg.png" alt="OpenXSI Redshift / Cycles Render Options PPG">
+    <figcaption><strong>Redshift Options PPG:</strong> Control Cycles GPU device selection (OptiX / CUDA), Unified Sampling, GI bounces, Output resolution &amp; format, and single-video export.</figcaption>
+  </figure>
+<!-- DOC_ILLUSTRATION_END -->
 <ul>
   <li><strong>Cycles GPU</strong>: Automatically selects OptiX/CUDA across all installed GPUs.</li>
   <li><strong>Sampling &amp; Denoising</strong>: Unified Min/Max samples, adaptive threshold, OpenImageDenoise (<code>RGB_ALBEDO_NORMAL</code>), and direct/indirect clamping tuned to match Redshift 3.0.67 defaults (Direct Clamp 16, Indirect Clamp 10).</li>

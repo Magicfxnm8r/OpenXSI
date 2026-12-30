@@ -12,6 +12,23 @@
   </div>
   <h1>Modeling Workflow, Primitives &amp; Freeze</h1>
   <p>OpenXSI mirrors Softimage's <strong>Model</strong> toolbar (<code>Get &gt; Primitive</code>, <code>Create</code>, <code>Modify</code>) and right-hand MCP selection &amp; edit controls.</p>
+<!-- DOC_ILLUSTRATION_START -->
+<h2>Geometry Approximation &amp; Interactive Subdivision (<kbd>+</kbd> / <kbd>-</kbd>)</h2>
+  <div class="figure-split">
+    <figure class="doc-figure">
+      <img src="../assets/images/geom-approx-ppg.png" alt="OpenXSI Geometry Approximation PPG">
+      <figcaption><strong>Geometry Approximation PPG:</strong> Live <code>Discontinuity</code> (Automatic smooth angle) and <code>Subdivision</code> (<code>OGL Level</code>, <code>Render Level</code>, <code>Catmull-Clark</code> / <code>Simple</code>).</figcaption>
+    </figure>
+    <div>
+      <ul>
+        <li>Press <kbd>+</kbd> (Numpad <code>+</code>, <code>Shift+=</code>, or <code>=</code>) in any 3D viewport to step Subdivision <strong>OGL Level</strong> up (<code>0</code> &rarr; <code>5</code>), automatically attaching a <code>Geometry Approximation</code> Subdivision modifier.</li>
+        <li>Press <kbd>-</kbd> (Numpad <code>-</code> or <code>-</code>) to step Subdivision <strong>OGL Level</strong> back down to the base cage (<code>0</code>).</li>
+        <li>Works on selected polygon meshes and on child meshes when a parent <strong>Model Null</strong> (such as <code>Woman</code>) is selected.</li>
+        <li>Click any section <kbd>?</kbd> icon inside a Primitive PPG (<code>Cube ?</code>, <code>Polygon Mesh ?</code>, <code>Geometry ?</code>) to jump straight back to this page.</li>
+      </ul>
+    </div>
+  </div>
+<!-- DOC_ILLUSTRATION_END -->
 <h2>Primitives &amp; Live Creation PPGs</h2>
 <p>Creating any mesh primitive (Sphere, Cube, Cylinder, Cone, Torus, Grid, Disc, Geosphere, Null, Camera, Light, Curve, Text) opens a floating Softimage creation PPG where you can interactively adjust radius, subdivisions, and parameters before committing.</p>
 <h2>Component Selection &amp; Front-Face Raycast</h2>

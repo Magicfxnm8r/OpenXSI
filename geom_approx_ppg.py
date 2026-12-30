@@ -582,7 +582,7 @@ def open_geom_approx_ppg(context, obj=None):
                 rc = wt.RECT()
                 user.GetWindowRect(hwnd, ct.byref(rc))
                 user.SetWindowTextW(hwnd, f'{obj.name} : Geometry Approximation')
-                user.SetWindowPos(hwnd, None, rc.left, rc.top, 376, 370, 0x0004 | 0x0010)
+                user.SetWindowPos(hwnd, None, rc.left, rc.top, 376, 408, 0x0004 | 0x0010)
                 quit_guard.watch_editor(hwnd)
             except Exception:
                 pass

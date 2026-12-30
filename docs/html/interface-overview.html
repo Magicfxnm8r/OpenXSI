@@ -11,15 +11,84 @@
     <a href="../index.html#interface-overview" target="_top">Open with Navigation</a>
   </div>
   <h1>Interface Overview</h1>
-  <p>OpenXSI reproduces the Autodesk Softimage 2015 SP2 desktop layout so Softimage muscle memory carries over immediately:</p>
-<table>
-  <tr><th>Region</th><th>Softimage Role</th><th>Key Features</th></tr>
-  <tr><td><strong>Top Menu Bar</strong></td><td>13 Root Menus + Construction Mode + Active Pass + Scene Search</td><td><code>File</code>, <code>Edit</code>, <code>View</code>, <code>Display</code>, <code>Window</code>, <code>Help</code>, <code>Model</code>, <code>Animate</code>, <code>Render</code>, <code>ICE</code>, <code>Simulate</code>, <code>Hair</code>, <code>Face Robot</code>, Construction Mode dropdown, Active Render Pass dropdown, and Scene Search.</td></tr>
-  <tr><td><strong>Left Toolbar</strong></td><td>Workflow Module Palette</td><td>Switches between <code>Model</code>, <code>Animate</code>, <code>Render</code>, <code>Simulate</code>, <code>ICE</code>, <code>Hair</code> with 3-state Softimage buttons (normal / hover / pressed).</td></tr>
-  <tr><td><strong>Center 4-Viewports</strong></td><td>A (Top), B (Camera), C (Front), D (Right)</td><td>Hover ViewCube, Viewport Camera/Display/Eye Visibility dropdowns, maximize toggle, and in-viewport <code>Q</code> Render Region.</td></tr>
-  <tr><td><strong>Right Panel</strong></td><td>MCP / KP/L / PPG</td><td>Main Command Panel (Select, Transform SRT, Global/Local/View/COG/Prop/Sym, Snap, Constrain with <code>CnsComp</code>/<code>ChldComp</code>, Freeze/FreezeM/Immed), plus <code>KP/L</code> Keying Panel and docked <code>PPG</code> tab.</td></tr>
-  <tr><td><strong>Bottom Strip</strong></td><td>Timeline, Playback &amp; Command Line</td><td>Interactive Time Range slider with subrange drag handles, Playback controls (Loop/Once, Prev/Next Key), Key/Auto-Key buttons, layout presets, and Softimage Command History bar.</td></tr>
-</table>
+  <p>OpenXSI reproduces the Autodesk Softimage 2015 SP2 desktop layout on top of Blender 5.3 so Softimage muscle memory carries over immediately. Every major region of the main workspace is numbered in the illustration below.</p>
+
+  <figure class="doc-figure">
+    <img src="../assets/images/main-interface-annotated.png" alt="OpenXSI Main Interface Overview with numbered regions 1 through 9">
+    <figcaption><strong>Figure 1 — OpenXSI Main Interface:</strong> The complete 4-viewport Softimage 2015 SP2 workspace with the Top Menu Bar (1), Left Workflow Toolbar (2), 4-Viewports (3), Viewport Header &amp; Eye Visibility bar (4), Hover ViewCube (5), Right Main Command Panel (6), Panel Mode Tabs (7), Timeline Range Slider (8), and Playback / Command Line strip (9).</figcaption>
+  </figure>
+
+  <table>
+    <tr><th style="width:210px;">Region</th><th style="width:210px;">Softimage Role</th><th>Key Features</th></tr>
+    <tr><td><span class="callout-num">1</span><strong>Top Menu Bar</strong></td><td>13 Root Menus + Mode &amp; Pass</td><td><code>File</code>, <code>Edit</code>, <code>View</code>, <code>Display</code>, <code>Window</code>, <code>Help</code>, <code>Model</code>, <code>Animate</code>, <code>Render</code>, <code>ICE</code>, <code>Simulate</code>, <code>Hair</code>, <code>Face Robot</code>, Construction Mode dropdown, Active Render Pass selector, and Scene Search.</td></tr>
+    <tr><td><span class="callout-num">2</span><strong>Left Toolbar</strong></td><td>Workflow Module Palette</td><td>Switches between <code>Model</code>, <code>Animate</code>, <code>Render</code>, <code>Simulate</code>, <code>ICE</code>, <code>Hair</code> toolsets with 3-state Softimage buttons (normal / hover / pressed) and cascading submenus.</td></tr>
+    <tr><td><span class="callout-num">3</span><strong>Center 4-Viewports</strong></td><td>A (Top), B (Camera), C (Front), D (Right)</td><td>Quad layout with Softimage wireframe &amp; shaded display, maximize toggle, embedded <a href="xsi-explorer.html">XSI Explorer</a>, and in-viewport <kbd>Q</kbd> <a href="render-region.html">Render Region</a>.</td></tr>
+    <tr><td><span class="callout-num">4</span><strong>Viewport Header Bar</strong></td><td>View, Layout &amp; Eye Visibility</td><td>Viewport letter (<code>A</code>–<code>D</code>), view/camera selector, split layout shortcuts, camera/display toggles, Softimage <strong>Eye Visibility</strong> dropdown, axis toggles (<code>X Y Z</code>), shading selector, and maximize button.</td></tr>
+    <tr><td><span class="callout-num">5</span><strong>Hover ViewCube</strong></td><td>Interactive Orientation Cube</td><td>Fades in on hover inside 3D viewports for one-click orthographic snapping (<code>TOP</code>, <code>FRONT</code>, <code>RIGHT</code>, etc.) and orbiting.</td></tr>
+    <tr><td><span class="callout-num">6</span><strong>Right Command Panel</strong></td><td>Main Command Panel (MCP)</td><td>Selection modes (<code>Object</code>, <code>Point</code>, <code>Edge</code>, <code>Polygon</code>), <code>Transform</code> SRT readouts &amp; axis locks, reference frames (<code>Global</code> / <code>Local</code> / <code>View</code> / <code>COG</code> / <code>Prop</code> / <code>Sym</code>), <code>Snap</code>, and <code>Constrain</code> (with <code>CnsComp</code> &amp; <code>ChldComp</code>).</td></tr>
+    <tr><td><span class="callout-num">7</span><strong>Panel Mode Tabs</strong></td><td>MCP / KP/L / PPG</td><td>Switches the right dock between the Main Command Panel (<code>MCP</code>), Keying Panel (<code>KP/L</code>), and docked Property Editor (<code>PPG</code>).</td></tr>
+    <tr><td><span class="callout-num">8</span><strong>Timeline Bar</strong></td><td>Frame Range &amp; Scrubbing</td><td>Interactive frame scrubber with start/end frame boxes and subrange zoom handles for playback focus.</td></tr>
+    <tr><td><span class="callout-num">9</span><strong>Bottom Strip</strong></td><td>Playback, Keying &amp; Command Line</td><td>Viewport layout buttons, Softimage Command History bar, <code>Playback</code> controls (Loop, First/Prev/Play/Next/Last), <code>Animation</code> / <code>Auto</code> key toggles, and <code>Key Marked Parameters</code> readout.</td></tr>
+  </table>
+
+  <h2>1. Top Menu Bar</h2>
+  <p>The top bar provides direct access to all 13 Softimage root menus, the active Construction Mode (<code>Modeling</code>, <code>Shape</code>, <code>Animation</code>, <code>Secondary Shape</code>), the active Render Pass selector (switching passes automatically updates cameras, environments, visibility, and partition material overrides), and instant <strong>Scene Search</strong>.</p>
+  <figure class="doc-figure">
+    <img src="../assets/images/top-menu-bar.png" alt="OpenXSI Top Menu Bar showing all 13 Softimage root menus, Construction Mode, Render Pass, and Scene Search">
+    <figcaption><strong>Figure 2 — Top Menu Bar:</strong> Standard menus (<code>File</code>–<code>Help</code>), module menus (<code>Model</code>–<code>Face Robot</code>), Construction Mode selector, Active Pass dropdown (<code>Default_Pass</code>), and Scene Search bar.</figcaption>
+  </figure>
+
+  <h2>2. Left Workflow Toolbar &amp; Cascading Menus</h2>
+  <p>Use the module selector at the top of the left palette (or keys <kbd>1</kbd> Model, <kbd>2</kbd> Animate, <kbd>3</kbd> Render, <kbd>4</kbd> Simulate, <kbd>5</kbd> Hair) to switch between Softimage toolbars. Clicking any command button with a corner triangle opens its Softimage cascading menu—staying strictly inside the active viewport without clipping across window splits.</p>
+  <div class="figure-split">
+    <figure class="doc-figure">
+      <img src="../assets/images/left-toolbar-menus.png" alt="OpenXSI Left Workflow Toolbar with cascaded Get -> Material menu">
+      <figcaption><strong>Figure 3 — Left Toolbar &amp; Cascading Menu:</strong> Clicking <code>Get &gt; Material</code> opens all Softimage surface &amp; toon shaders, Cycles Principled BSDF, and the <code>Redshift&gt;</code> material submenu.</figcaption>
+    </figure>
+    <div>
+      <h3>Toolbar Sections</h3>
+      <ul>
+        <li><strong>Get:</strong> Create primitives (<code>Polygon Mesh</code>, <code>Curve</code>, <code>Surface</code>, <code>Null</code>, <code>Light</code>, <code>Camera</code>, <code>Model</code>), assign or create materials (<code>Phong</code>, <code>Lambert</code>, <code>Blinn</code>, <code>Toon</code>, <code>Redshift&gt;</code>), and add properties (<code>Geometry Approximation</code>, <code>Texture Projection</code>, <code>Redshift Matte/Mesh</code>).</li>
+        <li><strong>Create:</strong> Build curves, NURBS surfaces, polygon meshes, 2D/3D IK skeletons, and 3D text.</li>
+        <li><strong>Modify:</strong> Component editing, deformations (<code>Bend</code>, <code>Twist</code>, <code>Taper</code>, <code>Lattice</code>), <code>Poly. Mesh</code> operations, and <code>Freeze</code> / <code>FreezeM</code>.</li>
+      </ul>
+      <div class="callout tip">
+        <div class="callout-title">Tip</div>
+        Every Softimage button shows 3-state visual feedback (normal, hover highlight, pressed) and clicking <kbd>?</kbd> in any resulting PPG opens the matching offline documentation topic directly.
+      </div>
+    </div>
+  </div>
+
+  <h2>3. Right Main Command Panel (MCP)</h2>
+  <p>The right-hand panel mirrors Softimage's <strong>Main Command Panel</strong> so selection, transform coordinates, snapping, and constraints stay permanently visible beside your viewports:</p>
+  <div class="figure-split">
+    <figure class="doc-figure">
+      <img src="../assets/images/right-mcp-panel.png" alt="OpenXSI Right Main Command Panel (Select, Transform, Snap, Constrain)" style="max-height:560px;">
+      <figcaption><strong>Figure 4 — Main Command Panel (MCP):</strong> Select modes, SRT Transform fields, Global/Local/View/Ref coordinate frames, Snap, Constrain (<code>CnsComp</code> / <code>ChldComp</code>), and bottom <code>MCP</code> / <code>KP/L</code> / <code>PPG</code> tabs.</figcaption>
+    </figure>
+    <div>
+      <h3>Key MCP Controls</h3>
+      <ul>
+        <li><strong>Select:</strong> Switch between <code>Object</code> (<kbd>Space</kbd>), <code>Point</code> (<kbd>T</kbd>), <code>Edge</code> (<kbd>I</kbd>), and <code>Polygon</code> (<kbd>U</kbd>) selection filters, plus <code>Explore</code>, <code>Scene</code>, <code>Selection</code>, and <code>Clusters</code>.</li>
+        <li><strong>Transform (S / R / T):</strong> Live numeric X/Y/Z readouts for Scaling (<kbd>X</kbd>), Rotation (<kbd>C</kbd>), and Translation (<kbd>V</kbd>) in Softimage Y-up coordinates, with per-axis checkboxes and <code>Global</code> / <code>Local</code> / <code>View</code> / <code>Ref</code> / <code>COG</code> / <code>Prop</code> / <code>Sym</code> toggles.</li>
+        <li><strong>Snap &amp; Constrain:</strong> Toggle snapping modes and create <code>Parent</code>, <code>Position</code>, <code>Orientation</code>, <code>Direction</code>, or <code>Pose</code> constraints with <code>CnsComp</code> (Constraint Compensation) and <code>ChldComp</code> (Child Compensation).</li>
+        <li><strong>MCP / KP/L / PPG Tabs:</strong> Toggle the right panel between command tools, the <a href="playback-timeline.html">Keying Panel (KP/L)</a>, and the docked <a href="property-editors.html">Property Editor (PPG)</a>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>4. Bottom Timeline, Playback &amp; Command Line Strip</h2>
+  <p>The bottom strip combines Softimage's Timeline slider, Viewport layout quick-switches, interactive Command History bar, Playback transport, and Keying controls in a single compact dock.</p>
+  <figure class="doc-figure">
+    <img src="../assets/images/bottom-timeline-strip.png" alt="OpenXSI Bottom Timeline, Playback Controls, Keying, and Command History strip">
+    <figcaption><strong>Figure 5 — Bottom Strip:</strong> Timeline range bar (frames <code>1</code>–<code>100</code>), layout preset toggles, Command History bar, <code>Playback</code> controls, <code>Animation</code> / <code>Auto</code> key switches, and <code>Key Marked Parameters</code> indicator.</figcaption>
+  </figure>
+
+  <div class="callout note">
+    <div class="callout-title">Related Topics</div>
+    See <a href="viewport-navigation.html">Viewport Navigation &amp; Visibility</a> for <code>O</code>/<code>Z</code> navigation and Eye menu options, <a href="xsi-explorer.html">XSI Explorer</a> for hierarchy management, and <a href="property-editors.html">Property Editors (PPGs)</a> for the PPG toolbar, history arrows, and 3-way <code>RGB/HLS/HSV</code> color controls.
+  </div>
+
   <div class="pager"><a href="scn-import.html">&larr; Importing Softimage .scn Scenes</a><a href="viewport-navigation.html">Viewport Navigation &amp; Visibility &rarr;</a></div>
 </body>
 </html>

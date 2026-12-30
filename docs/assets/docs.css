@@ -132,3 +132,63 @@ tr:nth-child(even) td { background: #faf9f7; }
 .card h3 { margin: 0 0 6px; font-size: 14.5px; }
 .card a { color: var(--accent); text-decoration: none; font-weight: 600; }
 .card a:hover { text-decoration: underline; }
+
+/* Documentation Figures & Annotated Diagrams (Softimage Reference Manual Style) */
+figure.doc-figure {
+  margin: 16px 0 22px;
+  padding: 10px;
+  background: var(--subtle);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  text-align: center;
+}
+figure.doc-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #b5b2ac;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+  background: #888;
+}
+figure.doc-figure figcaption {
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+  text-align: left;
+  line-height: 1.45;
+}
+.figure-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 16px;
+  align-items: start;
+  margin: 14px 0 20px;
+}
+.figure-row figure.doc-figure { margin: 0; }
+.figure-split {
+  display: grid;
+  grid-template-columns: minmax(220px, auto) 1fr;
+  gap: 18px;
+  align-items: start;
+  margin: 14px 0 20px;
+}
+.figure-split figure.doc-figure { margin: 0; }
+.callout-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: #d03e22;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 11.5px;
+  margin-right: 6px;
+  vertical-align: middle;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+@media (max-width: 720px) {
+  .figure-split { grid-template-columns: 1fr; }
+}

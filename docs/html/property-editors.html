@@ -12,6 +12,32 @@
   </div>
   <h1>Property Editors (PPGs) &amp; History Navigation</h1>
   <p>OpenXSI replaces Blender's dark floating dialogs with authentic floating <strong>Softimage 2015 SP2 Property Pages (PPGs)</strong>.</p>
+<!-- DOC_ILLUSTRATION_START -->
+<div class="figure-split">
+    <figure class="doc-figure">
+      <img src="../assets/images/ppg-anatomy-annotated.png" alt="Annotated Softimage PPG showing toolbar, history arrows, tabs, animatable dots, and 3-way RGB/HLS/HSV color toggle">
+      <figcaption><strong>Anatomy of an OpenXSI PPG:</strong> Every floating property editor follows Softimage 2015's toolbar, history navigation, section help, and inline color model conventions.</figcaption>
+    </figure>
+    <div>
+      <table>
+        <tr><th style="width:44px;">#</th><th>Control</th><th>Function</th></tr>
+        <tr><td><span class="callout-num">1</span></td><td><strong>Key / Prev / Next</strong></td><td>Key all animatable parameters on the current PPG or jump between keyframes.</td></tr>
+        <tr><td><span class="callout-num">2</span></td><td><strong>History Navigation</strong></td><td><code>Up</code> to parent object/material, or step <code>Back</code> / <code>Forward</code> through previously inspected PPGs and shader nodes.</td></tr>
+        <tr><td><span class="callout-num">3</span></td><td><strong>Revert / Presets / ?</strong></td><td>Undo recent PPG edits, save/load presets, or click <code>?</code> to open this exact offline help page.</td></tr>
+        <tr><td><span class="callout-num">4</span></td><td><strong>Section Help (?)</strong></td><td>Context-sensitive help icon for the current collapsible section.</td></tr>
+        <tr><td><span class="callout-num">5</span></td><td><strong>Property Tabs</strong></td><td>Switch between parameter pages (such as <code>Illumination</code>, <code>Transparency / Reflection</code>, and <code>Indirect Illumination</code>).</td></tr>
+        <tr><td><span class="callout-num">6</span></td><td><strong>Animatable Dot</strong></td><td>Green/red Softimage keyframe box—click to keyframe the parameter at the current frame.</td></tr>
+        <tr><td><span class="callout-num">7</span></td><td><strong>Color Swatch &amp; 3-Way Toggle</strong></td><td>Click the color swatch to open the Softimage color picker, or click the button directly below it to cycle <strong><code>RGB</code> &rarr; <code>HLS</code> &rarr; <code>HSV</code></strong> with live rainbow/luminance/value gradients.</td></tr>
+      </table>
+    </div>
+  </div>
+  <h2>Geometry Approximation PPG</h2>
+  <p>Clicking <strong>Geometry Approximation</strong> in XSI Explorer (or <code>Get &gt; Property &gt; Geometry Approximation</code>) opens the dedicated 2-row tabbed Softimage PPG with live Discontinuity Angle and Subdivision controls (also stepped interactively in 3D View with <kbd>+</kbd> and <kbd>-</kbd>).</p>
+  <figure class="doc-figure">
+    <img src="../assets/images/geom-approx-ppg.png" alt="OpenXSI Geometry Approximation PPG showing Discontinuity and Subdivision OGL/Render Levels">
+    <figcaption><strong>Geometry Approximation PPG:</strong> 2-row Softimage tabs (<code>Hardware Display</code>, <code>Surface</code>, <code>Surface Trim</code> / <code>Polygon Mesh</code>, <code>Displacement</code>, <code>Hair</code>) with live <code>Discontinuity</code> angle and <code>Subdivision</code> <code>OGL Level</code> / <code>Render Level</code> sliders.</figcaption>
+  </figure>
+<!-- DOC_ILLUSTRATION_END -->
 <h2>PPG Toolbar &amp; History Controls</h2>
 <table>
   <tr><th>Control</th><th>Function</th></tr>
