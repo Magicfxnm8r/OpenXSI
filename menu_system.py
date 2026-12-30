@@ -512,6 +512,10 @@ def allowed(path, context):
     if COMMANDS.get(path,('',{}))[0]=='openxsi.model_operator':return bool(context.mode in {'OBJECT','EDIT_MESH'} and context.object and context.object.type=='MESH' and not context.object.library and not context.object.data.library)
     if path in {'Edit/Create Group','Edit/Add to Group','Edit/Remove from Group','Edit/Remove Group'} and COMMANDS.get(path,('',{}))[0] in {'openxsi.object_group','openxsi.edit_group'}:
         return __import__('edit_context_menu').enabled(context,path.split('/')[-1],path)
+    if COMMANDS.get(path,('',{}))[0]=='openxsi.create_material_preset':
+        return context.mode=='OBJECT'
+    if path=='Material/More...' and COMMANDS.get(path,('',{}))[0]=='openxsi.material_manager':
+        return True
     if COMMANDS.get(path,('',{}))[0]=='openxsi.phong_material':
         obj=context.object
         return bool(context.mode=='OBJECT' and obj and obj.type in {'MESH','CURVE','SURFACE','FONT'} and not obj.library and not obj.data.library)
