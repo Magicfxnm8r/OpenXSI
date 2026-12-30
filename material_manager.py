@@ -934,6 +934,11 @@ def sync_selection_change(scene=None,*_):
 
 def draw():
  c=bpy.context
+ if c.window and c.window.as_pointer() in PENDING and c.region.type=='WINDOW':
+  import xsi_layout as ui
+  rect,_,_=ui.gpu_shapes()
+  rect(0,0,c.region.width,c.region.height,(.64,.63,.61,1))
+  return
  viewport=viewport_graph(c)
  s=viewport or state(c)
  if not s or c.region.type!='WINDOW' or c.area not in {s.left,s.shelf,s.bottom} or c.area.type not in {'VIEW_3D','NODE_EDITOR'}:return
@@ -2590,21 +2595,48 @@ class Open(bpy.types.Operator):
   new.screen['openxsi_material_manager']=True
   new.screen['openxsi_ppg_title']='Material Manager'
   PENDING.add(new.as_pointer())
+  # Immediately hide 3D viewport overlays/chrome on the duplicated staging area
+  try:
+   a0=new.screen.areas[0]
+   if a0.type=='VIEW_3D':
+    sp0=a0.spaces.active
+    sp0.show_region_toolbar=False;sp0.show_region_ui=False;sp0.show_region_header=False;sp0.show_region_tool_header=False;sp0.show_region_hud=False;sp0.show_gizmo=False;sp0.overlay.show_overlays=False
+  except Exception:pass
   initial_material=self.initial_material
   native_handle=title_window(native_before) if native_before is not None else None
+  hidden_hwnd=[0]
   if native_handle:
+   try:
+    _,types,user,_,_=__import__('window_chrome')._api()
+    user.ShowWindow(native_handle,0)  # SW_HIDE while splitting so user never sees Camera viewport cycling
+    hidden_hwnd[0]=native_handle
+   except Exception:pass
    try:__import__('quit_guard').watch_editor(native_handle)
    except Exception:pass
+  def _reveal(hwnd):
+   if not hwnd:return
+   try:
+    _,types,user,_,_=__import__('window_chrome')._api()
+    user.ShowWindow(hwnd,5)  # SW_SHOW
+    user.SetForegroundWindow(hwnd)
+   except Exception:pass
+  def _failsafe_reveal():
+   if hidden_hwnd[0] and new in list(bpy.context.window_manager.windows):
+    _reveal(hidden_hwnd[0])
+    hidden_hwnd[0]=0
+   return None
+  if hidden_hwnd[0]:
+   bpy.app.timers.register(_failsafe_reveal,first_interval=.5)
   def split_columns():
    if new not in list(bpy.context.window_manager.windows) or new.as_pointer() not in PENDING:return None
    area=new.screen.areas[0];area.type='VIEW_3D'
    with bpy.context.temp_override(window=new,area=area):bpy.ops.screen.area_split(direction='VERTICAL',factor=max(.12,min(.23,190/max(1,area.width))))
-   bpy.app.timers.register(split_rows,first_interval=.3)
+   bpy.app.timers.register(split_rows,first_interval=.01)
   def split_rows():
    if new not in list(bpy.context.window_manager.windows) or new.as_pointer() not in PENDING:return None
    right=max(new.screen.areas,key=lambda a:a.x)
    with bpy.context.temp_override(window=new,area=right):bpy.ops.screen.area_split(direction='HORIZONTAL',factor=.67)
-   bpy.app.timers.register(finish,first_interval=.3)
+   bpy.app.timers.register(finish,first_interval=.01)
   def finish():
    if new not in list(bpy.context.window_manager.windows) or new.as_pointer() not in PENDING:return None
    attach(new,initial_material)
@@ -2615,18 +2647,21 @@ class Open(bpy.types.Operator):
     user.SetWindowTextW(hwnd_fin,'Material Manager')
     try:__import__('quit_guard').watch_editor(hwnd_fin)
     except Exception:pass
+    for a in new.screen.areas:a.tag_redraw()
+    _reveal(hwnd_fin)
+    hidden_hwnd[0]=0
     def _relock_mm_title():
      try:
       user.SetWindowTextW(hwnd_fin,'Material Manager')
       __import__('window_chrome').invalidate()
      except Exception:pass
      return None
-    bpy.app.timers.register(_relock_mm_title,first_interval=.35)
+    bpy.app.timers.register(_relock_mm_title,first_interval=.25)
    if native_before is not None:
     new.screen['openxsi_material_manager_handle']=hwnd_fin or 0
     if hwnd_fin:
      new.screen['openxsi_settings_hwnd']=hwnd_fin
-  bpy.app.timers.register(split_columns,first_interval=.1)
+  bpy.app.timers.register(split_columns,first_interval=.01)
   return {'FINISHED'}
 
 def attach(window,initial_material=''):
