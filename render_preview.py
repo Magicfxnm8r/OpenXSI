@@ -817,6 +817,7 @@ def _render_window(context, engine=None, animation=False, write_frame=False, *, 
     render_scene = context.scene
     render = render_scene.render
     output_prefix = render.filepath
+    prev_use_border = bool(render.use_border)
     preview_settings = None
     if preview:
         preview_settings = (render.resolution_x, render.resolution_y,
@@ -827,12 +828,16 @@ def _render_window(context, engine=None, animation=False, write_frame=False, *, 
             bpy.app.handlers.render_complete.remove(mark_finished)
         preferences.render_display_type = previous
         render.filepath = output_prefix
+        render.use_border = prev_use_border
         if preview_settings is not None:
             (render.resolution_x, render.resolution_y,
              render.resolution_percentage, render_scene.cycles.samples) = preview_settings
         __import__('pass_manager').end_animation(render_scene, frames)
 
     try:
+        # Never let an active viewport Render Region crop a full-frame Render Preview / Pass Render
+        if prev_use_border and bool(__import__('render_region').ACTIVE_REGIONS):
+            render.use_border = False
         if preview_settings is not None:
             pw, ph, _fw, _fh, _pct = preview_dimensions(render_scene, scale_percent)
             render.resolution_x = pw

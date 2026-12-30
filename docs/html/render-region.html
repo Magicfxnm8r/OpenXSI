@@ -18,11 +18,19 @@
     <figcaption><strong>Interactive Render Region (Key Q / Shift+Q):</strong> Live progressive Cycles GPU rendering clipped strictly inside the dashed region frame in both Perspective/Orthographic and Camera views.</figcaption>
   </figure>
 <!-- DOC_ILLUSTRATION_END -->
-<h2>In-Viewport Interactive Render Region (<kbd>Q</kbd>)</h2>
+<h2>In-Viewport Interactive Render Region (<kbd>Q</kbd> / <kbd>Shift+Q</kbd>)</h2>
 <ul>
-  <li>Press <kbd>Q</kbd> inside any 3D viewport (Perspective, Ortho, or Camera) to toggle a live progressive Cycles GPU Render Region clipped strictly inside the region frame.</li>
-  <li>Press <kbd>Shift</kbd>+<kbd>Q</kbd> (or <code>Render &gt; Regions &gt; Region Tool</code>) to drag-draw a custom region box.</li>
-  <li>Drag any corner or edge of the frame to resize live; drag the top <code>Render Region</code> mini-bar to move it; click <code>R</code> to refresh, <code>Opt</code> to open the <strong>Render Region Options PPG</strong> (Samples, Denoising, Max Bounces, Bounds), or <code>×</code> (or <kbd>Q</kbd>) to close and restore your previous shading mode.</li>
+  <li>Press <kbd>Q</kbd> (or choose <code>Render &gt; Regions &gt; Region Tool</code>) to activate the <strong>Render Region Tool</strong>:
+    <ul>
+      <li><strong>Left-drag</strong> diagonally across any 3D viewport to draw a Render Region with Softimage's yellow border and 8 blue resizing handles.</li>
+      <li><strong>Left-click</strong> (without dragging) in the viewport to close/delete the current Render Region.</li>
+      <li><strong>Middle-click</strong> to hide or unhide the region; <strong>Right-click</strong> inside the region to refresh it.</li>
+      <li>Press <kbd>Esc</kbd> to deactivate the Region Tool while keeping the rendered region active.</li>
+    </ul>
+  </li>
+  <li>Press <kbd>Shift</kbd>+<kbd>Q</kbd> (or click the upper-left <strong>×</strong> button) to hide/unhide the Render Region while remembering its exact size and position.</li>
+  <li><strong>Move &amp; Resize:</strong> Drag the <strong>yellow border</strong> to move the region; drag any of the <strong>8 blue square handles</strong> (corners and mid-edges) to resize; drag the <strong>right-edge blue accuracy bar</strong> to adjust Cycles viewport max samples live.</li>
+  <li><strong>Region Menu:</strong> Click the upper-left <strong>▾</strong> triangle (or <strong>right-click on the yellow border</strong>) for <em>Refresh</em>, <em>Refresh Mode</em> (Interactive / Camera, Time, and Region State / Manual), <em>Display</em> (Alpha-blended RGB / RGB Only / Alpha / R / G / B), <em>Track Selection</em>, <em>Render Selection Only</em>, <em>Options...</em>, <em>Save As...</em>, <em>Hide Region</em>, and <em>Close Region</em>.</li>
 </ul>
 <h2>Floating Render Preview Window</h2>
 <p>Click <strong>Preview</strong> on the left Render toolbar (or <code>Render &gt; Render &gt; Preview</code>) to open the standalone progressive Preview window. Choose a preview scale from <strong>5% to 100%</strong> of your Scene/Pass render resolution so 4K scenes preview rapidly on Cycles GPU, with automatic background-image / shadow-catcher compositing and auto-refresh on scene edits.</p>
