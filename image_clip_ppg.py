@@ -271,7 +271,7 @@ def _draw_clip_ppg():
 
     scale = float(ctx.preferences.system.ui_scale or 1.0)
     pt = ppg.Painter(ctx.region, scale=scale)
-    lw, lh = pt.background()
+    lw, lh = pt.background(help_topic='image-clips')
 
     # Softimage 2-tier top clip tabs: [ <clip_name> ] | [ Time Control ]
     top_tab = sess.get('top_tab', 'CLIP')

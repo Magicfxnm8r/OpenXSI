@@ -5,27 +5,31 @@ page in Open-XSI-Blender-0.647/docs/index.html#<slug> so OpenXSI works 100%
 offline on any user's machine (with or without Softimage/Redshift installed).
 """
 from pathlib import Path
+import os
 import webbrowser
 import bpy
 
 DOCS_DIR = Path(__file__).resolve().parent / 'docs'
 INDEX_HTML = DOCS_DIR / 'index.html'
 HTML_DIR = DOCS_DIR / 'html'
+GO_DIR = DOCS_DIR / 'go'
 
 # Ordered keyword -> topic slug rules (most specific first)
 _TOPIC_RULES = (
     # Deprecated Redshift shaders
     (('architectural', 'matte shadow catcher', 'normal map', 'normalmap', 'deprecated'), 'redshift-deprecated'),
     # Redshift specific PPGs & shaders
-    (('redshift_environment', 'environment shader', 'environment'), 'redshift-environment'),
+    (('redshift_environment', 'environment shader', 'environment', 'volume', 'height fog'), 'redshift-environment'),
     (('redshift_matte', 'matte parameter', 'matte_parameter', 'shadow catcher'), 'redshift-matte'),
     (('redshift_mesh', 'mesh parameter', 'tessellation'), 'redshift-mesh'),
     (('redshift_light', 'light', 'spot', 'area light'), 'redshift-lights'),
     (('redshift_options', 'render options', 'scene render options', 'renderer options', 'unified sampling'), 'redshift-options'),
     (('redshift_bump', 'bumpmap', 'bump map', 'displacement', 'ambient occlusion', 'round corners', 'fresnel', 'ray switch', 'curvature', 'wireframe', 'attribute'), 'redshift-utilities'),
     (('redshift_material', 'standard material', 'redshift shader', 'car paint', 'material blender', 'subsurface', 'sss', 'incandescent'), 'redshift-materials'),
+    # Modeling & UVs (check Texture Editor before generic image/texture rules)
+    (('texture editor', 'uv', 'projection'), 'texture-editor'),
     # Materials, Clips, Render Tree
-    (('image clip', 'clip', '.pic', 'color profile', 'rotoscop'), 'image-clips'),
+    (('image clip', 'clip', '.pic', 'color profile', 'rotoscop', 'image'), 'image-clips'),
     (('render tree', 'shader node', 'shader'), 'render-tree'),
     (('material manager', 'material library', 'material'), 'material-manager'),
     # Rendering & Passes
@@ -38,8 +42,7 @@ _TOPIC_RULES = (
     (('skeleton', 'chain', 'joint', 'ik', 'envelope', 'rig'), 'skeletons-ik'),
     (('constraint', 'cnscomp', 'chldcomp'), 'constraints'),
     (('playback', 'timeline', 'kp/l', 'key marked', 'play control'), 'playback-timeline'),
-    # Modeling & UVs
-    (('texture editor', 'uv', 'projection'), 'texture-editor'),
+    # Modeling & Construction History
     (('construction history', 'history', 'freeze'), 'construction-history'),
     (('primitive', 'sphere', 'cube', 'cylinder', 'cone', 'torus', 'grid', 'disc', 'null', 'model', 'surface', 'deform', 'push', 'immediate'), 'modeling-workflow'),
     # ICE, Hair, Simulate, Face Robot
@@ -86,6 +89,9 @@ def resolve_topic(hint=''):
 
 def help_url(hint=''):
     slug = resolve_topic(hint)
+    go_page = GO_DIR / f'{slug}.html'
+    if go_page.is_file():
+        return go_page.as_uri()
     if INDEX_HTML.is_file():
         return INDEX_HTML.as_uri() + '#' + slug
     page = HTML_DIR / f'{slug}.html'
@@ -97,15 +103,26 @@ def help_url(hint=''):
 def open_help(hint='', context=None):
     """Open the context-sensitive OpenXSI offline HTML docs page in the default browser."""
     slug = resolve_topic(hint)
+    go_page = GO_DIR / f'{slug}.html'
     url = help_url(slug)
     if not url:
         return False
     opened = False
     if not bpy.app.background:
-        try:
-            opened = bool(webbrowser.open(url))
-        except Exception:
-            opened = False
+        # On Windows, ShellExecuteW strips #fragments from file:/// URLs, so we open
+        # the tiny static redirect file docs/go/<slug>.html (no fragment in the OS call)
+        # which immediately navigates in-browser to ../index.html#<slug>.
+        if os.name == 'nt' and go_page.is_file():
+            try:
+                os.startfile(str(go_page))
+                opened = True
+            except Exception:
+                opened = False
+        if not opened:
+            try:
+                opened = bool(webbrowser.open(url))
+            except Exception:
+                opened = False
         if not opened:
             try:
                 bpy.ops.wm.url_open(url=url)

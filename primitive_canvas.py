@@ -150,7 +150,7 @@ def action(op,name):
  elif name=='presets':bpy.ops.wm.call_menu(name='OPENXSI_MT_primitive_presets')
  elif name in {'up','forward'}:op.root=True
  elif name=='back':op.root=False
- elif name=='help':op.error='Product Help is deferred'
+ elif name=='help':__import__('openxsi_docs').open_help(op.kind or 'modeling-workflow',context=bpy.context)
 
 def drag_value(op,drag,x):
  spec=next(p for p in pp.SCHEMAS[op.kind] if p['name']==drag['key']);lo=float(spec['suggested_min']);hi=float(spec['suggested_max']);speed=(hi-lo)/200

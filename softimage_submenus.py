@@ -130,7 +130,7 @@ def _draw_object_ppg(context, wptr, sess):
     scale = float(context.preferences.system.ui_scale or 1.0)
     p = ppg.Painter(context.region, scale)
     lw, lh = p.w / p.s, p.h / p.s
-    p.background()
+    p.background(help_topic='property-editors')
     tabs = [
         ('KINEMATICS', 'Kinematics'),
         ('VISIBILITY', 'Visibility'),
@@ -287,7 +287,7 @@ def _draw_preview_scale_ppg(context, wptr, sess):
     scale = float(context.preferences.system.ui_scale or 1.0)
     p = ppg.Painter(context.region, scale)
     lw, lh = p.w / p.s, p.h / p.s
-    p.background()
+    p.background(help_topic='render-region')
     gx, gw = 8.0, lw - 16.0
     ix, iw = gx + 8.0, gw - 16.0
     pct = max(5, min(100, int(sess.get('scale_percent', 50))))
@@ -320,7 +320,7 @@ def _draw_play_control_ppg(context, wptr, sess):
     scale = float(context.preferences.system.ui_scale or 1.0)
     p = ppg.Painter(context.region, scale)
     lw, lh = p.w / p.s, p.h / p.s
-    p.background()
+    p.background(help_topic='playback-timeline')
     tabs = [('OPTIONS', 'Options'), ('PLAYBACK', 'Playback')]
     cur_tab = sess.get('tab', 'OPTIONS')
     p.tabs(28, tabs, cur_tab)
@@ -380,7 +380,7 @@ def _draw_prompt_ppg(context, wptr, sess):
     scale = float(context.preferences.system.ui_scale or 1.0)
     p = ppg.Painter(context.region, scale)
     lw, lh = p.w / p.s, p.h / p.s
-    p.background()
+    p.background(help_topic=sess.get('group_title', 'property-editors'))
     gx, gw = 8.0, lw - 16.0
     ix, iw = gx + 8.0, gw - 16.0
     p.group(gx, 32.0, gw, 62.0, sess.get('group_title', 'Input'))
@@ -405,7 +405,7 @@ def _draw_scene_debugger_ppg(context, wptr, sess):
     scale = float(context.preferences.system.ui_scale or 1.0)
     p = ppg.Painter(context.region, scale)
     lw, lh = p.w / p.s, p.h / p.s
-    p.background()
+    p.background(help_topic='xsi-explorer')
     gx, gw = 8.0, lw - 16.0
     ix, iw = gx + 8.0, gw - 16.0
 

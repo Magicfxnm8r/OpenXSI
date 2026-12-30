@@ -405,7 +405,7 @@ def _draw_constraint_ppg(context, wptr, sess):
     scale = float(context.preferences.system.ui_scale or 1.0)
     p = ppg.Painter(context.region, scale)
     lw, lh = p.w / p.s, p.h / p.s
-    p.background()
+    p.background(help_topic='constraints')
     tabs = [('ADD', 'Add Constraint'), ('ACTIVE', 'Active Constraints')]
     cur_tab = sess.get('tab', 'ADD')
     p.tabs(28, tabs, cur_tab)
@@ -500,7 +500,7 @@ def _draw_chain_ppg(context, wptr, sess):
     scale = float(context.preferences.system.ui_scale or 1.0)
     p = ppg.Painter(context.region, scale)
     lw, lh = p.w / p.s, p.h / p.s
-    p.background()
+    p.background(help_topic='skeletons-ik')
     tabs = [('CHAIN', 'Kinematic Chain'), ('JOINT', 'Kinematic Joint')]
     cur_tab = sess.get('tab', 'CHAIN')
     p.tabs(28, tabs, cur_tab)
@@ -598,7 +598,7 @@ def _draw_new_chain_ppg(context, wptr, sess):
     scale = float(context.preferences.system.ui_scale or 1.0)
     p = ppg.Painter(context.region, scale)
     lw, lh = p.w / p.s, p.h / p.s
-    p.background()
+    p.background(help_topic='skeletons-ik')
     gx, gw = 8.0, lw - 16.0
     ix, iw = gx + 8.0, gw - 16.0
     bx = ix + 106.0

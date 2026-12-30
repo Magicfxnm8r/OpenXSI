@@ -5,6 +5,15 @@
   var searchInput = document.getElementById('docSearch');
   var searchBox = document.getElementById('searchResults');
 
+  function initialSlug() {
+    if (location.hash && location.hash.length > 1) return location.hash;
+    try {
+      var m = (location.search || '').match(/[?&]topic=([^&]+)/);
+      if (m && m[1]) return decodeURIComponent(m[1]);
+    } catch (e) {}
+    return 'welcome';
+  }
+
   function loadTopic(slug, pushHash) {
     if (!slug) slug = 'welcome';
     slug = slug.replace(/^#/, '').replace(/^html\//, '').replace(/\.html$/, '');
@@ -45,6 +54,8 @@
   // Sync sidebar when user navigates inside iframe
   frame.addEventListener('load', function () {
     try {
+      var href = frame.contentWindow.location.href || '';
+      if (!href || href === 'about:blank') return;
       var path = frame.contentWindow.location.pathname || '';
       var m = path.match(/\/([^\/]+)\.html$/);
       if (m) {
@@ -126,5 +137,5 @@
     }
   });
 
-  loadTopic(location.hash || 'welcome', false);
+  loadTopic(initialSlug(), false);
 })();

@@ -402,7 +402,7 @@ class Painter:
         for dx in range(int(x0), int(x1) - 1, 3):
             self.box(dx, y_mid, 1, 1, COLORS['dotted'])
 
-    def background(self, section_title=None):
+    def background(self, section_title=None, help_topic=None):
         lw = self.w / self.s
         lh = self.h / self.s
         self.box(0, 0, lw, lh, COLORS['bg'])
@@ -427,8 +427,8 @@ class Painter:
             ppg_icons.draw(_rect_shifted, _poly_shifted, self.s, self.h, _border_shifted, {'background': COLORS['toolbar']})
         except Exception:
             pass
-        help_topic = section_title or ''
-        self.hits.append(('HELP', help_topic, lw - 24, 2, lw - 2, 22, None))
+        topic = help_topic if help_topic is not None else (section_title or '')
+        self.hits.append(('HELP', topic, lw - 24, 2, lw - 2, 22, None))
         if section_title:
             # Top collapsible property header row (matches Softimage "▼ Camera Display   [?]").
             self.box(0, 24, lw, 1, COLORS['bevel_hi'])
@@ -436,7 +436,7 @@ class Painter:
             self.text(18, 28, section_title, size=11, bold=True)
             self.border_round(lw - 20, 27, 14, 14, COLORS['btn'], radius=2, border=COLORS['line'])
             self.text(lw - 16, 28, '?', size=10, color=COLORS['muted'], bold=True)
-            self.hits.append(('HELP', help_topic, lw - 20, 27, lw - 6, 41, None))
+            self.hits.append(('HELP', topic, lw - 20, 27, lw - 6, 41, None))
         return lw, lh
 
     def tabs(self, y, names, active_key):
