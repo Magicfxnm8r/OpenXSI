@@ -504,11 +504,12 @@ def _draw_display_ppg():
         p.checkbox(ix + 95, y + 35, 'OV:show_axis_z', 'Y Axis', bool(ov.show_axis_z))
         p.checkbox(ix + 190, y + 35, 'OV:show_axis_y', 'Z Axis', bool(ov.show_axis_y))
         y += 68
-        p.group(gx, y, gw, 128, 'Overlays & Object Visibility')
+        p.group(gx, y, gw, 148, 'Overlays & Object Visibility')
         p.checkbox(ix, y + 16, 'OV:show_overlays', 'Overlays', bool(ov.show_overlays))
         p.checkbox(ix + 140, y + 16, 'OV:show_extras', 'Cameras / Lights', bool(ov.show_extras))
         p.checkbox(ix, y + 34, 'OV:show_relationship_lines', 'Relationships', bool(ov.show_relationship_lines))
         p.checkbox(ix + 140, y + 34, 'OV:show_stats', 'Statistics', bool(ov.show_stats))
+        p.checkbox(ix, y + 52, 'SC:openxsi_show_cluster_frame', 'Cluster Reference Frame', bool(getattr(bpy.context.scene, 'openxsi_show_cluster_frame', False)))
         objs = (
             ('show_object_viewport_mesh', 'Polygon Meshes'),
             ('show_object_viewport_curve', 'Curves'),
@@ -520,7 +521,7 @@ def _draw_display_ppg():
         )
         for i, (prop, label) in enumerate(objs):
             if hasattr(space, prop):
-                p.checkbox(ix + (i % 2) * 140, y + 54 + (i // 2) * 17, f'SP:{prop}', label, bool(getattr(space, prop)))
+                p.checkbox(ix + (i % 2) * 140, y + 72 + (i // 2) * 17, f'SP:{prop}', label, bool(getattr(space, prop)))
 
     else:
         p.group(gx, y, gw, 40, 'Mixer Ghosting')
@@ -707,6 +708,10 @@ class OPENXSI_OT_display_ppg_modal(bpy.types.Operator):
                 elif key.startswith('SP:'):
                     pr = key[3:]
                     setattr(space, pr, not getattr(space, pr))
+                elif key.startswith('SC:'):
+                    pr = key[3:]
+                    if hasattr(context.scene, pr):
+                        setattr(context.scene, pr, not getattr(context.scene, pr))
                 t_area.tag_redraw()
             win.screen.areas[0].tag_redraw()
             return {'RUNNING_MODAL'}

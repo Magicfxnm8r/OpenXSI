@@ -327,7 +327,10 @@ class OPENXSI_OT_right_action(bpy.types.Operator):
             context.scene.tool_settings.use_transform_data_origin=not old
             return {'FINISHED'}
         if self.action in {'SCALE','ROTATE','TRANSLATE'}:
-            __import__('transform_panel').activate(context,self.action);return {'FINISHED'}
+            __import__('transform_panel').activate(context,self.action)
+            try:__import__('component_manip').restore_for_tool(context,self.action)
+            except Exception:pass
+            return {'FINISHED'}
         if self.action=='SELECT_TOOL':
             context.scene.openxsi_transform_tool='NONE'
             target=xsi_layout.target_view(context)
@@ -338,11 +341,11 @@ class OPENXSI_OT_right_action(bpy.types.Operator):
         if self.action in {'OBJECT','VERT','EDGE','FACE'}:
             choose_selection_mode(context,self.action);return {'FINISHED'}
         if self.action.startswith('ORIENT_'):
-            context.scene.transform_orientation_slots[0].type=self.action[7:]
-            __import__('transform_panel').configure_tool_keymaps(context);return {'FINISHED'}
+            __import__('component_manip').set_orient(context,self.action[7:])
+            return {'FINISHED'}
         if self.action=='COG':
-            ts=context.scene.tool_settings;ts.transform_pivot_point='INDIVIDUAL_ORIGINS' if ts.transform_pivot_point=='MEDIAN_POINT' else 'MEDIAN_POINT'
-            for a in context.screen.areas:a.tag_redraw()
+            ts=context.scene.tool_settings
+            __import__('component_manip').set_cog(context,ts.transform_pivot_point!='MEDIAN_POINT')
             return {'FINISHED'}
         if self.action=='CNSCOMP':
             cur=bool(getattr(context.scene,'openxsi_cns_comp',False))
@@ -382,6 +385,8 @@ class OPENXSI_OT_right_action(bpy.types.Operator):
                 elif action=='FRAME' and bpy.ops.openxsi.frame.poll():bpy.ops.openxsi.frame()
                 elif action=='REFERENCE' and bpy.ops.transform.create_orientation.poll():
                     bpy.ops.transform.create_orientation(name='OpenXSI Reference',use=True,overwrite=True)
+                    try:__import__('component_manip').set_orient(bpy.context,'REF')
+                    except Exception:pass
             return None
         bpy.app.timers.register(run,first_interval=.01)
         return {'FINISHED'}
@@ -771,7 +776,7 @@ class OPENXSI_PT_right_transform(RightPanel,bpy.types.Panel):
     def draw(self,context):
         import transform_panel
         layout=self.layout;obj=context.active_object;ts=context.scene.tool_settings
-        if not section(layout,'Transform',None,context):return
+        if not section(layout,'Transform','OPENXSI_MT_transform_options',context):return
         for prop,label,tool in [('scale','s','SCALE'),('rotation_euler','r','ROTATE'),('location','t','TRANSLATE')]:
             group=layout.split(factor=.82,align=True);values=group.column(align=False)
             component=bool(obj and obj.mode=='EDIT' and obj.type=='MESH' and prop=='location')
@@ -791,11 +796,30 @@ class OPENXSI_PT_right_transform(RightPanel,bpy.types.Panel):
             tools.separator(factor=.2)
             op=tools.operator('openxsi.transform_axis',text='',icon='ALIGN_JUSTIFY');op.tool=tool;op.axis=-1
             layout.separator(factor=.15)
+        cur_orient=__import__('coordinates').orientation_kind(context)
+        comp_mode=bool(obj and obj.mode=='EDIT')
+        scale_mode=(context.scene.openxsi_transform_tool=='SCALE')
         row=layout.row(align=True)
-        for key,label in [('GLOBAL','Global'),('LOCAL','Local'),('VIEW','View')]:
-            row.operator('openxsi.right_action',text=label,depress=__import__('coordinates').orientation_kind(context)==key).action='ORIENT_'+key
-        row=layout.row(align=True);pending=row.row();pending.enabled=False;pending.operator('openxsi.right_action',text='Par').action='PARENT_ORIENT'
-        action(row,'Ref','REFERENCE',bool(obj));pending=row.row();pending.enabled=False;pending.operator('openxsi.right_action',text='Plane').action='PLANE'
+        for key,label in [('GLOBAL','Global'),('LOCAL','Local')]:
+            row.operator('openxsi.right_action',text=label,depress=cur_orient==key).action='ORIENT_'+key
+        if scale_mode:
+            op_u=row.operator('openxsi.comp_manip_toggle',text='Uni',depress=bool(getattr(context.scene,'openxsi_scale_uni',False)))
+            op_u.action='UNI'
+        else:
+            row.operator('openxsi.right_action',text='View',depress=cur_orient=='VIEW').action='ORIENT_VIEW'
+        row=layout.row(align=True)
+        if comp_mode:
+            row.operator('openxsi.right_action',text='Obj',depress=cur_orient=='OBJECT').action='ORIENT_OBJECT'
+        else:
+            par_sub=row.row(align=True);par_sub.enabled=bool(obj and obj.parent)
+            par_sub.operator('openxsi.right_action',text='Par',depress=cur_orient=='PARENT').action='ORIENT_PARENT'
+        ref_sub=row.row(align=True);ref_sub.enabled=bool(obj)
+        ref_sub.operator('openxsi.right_action',text='Ref',depress=cur_orient=='REF').action='REFERENCE'
+        if scale_mode:
+            op_v=row.operator('openxsi.comp_manip_toggle',text='Vol',depress=bool(getattr(context.scene,'openxsi_scale_vol',False)))
+            op_v.action='VOL'
+        else:
+            row.operator('openxsi.right_action',text='Plane',depress=cur_orient=='PLANE').action='ORIENT_PLANE'
         row=layout.row(align=True);row.operator('openxsi.right_action',text='COG',depress=ts.transform_pivot_point=='MEDIAN_POINT').action='COG'
         row.operator('openxsi.prop_toggle',text='Prop',depress=bool(getattr(ts,proportional_property(context))))
         if obj and obj.type=='MESH':row.prop(obj.data,'use_mirror_x',text='Sym',toggle=True)

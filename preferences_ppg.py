@@ -522,7 +522,7 @@ def _draw_all():
         p.checkbox_right(ix, ry, iw, 'CHK:dup_mats', 'Duplicate: Share Materials', bool(xp.get('dup_share_materials', True)))
         y += 100.0
 
-        p.group(gx, y, gw, 118.0, 'Transform, Selection & Snapping Tools')
+        p.group(gx, y, gw, 162.0, 'Transform, Selection & Snapping Tools')
         ry = y + 18.0
         p.checkbox_right(ix, ry, iw, 'CHK:use_drag_imm', 'Release Confirms Drag', bool(prefs.inputs.use_drag_immediately))
         ry += 23.0
@@ -531,6 +531,10 @@ def _draw_all():
         p.checkbox_right(ix, ry, iw, 'CHK:snap_on', 'Enable Viewport Snapping', bool(sc.tool_settings.use_snap))
         ry += 23.0
         p.checkbox_right(ix, ry, iw, 'CHK:sel_hover', 'Pre-Selection Highlight', bool(xp.get('sel_highlight_hover', True)))
+        ry += 22.0
+        p.checkbox_right(ix, ry, iw, 'CHK:show_multi_axes', 'Show Multiple Transformation Axes', bool(getattr(sc, 'openxsi_show_multi_axes', xp.get('show_multi_axes', False))))
+        ry += 22.0
+        p.checkbox_right(ix, ry, iw, 'CHK:comp_indep_local', 'Transform Components Independently in Local Mode', bool(getattr(sc, 'openxsi_comp_indep_local', xp.get('comp_indep_local', False))))
 
     elif cat == 'RENDERING':
         cp = _cycles_prefs()
@@ -953,6 +957,16 @@ class OPENXSI_OT_preferences_modal(bpy.types.Operator):
                     xp['dup_share_materials'] = not bool(xp.get('dup_share_materials', True))
                 elif key == 'CHK:sel_hover':
                     xp['sel_highlight_hover'] = not bool(xp.get('sel_highlight_hover', True))
+                elif key == 'CHK:show_multi_axes':
+                    nxt = not bool(getattr(sc, 'openxsi_show_multi_axes', xp.get('show_multi_axes', False)))
+                    xp['show_multi_axes'] = nxt
+                    if hasattr(sc, 'openxsi_show_multi_axes'):
+                        sc.openxsi_show_multi_axes = nxt
+                elif key == 'CHK:comp_indep_local':
+                    nxt = not bool(getattr(sc, 'openxsi_comp_indep_local', xp.get('comp_indep_local', False)))
+                    xp['comp_indep_local'] = nxt
+                    if hasattr(sc, 'openxsi_comp_indep_local'):
+                        sc.openxsi_comp_indep_local = nxt
                 elif key == 'CHK:script_log':
                     xp['script_log_commands'] = not bool(xp.get('script_log_commands', True))
                 elif key == 'CHK:exp_auto':
