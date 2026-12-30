@@ -2619,8 +2619,8 @@ class Open(bpy.types.Operator):
    try:__import__('quit_guard').watch_editor(native_handle)
    except Exception:pass
 
-  def _finalize(hwnd_cur):
-   attach(new,initial_material)
+  def _finalize(hwnd_cur,panes=None):
+   attach(new,initial_material,panes=panes)
    hwnd_fin=hwnd_cur or (title_window(native_before) if native_before is not None else 0)
    if hwnd_fin:
     _,types,user,_,_=__import__('window_chrome')._api()
@@ -2646,17 +2646,21 @@ class Open(bpy.types.Operator):
      new.screen['openxsi_settings_hwnd']=hwnd_fin
 
   # Split both panes SYNCHRONOUSLY before Blender draws a single frame so zero Camera viewport cycling occurs!
+  # In Blender's area_split:
+  #   1) VERTICAL(factor=0.19) on p_orig -> p_new1 is LEFT (Scene/Image Clips), p_orig is RIGHT
+  #   2) HORIZONTAL(factor=0.67) on p_orig -> p_orig is BOTTOM-RIGHT (Render Tree), p_new2 is TOP-RIGHT (Shelf)
   sync_ok=False
   try:
-   a0=new.screen.areas[0];a0.type='VIEW_3D'
-   with bpy.context.temp_override(window=new,screen=new.screen,area=a0):
-    bpy.ops.screen.area_split(direction='VERTICAL',factor=max(.12,min(.23,190/max(1,a0.width))))
-   if len(new.screen.areas)>=2:
-    right=max(new.screen.areas,key=lambda a:a.x)
-    with bpy.context.temp_override(window=new,screen=new.screen,area=right):
+   p_orig=new.screen.areas[0];p_orig.type='VIEW_3D'
+   with bpy.context.temp_override(window=new,screen=new.screen,area=p_orig):
+    bpy.ops.screen.area_split(direction='VERTICAL',factor=max(.12,min(.23,190/max(1,p_orig.width))))
+   if len(new.screen.areas)==2:
+    p_left=next(a for a in new.screen.areas if a!=p_orig)
+    with bpy.context.temp_override(window=new,screen=new.screen,area=p_orig):
      bpy.ops.screen.area_split(direction='HORIZONTAL',factor=.67)
    if len(new.screen.areas)==3:
-    _finalize(native_handle)
+    p_shelf=next(a for a in new.screen.areas if a not in (p_orig,p_left))
+    _finalize(native_handle,panes=(p_left,p_shelf,p_orig))
     sync_ok=True
   except Exception:
    sync_ok=False
@@ -2698,9 +2702,12 @@ class Open(bpy.types.Operator):
    bpy.app.timers.register(split_columns,first_interval=.01)
   return {'FINISHED'}
 
-def attach(window,initial_material=''):
- left=min(window.screen.areas,key=lambda a:a.x)
- rights=sorted([a for a in window.screen.areas if a!=left],key=lambda a:a.y);low=rights[0];shelf=rights[-1]
+def attach(window,initial_material='',panes=None):
+ if panes is not None:
+  left,shelf,low=panes
+ else:
+  left=min(window.screen.areas,key=lambda a:a.x)
+  rights=sorted([a for a in window.screen.areas if a!=left],key=lambda a:a.y);low=rights[0];shelf=rights[-1]
  s=SimpleNamespace(session=object(),native_graph=False,graph_show=False,graph_thumbnails=True,graph_offsets={},material_offsets={},graph_ports=False,graph_sections={'Transparency'},graph_drag=None,graph_wire=None,window=window,left=left,shelf=shelf,bottom=low,current=0,selected=set(),selection_anchor=None,material_order=[],shelf_neighbors={},reveal_material=None,clip_search='',clip_mode='All',clip_sort='Alphabetical',scene_search='',scene_mode='Applied Material',scene_mode_menu=False,scene_sort='Alphabetical',scene_expand_overrides={},scene_focus_obj=None,_last_scene_sel_sig=None,search='',searching=False,filter='All Materials',sort='Alphabetical',layer_filter='All Layers',keyword_filter='All Keywords',favorite=False,lefttab='Scene',tab='Render Tree',offset=0,limit=0,left_offset=0,left_limit=0,clip=None,library=None,scroll_drag=None,layout='Medium',menu=None,menu_hover=None,menu_scroll=0,hits={})
  STATES[window.as_pointer()]=s;PENDING.discard(window.as_pointer())
  for a in [left,shelf]:
