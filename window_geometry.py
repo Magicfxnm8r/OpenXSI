@@ -130,6 +130,11 @@ def restore(key, hwnd, default_w=None, default_h=None):
     cx, cy, cw, ch = cur
     w = int(default_w) if default_w else cw
     h = int(default_h) if default_h else ch
+    # Avoid first-time windows spawning flush under the top main menu bar (e.g. y <= 40)
+    if cy < vy0 + 64:
+        cy = vy0 + 72
+    if cx < vx0 + 24:
+        cx = vx0 + 80
     x = max(vx0, min(cx, vx1 - min(w, 160)))
     y = max(vy0, min(cy, vy1 - min(h, 120)))
     u.SetWindowPos(hwnd, None, x, y, w, h, 0x0004 | 0x0010)

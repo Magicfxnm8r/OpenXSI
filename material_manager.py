@@ -2594,6 +2594,21 @@ class Open(bpy.types.Operator):
    return {'FINISHED'}
   import sys
   native_before=__import__('sphere_window').native_windows() if sys.platform=='win32' else None
+  main_hwnd=0
+  if native_before:
+   try:
+    _,types_m,user_m,_,_=__import__('window_chrome')._api()
+    user_m.GetForegroundWindow.restype=types_m.HWND
+    fg=int(user_m.GetForegroundWindow() or 0)
+    if fg in native_before:main_hwnd=fg
+    elif len(native_before)==1:main_hwnd=int(next(iter(native_before)))
+    else:
+     # Pick largest window in native_before (main OpenXSI workspace)
+     def _area_of(h):
+      rc=types_m.RECT()
+      return (rc.right-rc.left)*(rc.bottom-rc.top) if user_m.GetWindowRect(h,__import__('ctypes').byref(rc)) else 0
+     main_hwnd=int(max(native_before,key=_area_of))
+   except Exception:main_hwnd=0
   before={w.as_pointer() for w in c.window_manager.windows}
   source_area=max(c.screen.areas,key=lambda a:a.width*a.height)
   with c.temp_override(area=source_area,region=next(r for r in source_area.regions if r.type=='WINDOW')):bpy.ops.screen.area_dupli('INVOKE_DEFAULT')
@@ -2623,12 +2638,22 @@ class Open(bpy.types.Operator):
    attach(new,initial_material,panes=panes)
    hwnd_fin=hwnd_cur or (title_window(native_before) if native_before is not None else 0)
    if hwnd_fin:
-    _,types,user,_,_=__import__('window_chrome')._api()
+    api,types,user,_,_=__import__('window_chrome')._api()
     user.SetWindowTextW.argtypes=[types.HWND,types.LPCWSTR]
     user.SetWindowTextW(hwnd_fin,'Material Manager')
+    # Keep Material Manager owned by the main OpenXSI window so it floats cleanly above the main UI
+    if main_hwnd and int(main_hwnd)!=int(hwnd_fin):
+     try:
+      user.SetWindowLongPtrW.argtypes=[types.HWND,api.c_int,api.c_ssize_t]
+      user.SetWindowLongPtrW.restype=api.c_ssize_t
+      user.SetWindowLongPtrW(hwnd_fin,-8,int(main_hwnd))
+     except Exception:pass
     try:
      import window_geometry as wg
      wg.apply_and_track('MaterialManager',hwnd_fin,default_w=980,default_h=680)
+    except Exception:pass
+    try:
+     user.ShowWindow(hwnd_fin,9);user.BringWindowToTop(hwnd_fin);user.SetForegroundWindow(hwnd_fin)
     except Exception:pass
     try:__import__('quit_guard').watch_editor(hwnd_fin)
     except Exception:pass
@@ -2636,6 +2661,7 @@ class Open(bpy.types.Operator):
     def _relock_mm_title():
      try:
       user.SetWindowTextW(hwnd_fin,'Material Manager')
+      user.BringWindowToTop(hwnd_fin)
       __import__('window_chrome').invalidate()
      except Exception:pass
      return None
